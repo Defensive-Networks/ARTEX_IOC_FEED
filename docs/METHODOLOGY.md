@@ -1,0 +1,51 @@
+# Methodology
+
+## Shodan collection (2026-12-01)
+
+- Query: `artex` (keyword search across all banners). Shodan reported **853** results.
+- Shodan's web view stops after 2 pages per query, so the result set was split by `net:` prefix (recursive halving down to /28 where needed) until every slice held 20 or fewer results. Then both pages of every slice were read.
+- The slice totals added up to exactly 853. **851** banners were retrieved (820 unique IPs). The remaining 2 dropped out of the index while the crawl ran.
+- A follow-up pass to collect TLS certificate common names was stopped partway when Shodan began serving a bot challenge. Certificate CNs are therefore only partial; hostnames, redirects, and banners are complete.
+
+## Triage
+
+Every banner was classified by hand-reviewed rules (`sources/shodan_observations.csv`, column `class`):
+
+| Class | Tier | Hosts | Rule |
+|---|---|---|---|
+| `artex-console` | block | 308 | Basic-auth realm containing ARTEX; `X-Artex-*` response headers; `Server: artex*`; ARTEX page title; redirect to an `artex*` hostname |
+| `artex-operator-service` | block | 7 | ARTEX C2 listener, OAST callback server, proxy pool, Squid `artex-proxy`, `artex-ftp`, `artex-rcpt-relay` SMTP, `X-Listener: artex-i*`, Cline agent instances named `*-artex` |
+| `artex-image-registry` | block | 3 | Docker registries hosting ARTEX builds or related tooling (`ruoji6/artex`, `mianhuatang11/artex`, `artex-runtime`, `artex-ui`, `autumn27/scopesentry`) |
+| `artex-console` (residential) | monitor | 4 | Same evidence, but on consumer or business broadband addresses |
+| `artex-probed-registry` | probed | 471 | Open Docker registries whose catalogs contain images **pushed by ARTEX agents** (`artex-push-probe`, `artex-exploit-i<id>`, `artex-i<id>-escape`, `backdoor-persist`, ...) |
+| `artex-probed-service` | probed | 6 | Elasticsearch, MQTT, LocalAI, and RDP hosts carrying ARTEX write-probe artifacts or ARTEX-created accounts |
+| `defensive-header` | excluded | 11 | Enterprise gateways that return `X-ARTEX-Platform-Control: [ARTEX Platform Control Non-Target Defense]`, a header aimed at telling AI agents to stand down |
+| `false-positive` | excluded | 10 | Keyword collisions: Artex Risk (Gallagher) behind an Imperva edge, ISP routers named "Artex", a Windows server named ARTEX, random strings, and an AWS-owned research load balancer |
+
+### Key finding: 58% of the Shodan "artex" hosts are victims, not attackers
+
+455 of the 471 probed registries are one unauthenticated Docker registry answering on every IP of two CloudRadium /24s (23.225.230.0/24 and 23.225.236.0/24) plus 162.209.166.178 to .182. The registry's own repositories (`admin`, `api`, `apk_admin`, `bitpie`, ...) sit next to images that several different ARTEX tasks pushed (`artex-exploit-i137302`, `artex-i127739`, `artex-i135597-escape`, `backdoor-persist`). These hosts show **where ARTEX has been**, not where it attacks from. They are kept out of the block tiers and published separately as `firewall/ip_probed.txt` for context.
+
+## Threat-intel merge
+
+`sources/intel_iocs.csv` holds every indicator from the sources in `SOURCES.md`, re-tiered for blocking:
+
+- **block**: attacker-operated servers (ARTEX hosts, C2, payload servers, VPS used directly for intrusion or spraying).
+- **block_ranges**: /24s densely populated with ARTEX consoles (SOCRadar clusters C1 to C3, plus the certificate- and SSH-key-bound fleets). SOCRadar itself recommends investigating these rather than blocking. They are a separate tier so each customer can choose.
+- **monitor**: proxies, VPN exits, residential and big-cloud addresses, and Cloudflare WARP egress. MMD and the FBI both advise against auto-blocking these.
+
+Where Shodan and the reporting agree, the stronger tier wins. For example, 180.178.56.10 appears in Barracuda's historical list and is a live ARTEX console on Shodan, so it is in `block`.
+
+## Enrichment
+
+- **/24 and ASN:** every IP's /24 was looked up in RIPEstat (`network-info`) on 2026-12-01 to get the announced BGP prefix and origin ASN, with AS names from `as-overview` where they resolved. 91.92.240.238 and 178.16.54.0/24 (FBI-listed Storm-3358 servers) were **not announced in BGP** at lookup time.
+- **Density ranges:** any /24 holding 5 or more live ARTEX consoles in this pull was promoted to `block_ranges`. That covers 82.158.192.0/24 (18 consoles), 45.197.4.0/24 (8), and 180.178.58.0/24 (5). `data/slash24_summary.csv` lists every /24 so you can choose a different threshold.
+
+## Build guards
+
+`scripts/build.py` refuses to build if a block-tier entry:
+
+- overlaps Cloudflare (including WARP) or Imperva edge ranges,
+- is a non-global address,
+- matches anything in `sources/exclusions.csv`,
+- or is malformed.

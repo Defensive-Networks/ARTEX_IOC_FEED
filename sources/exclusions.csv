@@ -1,0 +1,36 @@
+indicator,type,reason
+45.223.69.201,ipv4,Imperva CDN edge shared by many sites - matched 'artex' via Artex Risk (Gallagher) redirect - legitimate company
+artexrisk.com,domain,Artex Risk Solutions (Arthur J. Gallagher) - legitimate insurance company - keyword collision
+www.artexrisk.com,domain,Artex Risk Solutions (Arthur J. Gallagher) - legitimate insurance company - keyword collision
+join.ndsp.com.au,domain,Unrelated site sharing an Imperva edge IP with artexrisk.com
+www.wellnesspromedia.com,domain,Unrelated site sharing an Imperva edge IP with artexrisk.com
+whitepaper.gallagherbassett.co.uk,domain,Unrelated site sharing an Imperva edge IP with artexrisk.com
+www.simply-communicate.com,domain,Unrelated site sharing an Imperva edge IP with artexrisk.com
+rest-shc.gbsau.com,domain,Unrelated site sharing an Imperva edge IP with artexrisk.com
+4.223.229.187,ipv4,Defender - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents (not ARTEX infrastructure)
+20.234.186.69,ipv4,Defender (enterprise Azure App Gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header
+20.91.130.255,ipv4,Defender (enterprise Azure App Gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header
+51.137.95.43,ipv4,Defender (enterprise Azure App Gateway) - same header family
+135.225.95.186,ipv4,Defender (enterprise gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents
+135.225.87.238,ipv4,Defender (enterprise gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents
+194.105.120.195,ipv4,Defender (enterprise gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents
+194.105.120.196,ipv4,Defender (enterprise gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents
+194.105.120.200,ipv4,Defender (enterprise gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents
+194.105.120.201,ipv4,Defender (enterprise gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents
+194.105.120.253,ipv4,Defender (enterprise gateway) - serves 'X-ARTEX-Platform-Control: Non-Target Defense' header aimed at AI agents
+31.146.36.110,ipv4,ISP customer router whose device hostname is 'Artex' (Silknet Georgia) - keyword collision
+31.146.96.78,ipv4,ISP customer router whose device hostname is 'Artex' (Silknet Georgia) - keyword collision
+178.134.169.137,ipv4,ISP customer router whose device hostname is 'Artex' (Silknet Georgia) - keyword collision
+95.60.206.240,ipv4,ISP customer router whose device hostname is 'Artex' (Vodafone Spain) - keyword collision
+85.15.210.13,ipv4,Router/VPN hostname '3PPSK-ARTEX' (EasyLink LV) - keyword collision
+85.15.210.9,ipv4,Router/VPN hostname '3PPSK-ARTEX' (EasyLink LV) - keyword collision
+65.108.44.209,ipv4,Windows server named ARTEX in domain art.local (mail.artemius-service.ru) - keyword collision
+190.25.46.20,ipv4,Residential IP - 'artex' only appears inside random strings in page body - keyword collision
+35.160.197.37,ipv4,AWS ELB for artex.hobbesbeta1.devops.aws.dev (Amazon-owned research domain) - shared load balancer IP
+104.28.0.0/16,cidr,Cloudflare WARP / shared egress - appears in AWS ARTEX reporting but must never be hard-blocked (kept in monitor tier only)
+2a09:bac0::/29,cidr,Cloudflare WARP IPv6 egress - never hard-block
+api.deepseek.com,domain,Legitimate LLM API used by ARTEX operators - hunt context only (FBI) - do not block unless policy says so
+api.anthropic.com,domain,Legitimate LLM API - hunt context only (FBI)
+open.bigmodel.cn,domain,Legitimate LLM API (Zhipu) - hunt context only (FBI)
+api.x.ai,domain,Legitimate LLM API - hunt context only (FBI)
+api.db-ip.com,domain,Legitimate IP-geolocation API used for victim lookup - hunt context only (FBI)

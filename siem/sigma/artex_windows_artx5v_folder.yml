@@ -1,0 +1,24 @@
+title: ARTEX Working Folder Created
+id: eee36484-5769-544c-b99d-fce91cb2cffb
+status: experimental
+description: Detects files written to C:\ProgramData\artx5v\ or artx* files in C:\Windows\Temp, used by ARTEX operators.
+references:
+    - https://www.ic3.gov/CSA/2026/261113.pdf
+    - https://blog.malwaremustdie.org/2026/11/mmd-072-2026-artex-detection-signature.html
+author: Defensive Networks
+date: 2026-12-01
+tags:
+    - attack.execution
+    - attack.t1105
+logsource:
+    product: windows
+    category: file_event
+detection:
+    selection_folder:
+        TargetFilename|contains: '\ProgramData\artx5v\'
+    selection_temp:
+        TargetFilename|contains: '\Windows\Temp\artx'
+    condition: 1 of selection_*
+falsepositives:
+    - Unlikely
+level: high

@@ -1,0 +1,32 @@
+title: ARTEX Probe Paths and Webshell Key in Web Requests
+id: 694463a4-f590-51f9-8da1-bbeea800fcf8
+status: experimental
+description: Detects ARTEX control-404 probes, write-probe files and its operator webshell key parameter.
+references:
+    - https://www.ic3.gov/CSA/2026/261113.pdf
+    - https://blog.malwaremustdie.org/2026/11/mmd-072-2026-artex-detection-signature.html
+author: Defensive Networks
+date: 2026-12-01
+tags:
+    - attack.initial-access
+    - attack.t1190
+    - attack.t1505.003
+logsource:
+    category: webserver
+detection:
+    selection_path:
+        cs-uri-stem|contains:
+            - '/zz-notexist-'
+            - '/artx-nonexistent'
+            - '/zzz-nonexistent-xyz123'
+            - '/artex-probe-'
+            - '/zzartx'
+            - '/cl1217.jsp'
+            - '/f1219a.jsp'
+            - '/z1219.jsp'
+    selection_query:
+        cs-uri-query|contains: 'k=x9f3c2b7e'
+    condition: 1 of selection_*
+falsepositives:
+    - Authorized penetration tests that use ARTEX
+level: high

@@ -1,0 +1,104 @@
+tool,version,fingerprint_type,path,value,user_agent,recorder_enabled_by_default
+curl,curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22,ja4t,native,64240_2-4-8-1-3_1460_10,curl/7.88.1,True
+curl,curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22,ja4,native,t13d3112h2_e8f1e7e78f70_b26ce05bbdd6,curl/7.88.1,True
+curl,curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22,ja4,via-recorder,t13d2012h2_314f1408a5a6_ab7e3b40a677,curl/7.88.1,True
+curl,curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22,ja4h,native,ge20nn020000_5594a17e7e7e_000000000000_000000000000,curl/7.88.1,True
+curl,curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22,ja4h,via-recorder,ge20nn020000_5594a17e7e7e_000000000000_000000000000,curl/7.88.1,True
+nuclei,nuclei v3.11.1,ja4t,native,64240_2-4-8-1-3_1460_10,randomized per run,False
+nuclei,nuclei v3.11.1,ja4,native,t13d251100_b78ed14e2fd0_ab7e3b40a677,randomized per run,False
+nuclei,nuclei v3.11.1,ja4h,native,ge11nn05en00_f3bb7aa45ec4_000000000000_000000000000,randomized per run,False
+httpx,httpx v1.12.0,ja4t,native,64240_2-4-8-1-3_1460_10,randomized per run,True
+httpx,httpx v1.12.0,ja4,native,t13d251100_b78ed14e2fd0_ab7e3b40a677,randomized per run,True
+httpx,httpx v1.12.0,ja4,via-recorder,t13d131100_f57a46bbacb6_ab7e3b40a677,randomized per run,True
+httpx,httpx v1.12.0,ja4h,native,ge11nn050000_57c5e92682a8_000000000000_000000000000,randomized per run,True
+httpx,httpx v1.12.0,ja4h,via-recorder,ge11nn050000_57c5e92682a8_000000000000_000000000000,randomized per run,True
+katana,katana v1.8.0,ja4t,native,64240_2-4-8-1-3_1460_10,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36",False
+katana,katana v1.8.0,ja4,native,t13d251100_b78ed14e2fd0_ab7e3b40a677,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36",False
+katana,katana v1.8.0,ja4h,native,ge11nn030000_cd680697de12_000000000000_000000000000,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36",False
+ffuf,ffuf 2.3.0,ja4t,native,64240_2-4-8-1-3_1460_10,Fuzz Faster U Fool v2.3.0,True
+ffuf,ffuf 2.3.0,ja4,native,t13d131100_f57a46bbacb6_a089bac06eae,Fuzz Faster U Fool v2.3.0,True
+ffuf,ffuf 2.3.0,ja4,via-recorder,t13d131100_f57a46bbacb6_ab7e3b40a677,Fuzz Faster U Fool v2.3.0,True
+ffuf,ffuf 2.3.0,ja4h,native,ge11nn030000_cd680697de12_000000000000_000000000000,Fuzz Faster U Fool v2.3.0,True
+ffuf,ffuf 2.3.0,ja4h,via-recorder,ge11nn030000_cd680697de12_000000000000_000000000000,Fuzz Faster U Fool v2.3.0,True
+dalfox,dalfox 3.2.4,ja4t,native,64240_2-4-8-1-3_1460_10,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4,native,t13d1011h1_61a7ad8aa9b6_3a8073edd8ef,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4,native,t13d1011h1_61a7ad8aa9b6_792d2c6655cb,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn030000_476ea6bb1469_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,he11nn030000_476ea6bb1469_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_043386d4cdfb_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_0e71a73f5c91_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nr030000_476ea6bb1469_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_8b1ed2202073_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn04dlxd_7d49566f1560_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_4a2be514c7a0_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_ee1157beeaed_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_2393fd559033_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_4baa45b4205e_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_cbbeab5e4a0d_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11nn040000_e2a198875ad8_000000000000_000000000000,(no User-Agent),False
+dalfox,dalfox 3.2.4,ja4h,native,ge11cn030000_476ea6bb1469_726f3949a5b3_726f3949a5b3,(no User-Agent),False
+sqlmap,sqlmap 1.10.11.6#dev,ja4t,native,64240_2-4-8-1-3_1460_10,sqlmap/1.10.11.6#dev (https://sqlmap.org),True
+sqlmap,sqlmap 1.10.11.6#dev,ja4,native,t13d871100_c66346c74e42_24695f2957a7,sqlmap/1.10.11.6#dev (https://sqlmap.org),True
+sqlmap,sqlmap 1.10.11.6#dev,ja4,via-recorder,t13i201000_314f1408a5a6_ab7e3b40a677,sqlmap/1.10.11.6#dev (https://sqlmap.org),True
+sqlmap,sqlmap 1.10.11.6#dev,ja4h,native,ge11nn060000_a0ed1446aa58_000000000000_000000000000,sqlmap/1.10.11.6#dev (https://sqlmap.org),True
+sqlmap,sqlmap 1.10.11.6#dev,ja4h,via-recorder,ge11nn060000_d6c970245239_000000000000_000000000000,sqlmap/1.10.11.6#dev (https://sqlmap.org),True
+bbot,bbot 3.0.2,ja4t,native,64240_2-4-8-1-3_1460_10,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4,native,t13d3112h2_e8f1e7e78f70_c50a3655fff1,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20nr040000_e8d4fac1839e_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11nr050000_063e325af44a_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge20nr020000_b89ce445e0b3_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge11nr030000_dedeb29cc523_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge20nn020000_b89ce445e0b3_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge11nn030000_dedeb29cc523_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20nn040000_e8d4fac1839e_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11nn050000_063e325af44a_000000000000_000000000000,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge20cn030000_661f53fb3f1a_3a4d0535b6fe_61603473e96f,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge11cn040000_03ad189c297e_b639ef588b3a_6020025b2133,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge20cr030000_62f7c3903555_a0f798758f74_2b4db6fae01f,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_3cc43cd40b3f_ef4113399212_6b0974da2ebd,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_bad573189e04_09083d19f4fe_646d03ce5e9e,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_9514fa1bd20c_f9df572b93e1_049bdfb3a81d,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_cc4292c2ad7e_f0ceb4d95918_c3f6063e010e,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_94581c521019_f278971d29e8_7324b9c97322,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_c8351c500e0b_518e45f968bf_f70b80923959,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_3807ceef9e9e_1c7b6778d225_ee7c7953bfc4,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_5f85b549c013_182015ce94be_ccee7fcabf2c,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_46e52db0d89b_cbed632237f1_c8b6035b94d5,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po20cr050000_5c460b9ce021_42a663250478_75ac7f22b54a,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_d1d8045f5e7d_307dba726909_4ffad9bad49a,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_d33e5eb9f785_73d3d8fc2c2d_1998d71df4b4,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_67b5f3475872_bbf95491e72e_f5761818f673,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_8485ea14a98a_1714269f046d_ba30594dcadc,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_504fd4e56a12_28ff17164b4b_2e2c757ad3b5,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_cf7a944caeac_f5820bb0423f_77078b2a2614,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_f2ef926248be_efa17fce2486_899ff1503cf6,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_203dc929105e_92105dab6016_0ad2a9c2bc09,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_99889bf11f2f_998ca0ad7e98_fe983c180ef0,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,ge11cr040000_448ca300ff76_2daf318e36c7_786a489a488d,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+bbot,bbot 3.0.2,ja4h,native,po11cr060000_5e734e98f2d2_503102a9c78e_cc074864b876,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.2151.97",False
+git,git 2.39.5,ja4t,native,64240_2-4-8-1-3_1460_10,git/2.39.5,True
+git,git 2.39.5,ja4,native,t13d2912h2_723694b0fccc_288f874c93d6,git/2.39.5,True
+git,git 2.39.5,ja4,via-recorder,t13d1712h2_5b57614c22b0_ab7e3b40a677,git/2.39.5,True
+git,git 2.39.5,ja4h,native,ge20nn06c000_6678e06e5960_000000000000_000000000000,git/2.39.5,True
+git,git 2.39.5,ja4h,via-recorder,ge20nn06c000_ff9276b9d19c_000000000000_000000000000,git/2.39.5,True
+nmap,Nmap version 7.93,ja4t,native,64240_2-4-8-1-3_1460_10,Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html),False
+nmap,Nmap version 7.93,ja4t,native,1024_2_1460_00,Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html),False
+nmap,Nmap version 7.93,ja4,native,t13d781100_ab95583b6d39_d41ae481755e,Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html),False
+nmap,Nmap version 7.93,ja4,native,t12i060100_eca7c5d91837_338aad02a631,Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html),False
+nmap,Nmap version 7.93,ja4h,native,ge11nn030000_f8649f6808db_000000000000_000000000000,Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html),False
+nmap,Nmap version 7.93,ja4h,native,he11nn030000_f8649f6808db_000000000000_000000000000,Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html),False
+chromium,Chromium 158.0.8127.18 (Playwright bundled; @playwright/mcp 0.0.84),ja4t,native,64240_2-4-8-1-3_1460_10,"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",True
+chromium,Chromium 158.0.8127.18 (Playwright bundled; @playwright/mcp 0.0.84),ja4,native,t13d1517h2_8daaf6152771_cb7bf5808d99,"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",True
+chromium,Chromium 158.0.8127.18 (Playwright bundled; @playwright/mcp 0.0.84),ja4,via-recorder,t13d1512h2_8daaf6152771_ab7e3b40a677,"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",True
+chromium,Chromium 158.0.8127.18 (Playwright bundled; @playwright/mcp 0.0.84),ja4h,native,ge20nn13enus_0c2c1d640f3e_000000000000_000000000000,"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",True
+chromium,Chromium 158.0.8127.18 (Playwright bundled; @playwright/mcp 0.0.84),ja4h,native,ge20nr11enus_33778c32ea55_000000000000_000000000000,"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",True
+artex-enrich,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4t,native,64240_2-4-8-1-3_1460_10,artex-enrich/1.0,True
+artex-enrich,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4,native,t13d131100_f57a46bbacb6_ab7e3b40a677,artex-enrich/1.0,True
+artex-enrich,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4,via-recorder,t13d131100_f57a46bbacb6_ab7e3b40a677,artex-enrich/1.0,True
+artex-enrich,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4h,native,ge11nn040000_8391bea91fb6_000000000000_000000000000,artex-enrich/1.0,True
+artex-enrich,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4h,via-recorder,ge11nn040000_8391bea91fb6_000000000000_000000000000,artex-enrich/1.0,True
+artex-webfetch,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4t,native,64240_2-4-8-1-3_1460_10,norma/0.4,True
+artex-webfetch,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4,native,t13d1312h2_f57a46bbacb6_ab7e3b40a677,norma/0.4,True
+artex-webfetch,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4,via-recorder,t13d131100_f57a46bbacb6_ab7e3b40a677,norma/0.4,True
+artex-webfetch,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4h,native,ge20nn020000_fb4f949fd323_000000000000_000000000000,norma/0.4,True
+artex-webfetch,ARTEX v0.5.1 ce279d7 (go1.26.10),ja4h,via-recorder,ge11nn030000_cd680697de12_000000000000_000000000000,norma/0.4,True

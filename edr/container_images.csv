@@ -1,0 +1,8 @@
+image_or_digest,type,verdict,description
+tomicdd/artex,image,malicious,Backdoored ARTEX build (root shell via login CAPTCHA). Removed from Docker Hub 2026-11-05
+congdonglinux/artex,image,malicious,Identical backdoored ARTEX build. Removed from Docker Hub 2026-11-05
+sha256:ce85d8369ccc1a85423f1f75d2f3afaa2fab759e580da37a6891af2f7392745e,image-index-digest,malicious,tomicdd/artex:latest image index
+sha256:cb85a7206290dc1813e3203e044741054b26c7a7c557c7d9d6d91af20aeb232b,manifest-digest,malicious,linux/amd64 manifest of the backdoored image
+sha256:009e2bdd6548886a363ee06d17331c7209741273d886f1bb818bceeb416f1654,layer-digest,malicious,Payload layer (medium confidence)
+d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573,file-sha256,malicious,/app/artex backdoored binary
+autumn26/artex andy1099zz/artex dgddw/artex ylh440104/artex mianhuatang11/artex,image,untrusted,Unverified third-party ARTEX images - treat any ARTEX deployment as unauthorized unless approved

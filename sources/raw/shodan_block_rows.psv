@@ -1,0 +1,322 @@
+1.14.96.177|8787|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-12-01|X-Artex-Auth|
+1.15.59.173|80|operator-service|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-11-26|Server: artex-oast/1.0 Python/3.12.3|
+1.15.226.7|443|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-11-30|realm "ARTEX"|
+1.94.166.13|8787|console|Beijing Teletron Telecom Engineering Co.|Beijing Teletron Telecom Enginee|2026-11-21|realm "ARTEX Auth"|ecs-1-94-166-13.compute.hwclouds-dns.com
+2.26.7.122|443|console|United Kingdom|play2go.cloud - Cheap and reliab|2026-11-29|realm "ARTEX"|
+2.29.208.245|443|console|United Kingdom|Hetzner Online GmbH|2026-12-01|realm "ARTEX - restricted access"|static.245.208.29.2.clients.your-server.de art-tis.stark-its.de
+2.57.241.174|8787|console|Singapore|Trunk Networks LTD|2026-11-03|realm "ARTEX"|174.241.57.2.sg3.servers.guru
+3.25.96.80|443|console|Australia|Amazon Technologies Inc.|2026-11-16|Server artex|nm-echo.3.25.96.80.sslip.io ec2-3-25-96-80.ap-southeast-2.compute.amazonaws.com
+3.136.234.44|443|console|United States|Amazon Technologies Inc.|2026-11-16|X-Artex-UI-Revision; redirect to artex.w0x7ce.eu (host page)|artex.w0x7ce.eu ec2-3-136-234-44.us-east-2.compute.amazonaws.com
+5.175.233.215|80|console|Germany|noezIplease|2026-11-30|realm "ARTEX"|215.233.175.5.hostbrr.com
+8.134.193.134|8443|console|China|Aliyun Computing Co.LTD|2026-12-01|realm "ARTEX Restricted Access"|
+8.216.54.254|443|console|Japan|Alibaba Cloud (Singapore) Privat|2026-12-01|X-Artex-Auth|
+13.140.39.150|443,8787|console|United States|Contabo GmbH|2026-12-01|X-Artex-Auth|vmi3767866.contaboserver.net 13-140-39-150.sslip.io
+20.205.40.141|5000|image-registry|Hong Kong|Microsoft Corporation|2026-12-01|registry hosts ARTEX builds: mianhuatang11/artex ruoji6/artex|
+23.94.184.13|8444|console|United States|HostPapa|2026-11-30|realm "ARTEX"|23-94-184-13-host.colocrossing.com
+23.134.124.241|443|console|United States|Elysia Cloud|2026-11-29|X-Artex-Config|23-134-124-241.rdns.valex.cloud artex.elysiacloud.com
+23.225.198.146|15001|console|United States|CloudRadium L.L.C|2026-11-29|X-Artex-Auth|
+23.254.158.183|443|console|United States|RackNerd LLC|2026-11-24|realm "ARTEX"|pen.chaos.cat
+31.22.91.125|8080|console|Sweden|No ACK Group Holding AB|2026-12-01|Server artex|1634.vps.no-ack.net
+31.40.205.155|8899,8081|operator-service|Turkey|Merhaba Internet|2026-12-01|Server: ARTEX-Pool/1.0 Python/3.14.4; realm "ARTEX"|
+31.57.51.146|8787|console|Germany|Company 68626952kBebSNgu|2026-11-30|realm "ARTEX"|
+31.207.4.75|8787|console|United States|Trunk Networks LTD|2026-11-08|realm "ARTEX"|75.4.207.31.sg6.servers.guru
+31.222.250.35|8790|console|Russian Federation|Xyber Wave Trade Marketing - F|2026-11-29|realm "ARTEX DB panel"; Server artex-dbpanel/1.0 Python/3.13.5|vm37551.bit.hosting
+36.50.135.20|8081|console|Viet Nam|LIEN CLOUD TECHNOLOGY COMPANY LI|2026-11-05|realm "ARTEX Authentication"|
+36.99.161.186|8787|console|China|CHINANET henan province network|2026-12-01|realm "ARTEX"|
+36.133.89.149|8787|console|China Mobile Communications Group Co.|China Mobile Communications Grou|2026-12-01|realm "ARTEX"|
+36.138.222.181|8787|console|China Mobile Communications Group Co.|China Mobile Communications Grou|2026-11-29|realm "ARTEX"|
+36.140.27.98|8787|console|China Mobile Communications Group Co.|China Mobile Communications Grou|2026-12-01|realm "ARTEX"|
+38.11.173.11|18080|console|Cogent Communications|Cogent Communications, LLC|2026-11-27|Server artex-export/1.0 Python/3.12.3|
+38.54.85.138|80,443|console|Hong Kong|Kaopu Cloud HK Limited|2026-12-01|X-Artex-Auth|ggm.my.id
+38.55.131.38|8787|console|United States|PEG TECH INC|2026-11-29|realm "ARTEX"|
+38.55.148.251|80|console|United States|PEG TECH INC|2026-12-01|realm "ARTEX Console"|
+38.60.171.80|9090|console|Indonesia|Kaopu Cloud HK Limited|2026-11-21|realm "ARTEX"|
+38.60.171.222|80|console|Indonesia|Kaopu Cloud HK Limited|2026-11-25|realm "ARTEX Proxy Access (user: artex)"|
+38.60.194.170|8887|console|Malaysia|Kaopu Cloud HK Limited|2026-11-25|X-Artex-Auth|
+38.60.199.52|80|console|Singapore|Kaopu Cloud HK Limited|2026-11-30|realm "ARTEX Access"|
+38.76.194.239|443|console|Cogent Communications|Cogent Communications, LLC|2026-12-01|realm "ARTEX Restricted"|
+38.76.213.81|8787|console|Cogent Communications|Cogent Communications, LLC|2026-11-30|realm "ARTEX"|
+38.110.228.10|10000|console|Cogent Communications|Cogent Communications, LLC|2026-12-01|realm "ARTEX"|mail.zhyy10.com
+38.207.161.115|8787|console|Hong Kong|VMISS Inc.|2026-12-01|realm "ARTEX - Restricted"|
+38.244.6.84|80|console|Cogent Communications|Cogent Communications, LLC|2026-11-30|realm "ARTEX Gateway"|
+39.106.227.69|8787,443|console|Aliyun Computing Co.|Aliyun Computing Co., LTD|2026-12-01|X-Artex-Auth; realm "ARTEX Restricted"|
+43.98.163.80|80|console|Singapore|Alibaba Cloud (Singapore) Privat|2026-11-10|realm "ARTEX Gateway"|
+43.98.168.25|80|console|Singapore|Alibaba Cloud (Singapore) Privat|2026-11-13|realm "ARTEX Gateway"|
+43.98.181.63|80|console|Singapore|Alibaba Cloud (Singapore) Privat|2026-11-11|realm "ARTEX Gateway"|
+43.98.184.89|80|console|Singapore|Alibaba Cloud (Singapore) Privat|2026-11-13|realm "ARTEX Gateway"|
+43.98.196.73|80|console|Singapore|Alibaba Cloud (Singapore) Privat|2026-11-12|realm "ARTEX Gateway"|
+43.106.70.210|80|console|Singapore|Alibaba Cloud (Singapore) Privat|2026-11-22|realm "ARTEX"|
+43.106.102.56|80|console|Singapore|Alibaba Cloud (Singapore) Privat|2026-11-08|realm "ARTEX Gateway"|
+43.133.180.116|7878|console|Tencent Building|Tencent Building, Kejizhongyi Av|2026-11-30|realm "ARTEX"|
+43.142.22.253|443|console|Tencent Cloud Computing (Beijing) Co.|Tencent Cloud Computing (Beijing|2026-12-01|X-ARTEX-UI-Release|safe.lantiannet.top
+43.142.48.90|3128|operator-service|Tencent Cloud Computing (Beijing) Co.|Tencent Cloud Computing (Beijing|2026-11-26|Cache-Status: artex-proxy|
+43.153.8.251|8443|console|Tencent Building|Tencent Building, Kejizhongyi Av|2026-12-01|realm "ARTEX web shell"|
+43.165.128.43|8787|console|Tencent Building|Tencent Building, Kejizhongyi Av|2026-12-01|realm "ARTEX"|
+43.167.165.229|7878|console|Japan|ACEVILLE PTE.LTD.|2026-12-01|realm "ARTEX"|
+43.224.224.216|8787|console|Hong Kong|LANLIAN INTERNATIONAL HOLDING GR|2026-11-20|X-Artex-Auth|
+43.239.249.39|8787|console|Japan|365 Group LLC|2026-11-29|realm "ARTEX"|
+43.254.164.56|8787|console|Hong Kong|VH Global Limited|2026-12-01|realm "ARTEX Private"|
+43.255.156.154|8787|console|Hong Kong|VH Global Limited|2026-12-01|X-Artex-Auth|
+45.61.136.169|9443|console|United States|BL Networks|2026-12-01|realm "ARTEX"|
+45.61.158.106|443|console|United States|RouterHosting LLC|2026-11-13|realm "ARTEX"|
+45.61.180.146|8787|console|United States|RouterHosting LLC|2026-11-12|X-Artex-Auth|146.180.61.45.static.cloudzy.com
+45.76.96.33|8787|console|Vultr Holdings|Vultr Holdings, LLC|2026-12-01|X-Artex-Auth|45.76.96.33.vultrusercontent.com
+45.112.207.106|80|console|Hong Kong|TELEGLOBAL COMMUNICATION SERVICE|2026-11-30|realm "ARTEX"|
+45.129.8.97|8787|console|Germany|Greencloud LLC|2026-11-19|realm "ARTEX"|
+45.135.148.31|8445|console|Canada|Shared Assignment|2026-12-01|realm "artex restricted"|
+45.197.4.77|8080|console|United States|Zillion Network Inc.|2026-11-23|X-Artex-Proxy|
+45.197.4.85|8888|console|United States|Zillion Network Inc.|2026-11-22|X-Artex-Proxy|
+45.197.4.121|443|console|United States|Zillion Network Inc.|2026-11-22|X-Artex-Proxy|
+45.197.4.129|443,80|console|United States|Zillion Network Inc.|2026-11-23|X-Artex-Proxy|
+45.197.4.131|8888|console|United States|Zillion Network Inc.|2026-11-22|X-Artex-Proxy|
+45.197.4.134|80|console|United States|Zillion Network Inc.|2026-11-23|X-Artex-Proxy|
+45.197.4.137|443|console|United States|Zillion Network Inc.|2026-11-23|X-Artex-Proxy|
+45.197.4.138|443|console|United States|Zillion Network Inc.|2026-11-23|X-Artex-Proxy|
+46.19.136.212|443|console|Switzerland|Private Layer INC|2026-12-01|realm "ARTEX Operator Reports"; Server ArtexDash/1.0 Python/3.12.3|hostedby.privatelayer.com
+47.79.34.63|8888|console|Japan|Alibaba Cloud LLC|2026-11-29|realm "ARTEX Admin"|
+47.79.39.182|80|console|Japan|Alibaba Cloud LLC|2026-11-30|realm "ARTEX Gateway"|
+47.84.13.4|8787|console|Singapore|Alibaba Cloud LLC|2026-11-30|realm "ARTEX"|
+47.84.111.176|80|console|Singapore|Alibaba Cloud LLC|2026-11-12|realm "ARTEX Gateway"|
+47.84.127.146|80|console|Singapore|Alibaba Cloud LLC|2026-11-04|realm "ARTEX Gateway"|
+47.84.228.237|80|console|Singapore|Alibaba Cloud LLC|2026-11-30|realm "ARTEX"|
+47.120.54.84|443|console|Aliyun Computing Co.|Aliyun Computing Co., LTD|2026-11-28|realm "ARTEX updates"|
+47.236.38.40|80|console|Singapore|Alibaba Cloud LLC|2026-11-14|realm "ARTEX Gateway"|
+47.237.6.12|80|console|Singapore|Alibaba Cloud LLC|2026-11-10|realm "ARTEX Gateway"|
+47.237.9.254|80|console|Singapore|Alibaba Cloud LLC|2026-12-01|realm "ARTEX"|
+47.243.80.118|80,8787|console|Hong Kong|Alibaba Cloud LLC|2026-12-01|realm "ARTEX"|
+47.254.78.110|8083|console|United States|Alibaba Cloud LLC|2026-12-01|realm "ARTEX"|
+48.103.145.193|443|console|United States|servers-guru Moula World LLC|2026-11-30|X-Artex-Auth|
+49.0.198.109|443|console|Thailand|Huawei Cloud Thailand POP|2026-11-29|realm "ARTEX Gateway"|ecs-49-0-198-109.compute.hwclouds-dns.com
+52.74.22.194|80|console|Singapore|Amazon Technologies Inc.|2026-11-20|realm "artex"|ec2-52-74-22-194.ap-southeast-1.compute.amazonaws.com
+52.82.104.127|9447,9443,9445,9446|console|China|Ningxia West Cloud Data Technolo|2026-12-01|realm "ARTEX"|ec2-52-82-104-127.cn-northwest-1.compute.amazonaws.com.cn
+52.128.242.246|8787|console|Hong Kong|Netsec Limited|2026-12-01|X-Artex-Auth|
+54.157.246.25|443|console|United States|Amazon Technologies Inc.|2026-11-05|realm "ARTEX"|ec2-54-157-246-25.compute-1.amazonaws.com
+54.255.163.55|80|console|Singapore|Amazon Technologies Inc.|2026-11-10|realm "artex"|ec2-54-255-163-55.ap-southeast-1.compute.amazonaws.com
+62.171.141.206|443|console|Germany|Contabo GmbH|2026-12-01|realm "Chanhee ARTEX"|artex.62-171-141-206.sslip.io vmi3138243.contaboserver.net
+62.234.92.87|22222|console|Tencent Cloud Computing (Beijing) Co.|Tencent Cloud Computing (Beijing|2026-12-01|X-Artex-Auth|
+64.23.160.10|80|console|DigitalOcean|DigitalOcean, LLC|2026-11-24|redirect to artex.64-23-160-10.sslip.io|
+64.90.7.21||operator-service|United States|NetLab Global - AP|2026-12-01|220 artex-ftp ready|
+64.118.143.136|8787|console|United States|Eons Data Communications Limited|2026-12-01|realm "ARTEX"|
+64.176.62.117|8787|console|The Constant Company|The Constant Company, LLC|2026-12-01|X-Artex-Auth|64.176.62.117.vultrusercontent.com
+64.177.59.135|443,80|console|The Constant Company|The Constant Company, LLC|2026-11-30|realm "ARTEX private access"; redirect to artex-64-177-59-135.sslip.io|64.177.59.135.vultrusercontent.com artex-64-177-59-135.sslip.io
+66.42.86.61|443|console|Vultr Holdings|Vultr Holdings, LLC|2026-11-06|realm "ARTEX access gate"|66.42.86.61.vultrusercontent.com
+66.154.100.50|443|console|United States|ASSERTIVENET|2026-12-01|realm "ARTEX Restricted"|66.154.100.50.static.quadranet.com
+66.179.31.38|8787|console|United States|BL Networks|2026-11-12|realm "ARTEX Restricted"|
+66.179.31.136|8787|console|United States|BL Networks|2026-11-12|realm "ARTEX"|
+68.64.179.48|80|console|PacketExchange|PacketExchange, Inc|2026-12-01|redirect to artex.68.64.179.48.nip.io|
+69.48.229.205|8787|console|United States|BL Networks|2026-11-21|realm "ARTEX Restricted"|
+69.235.133.208|9447,9446,9445,9443,9444|console|China|Ningxia West Cloud Data Technolo|2026-11-27|realm "ARTEX"|ec2-69-235-133-208.cn-northwest-1.compute.amazonaws.com.cn
+74.81.48.172|18788|console|Perfect International|Perfect International, Inc|2026-12-01|realm "ARTEX"|
+77.42.15.133|443|console|Finland|Hetzner Online GmbH|2026-11-28|realm "ARTEX"|static.133.15.42.77.clients.your-server.de artex.stark-its.de
+78.17.93.232|80|console|Ireland|Rica Web Services|2026-11-27|realm "ARTEX Access Restricted"|232.93.17.78.mtl2.servers.guru
+80.90.189.238|80|console|Russian Federation|lease for Timeweb|2026-11-28|redirect to artex-ex.axiomica.io|
+81.168.62.240|80|console|United Kingdom|Private Customer|2026-11-06|realm "ARTEX 前置认证"|
+81.169.220.176|443|console|Germany|Strato GmbH|2026-11-29|realm "ARTEX"|artex.hvequestrian.com h3012874.stratoserver.net
+82.64.4.131|80|console|France|Free SAS|2026-11-29|realm "ARTEX Private"|yer1.hd.free.fr
+82.148.239.221|443|console|United Kingdom|NetCrafters OU|2026-12-01|realm "tre-artex test"|tre-artex.ru www.tre-artex.ru
+82.158.192.21|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.24|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.34|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.38|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.74|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.75|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.104|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.105|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.106|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.113|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.120|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.121|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.127|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.131|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|servernew.sf-notificati0ns.com
+82.158.192.136|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.159|80|console|Spain|Trunk Networks LTD|2026-11-25|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.217|80|console|Spain|Trunk Networks LTD|2026-11-27|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.192.218|80|console|Spain|Trunk Networks LTD|2026-11-26|realm "ARTEX Gateway"|dedicated.vsys.host
+82.158.193.227|80|console|Spain|Trunk Networks LTD|2026-11-24|realm "ARTEX"|dedicated.vsys.host
+82.158.196.83|80|console|Spain|Trunk Networks LTD|2026-12-01|realm "ARTEX"|dedicated.vsys.host
+83.229.121.12|9000|console|Hong Kong|L-L-IX|2026-11-12|realm "ARTEX Console"|
+83.229.123.170|8090|console|Hong Kong|L-L-IX|2026-12-01|realm "ARTEX"|
+84.200.73.185|8787|console|Germany|firstcolo GmbH|2026-11-19|realm "ARTEX"|
+84.247.159.125|9003|operator-service|Germany|Contabo GmbH|2026-11-15|X-Listener: artex-i1048110|vmi3676315.contaboserver.net
+85.189.41.53|80|console|United Kingdom|LucidaCloud Limited|2026-12-01|realm "ARTEX Admin"|85-189-41-53.kened.managedbroadband.co.uk
+85.189.59.108|8787,80,443|console|United Kingdom|LucidaCloud Limited|2026-12-01|realm "ARTEX"; X-Cline-Instance: yecao-artex|unknown.griffin.com
+86.107.168.225|80|console|Canada|Rica Web Services|2026-11-26|realm "ARTEX Access Restricted"|225.168.107.86.mtl5.servers.guru
+87.120.93.248|80|console|Lithuania|H2NEXUS LTD|2026-12-01|realm "ARTEX Console"|s309342.love-is.nexus
+88.216.188.117|443|console|United States|Company 64d34573Gz9YjyWz|2026-12-01|realm "ARTEX"|ip-88-216-188-117.010.ptr.cherryservers.net
+91.92.47.26|443|console|United Kingdom|TechTies Inc.|2026-11-30|realm "ARTEX"|
+91.98.106.33|443|console|United Arab Emirates|Hetzner Online GmbH|2026-12-01|realm "ARTEX"|static.33.106.98.91.clients.your-server.de
+91.98.146.154|443|console|United Arab Emirates|INFRA-AW|2026-12-01|realm "ARTEX"|static.154.146.98.91.clients.your-server.de
+91.110.232.7|55000|image-registry|United Kingdom|Globaldata Investments INC|2026-11-30|registry hosts ARTEX builds: ruoji6/artex autumn27/scopesentry the0n3/rce-labs|
+91.229.78.35|8787|console|Ukraine|Zemlyaniy Dmitro Leonidovich|2026-11-19|realm "ARTEX"|
+92.63.180.17|80|console|Thailand|Swift Server Tech Limited|2026-11-17|realm "ARTEX Restricted"|
+93.152.214.168|443|console|United States|MillenialHost Limited|2026-11-26|realm "ARTEX Admin"|
+96.44.159.220|8787|console|United States|HostPapa|2026-11-04|realm "ARTEX"|96-44-159-220-host.colocrossing.com
+96.126.176.37|8787|console|United States|Internet Utilities NA LLC|2026-11-30|X-Artex-Auth|96-126-176-37.aceips.com
+96.126.176.136|8787|console|United States|Internet Utilities NA LLC|2026-12-01|X-Artex-Auth|96-126-176-136.aceips.com
+98.159.102.208|8787|console|United States|IDC|2026-11-12|realm "ARTEX"|static.98.159.102.208.hostname.com
+101.34.205.108|443|console|Tencent Cloud Computing (Beijing) Co.|Tencent Cloud Computing (Beijing|2026-11-20|realm "artex"|
+101.36.109.248|8787|console|Hong Kong|UCLOUD INFORMATION TECHNOLOGY (H|2026-11-29|realm "ARTEX"|
+101.43.61.123|443|console|Tencent Cloud Computing (Beijing) Co.|Tencent Cloud Computing (Beijing|2026-11-27|realm "ARTEX-TEST"|xey.asia
+101.55.59.160|55667|console|Hong Kong|KOREA DATA|2026-12-01|realm "ARTEX Access"|
+103.30.79.49|8787|console|Hong Kong|VH Global Limited|2026-11-03|realm "ARTEX Authentication"|
+103.114.163.152|80|console|United States|Hosteons.com|2026-11-30|realm "ARTEX"|vps43387102.hosteons.net
+103.114.163.188|80|console|United States|Hosteons.com|2026-11-30|realm "ARTEX Restricted"|vps74963461.hosteons.net
+103.118.243.100|8911|console|Hong Kong|Sakura Network Limited|2026-12-01|realm "artex package download"|
+103.213.248.181|80|console|Japan|QY (JAPAN) LTD|2026-11-30|realm "ARTEX Gateway" (host page)|
+103.214.172.39|443|console|Hong Kong YunLiFang Co.|Hong Kong YunLiFang Co., Limited|2026-12-01|realm "ARTEX"|www.aidog.lol aidog.lol
+103.230.14.10|8787|console|Japan|135-0061 Tokyo, Koto, 6 Chome 2 |2026-12-01|X-Artex-Auth|103.230.14.10.layerdns.com
+103.236.80.53|8787|console|Sichuan Xiaoteyun Technology Co.|Sichuan Xiaoteyun Technology Co.|2026-11-30|redirect to artex-cn.otoken.pro|
+103.242.2.204|8801|operator-service|Hong Kong|Rainbow network limited|2026-11-30|ESMTP artex-rcpt-relay 1.0.0; Server artex-fixture/1 Python/3.10.12|spk.laws.ms
+103.242.3.46|19080|console|Hong Kong|Rainbow network limited|2026-11-06|X-Artex-Marker|spk.laws.ms
+104.192.80.25|8889|console|United States|Dignitas Technology Inc|2026-11-23|realm "artex"|
+104.251.181.197|8443|console|United States|SKN Subnet Telecom Ltd|2026-11-30|realm "ARTEX alertas"|
+106.13.28.176|8787|console|Beijing Baidu Netcom Science and Technology Co.|Beijing Baidu Netcom Science and|2026-12-01|X-Artex-Auth|
+107.149.182.14|443|console|United States|PEG TECH INC|2026-11-26|Vary X-Artex-Key|
+107.149.182.15|443|console|United States|PEG TECH INC|2026-11-28|Vary X-Artex-Key|
+107.161.86.90|8787|console|United States|HostPapa|2026-11-28|realm "ARTEX"|107-161-86-90-host.colocrossing.com
+107.172.176.220|8787|console|United States|HostPapa|2026-11-25|X-Artex-Auth|107-172-176-220-host.colocrossing.com
+107.174.39.59|8080|console|United States|HostPapa|2026-11-11|realm "ARTEX"|107-174-39-59-host.colocrossing.com
+107.175.87.4|8787|console|United States|HostPapa|2026-12-01|X-Artex-Auth|107-175-87-4-host.colocrossing.com
+109.66.243.154|8787|console|Israel|HOSTKEY B.V.|2026-12-01|realm "ARTEX"|
+110.42.188.74|443|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-12-01|realm "ARTEX 访问认证"|
+110.42.229.253|80|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-12-01|realm "ARTEX"|
+111.68.15.53|8900|console|Hong Kong|Netsec|2026-11-22|Server ARTEX-FileServer|
+111.228.45.87|8787|console|China|B block 16 layer|2026-12-01|realm "ARTEX"|
+111.228.56.252|443|console|China|B block 16 layer|2026-11-30|realm "ARTEX"|
+111.231.106.149|443|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-11-30|X-Artex-Auth|
+113.45.22.170|8787|console|China|Huawei Public Cloud Service (Hua|2026-11-21|Server artex-authd|ecs-113-45-22-170.compute.hwclouds-dns.com
+114.66.41.129|443|console|China|Beijing Yunlin Network Technolog|2026-11-30|X-Artex-Auth|
+115.159.34.155|8787|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-12-01|X-Artex-Auth|
+116.181.10.212|18080|console|China|China United Network Communicati|2026-11-24|realm "ARTEX"|
+117.55.229.137|8787|console|Australia|UberGlobal UBRCBRVL389-420|2026-12-01|X-Artex-Auth|
+117.72.64.46|443|console|Beijing Jingdong 360 Degree E-commerce Co.|Beijing Jingdong 360 Degree E-co|2026-11-28|realm "ARTEX"|
+118.195.133.234|80|console|Guangxi SeeHu Technology Co.|Guangxi SeeHu Technology Co., Lt|2026-11-27|realm "ARTEX"|
+119.45.105.71|8787|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-11-13|realm "ARTEX 401 Authentication"|
+120.53.223.242|8787|console|China|Shandong Servsd Technology Co. L|2026-12-01|realm "Artex Restricted"|
+122.51.46.17|8787|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-11-30|realm "ARTEX"|
+122.114.225.205|8787|console|Zhengzhou GIANT Computer Network Technology Co.|Zhengzhou GIANT Computer Network|2026-12-01|X-Artex-Auth|
+123.58.198.236|8787|console|Viet Nam|UCLOUD INFORMATION TECHNOLOGY (H|2026-12-01|X-Artex-Auth|
+124.70.98.81|8443|console|China|Huawei Public Cloud Service (Hua|2026-11-30|realm "ARTEX"|ecs-124-70-98-81.compute.hwclouds-dns.com
+124.220.188.136|8787|console|Tencent cloud computing (Beijing) Co.|Tencent cloud computing (Beijing|2026-12-01|realm "ARTEX"|
+124.243.189.69|10443|console|Singapore|Huawei-Cloud-SG|2026-11-30|realm "ARTEX Gateway"|ecs-124-243-189-69.compute.hwclouds-dns.com
+130.94.13.163|443|console|United States|LIGHT NODE LIMITED|2026-12-01|realm "ARTEX"|
+130.94.24.38|80|console|United States|LIGHT NODE LIMITED|2026-11-28|realm "ARTEX"|
+130.94.94.47|80|console|United States|LIGHT NODE LIMITED|2026-11-30|realm "ARTEX"|
+130.94.95.24|443|console|United States|LIGHT NODE LIMITED|2026-11-27|realm "ARTEX"|
+130.94.112.225|80|console|United States|LIGHT NODE LIMITED|2026-11-30|realm "ARTEX"|
+134.122.134.69|443|console|Hong Kong|CTG Server Ltd.|2026-11-30|X-Artex-Auth|centoos.com
+134.122.134.70|8787,443|console|Hong Kong|CTG Server Ltd.|2026-11-30|X-Artex-Auth|centoos.com
+134.122.134.78|8787,443|console|Hong Kong|CTG Server Ltd.|2026-11-29|X-Artex-Auth|centoos.com
+134.122.137.132|8787|console|Japan|CTG Server Ltd.|2026-11-21|realm "ARTEX"|
+134.122.152.202|9443|console|Japan|CTG Server Ltd.|2026-11-11|realm "ARTEX"|
+134.122.169.14|8901|console|Hong Kong|CTG Server Ltd.|2026-12-01|Server artex-oob/1.0 Python/3.6.8|
+137.220.181.189|443|console|Japan|CTG Server Ltd.|2026-12-01|realm "ARTEX"|
+137.220.205.17|8787|console|Hong Kong|CTG Server Ltd.|2026-12-01|X-Artex-Auth|
+137.220.205.114|8787|console|Hong Kong|CTG Server Ltd.|2026-12-01|X-Artex-Auth|
+138.68.47.236|443|console|DigitalOcean|DigitalOcean, LLC|2026-12-01|realm "ARTEX"|
+139.9.143.50|80|console|China|Huawei Public Cloud Service (Hua|2026-12-01|realm "ARTEX Restricted"|ecs-139-9-143-50.compute.hwclouds-dns.com
+139.9.200.89|443|console|China|Huawei Public Cloud Service (Hua|2026-12-01|X-Artex-Auth|ecs-139-9-200-89.compute.hwclouds-dns.com
+139.162.40.118|80|console|Linode|Linode, LLC|2026-11-29|realm "ARTEX"|139-162-40-118.ip.linodeusercontent.com
+139.162.40.209|443|console|Linode|Linode, LLC|2026-11-30|X-Artex-Auth|139-162-40-209.ip.linodeusercontent.com
+140.210.13.29|443|console|China|HanMing Group Limited|2026-11-21|realm "ARTEX Private"|
+140.210.15.208|8787|console|China|HanMing Group Limited|2026-12-01|X-Artex-Auth|
+142.11.225.6|10000|console|United States|HostPapa|2026-11-15|realm "ARTEX"|
+143.92.39.43|443|console|Hong Kong|CTG Server Ltd.|2026-11-24|realm "ARTEX"|
+144.31.7.211|80|console|United States|H2NEXUS CLOUD SERVICES FZCO|2026-11-28|realm "ARTEX Console"|s356054.love-is.nexus
+145.239.194.18|8787|console|France|OVH SAS|2026-12-01|X-Artex-Auth|ns3195063.ip-145-239-194.eu
+146.56.198.215|80|console|Tencent Cloud Computing (Beijing) Co.|Tencent Cloud Computing (Beijing|2026-11-12|realm "ARTEX"|
+146.103.50.217|443|console|Netherlands|Blockchain Creek|2026-12-01|realm "ARTEX"|
+147.90.205.97|443|console|United States|Company 655e5fc8eNNWHV3A|2026-12-01|realm "ARTEX"|
+147.124.215.108|8787|console|Majestic Hosting Solutions|Majestic Hosting Solutions, LLC|2026-11-30|realm "ARTEX"|pantheon-i.com
+147.124.221.69|443|console|Majestic Hosting Solutions|Majestic Hosting Solutions, LLC|2026-12-01|realm "ARTEX eeN2D5N0vGfqDLYvEB8IOaw7"|
+148.135.91.226|443|console|United States|Company 64d3456fRJhdnz7J|2026-11-30|realm "ARTEX"|
+148.251.253.126|5000|image-registry|Germany|Openwave Messaging GmbH|2026-11-22|registry hosts ARTEX builds: artex-mcp artex-poc/proof artex-runtime artex-ui i11741-poc|static.126.253.251.148.clients.your-server.de
+149.88.66.95|8787|console|Cogent Communications|Cogent Communications, LLC|2026-12-01|X-Artex-Auth|
+149.88.69.228|8787|console|Cogent Communications|Cogent Communications, LLC|2026-11-30|realm "ARTEX"|
+149.88.73.92|8090|console|Cogent Communications|Cogent Communications, LLC|2026-12-01|realm "ARTEX"|
+149.104.27.140|443|console|Hong Kong|STARCLOUD GLOBAL PTE. LTD.|2026-11-23|realm "ARTEX"|usetokens.art
+149.104.31.69|8787|console|Hong Kong|STARCLOUD GLOBAL PTE. LTD.|2026-11-30|realm "ARTEX"|
+149.202.64.73|443|console|France|OVH SAS|2026-11-30|realm "ARTEX"|ns3006550.ip-149-202-64.eu
+150.5.140.203|443|console|Hong Kong|BYTEPLUS|2026-11-13|realm "ARTEX Restricted"|
+153.76.248.73|8787|console|Kamatera|Kamatera, Inc.|2026-11-25|realm "ARTEX"|
+154.12.94.161|8790|console|Cogent Communications|Cogent Communications, LLC|2026-12-01|X-Artex-Auth|
+154.26.214.22|443|console|United States|KURUN CLOUD INC|2026-11-26|realm "ARTEX"|
+154.26.214.75|443|console|Cogent Communications|Cogent Communications, LLC|2026-11-20|realm "ARTEX"|
+154.36.158.34|6080|console|United States|NetLab Global|2026-11-18|realm "ARTEX Browser"|
+154.219.118.196|1234|console|Hong Kong|cognetcloud INC|2026-11-30|X-Artex-Auth|
+156.233.235.164|8787|console|United States|I LAYER LIMITED|2026-12-01|realm "ARTEX"|
+156.234.100.66|443|console|Hong Kong|cf-validation: 655d02a1-9026-43f|2026-12-01|realm "ARTEX - Authorized Access Only"|
+156.239.47.73|8790|console|United States|AROSSCLOUD INC.|2026-12-01|Server artex-updates/1 Python/3.10.12|
+156.240.52.251|8790|console|Hong Kong|Zillion Network Inc.|2026-11-28|Server ARTEX-KB/1.0 Python/3.12.3|
+156.240.236.18|443|console|Hong Kong|Tcloudnet|2026-12-01|realm "ARTEX Restricted"|
+156.247.40.47|8787|console|RedLuff|RedLuff, LLC|2026-12-01|realm "ARTEX"|
+158.220.83.23|80|console|United Kingdom|Contabo GmbH|2026-11-13|realm "ARTEX Admin"|vmi3662865.contaboserver.net
+158.247.231.144|443|console|The Constant Company|The Constant Company, LLC|2026-11-30|realm "ARTEX"|158.247.231.144.vultrusercontent.com
+159.195.31.15|8787|console|Denmark|netcup GmbH|2026-11-29|Server artex|v2202511290309405508.ultrasrv.de
+160.30.98.170|8787|console|Simple Information|Simple Information, Inc.|2026-11-16|realm "ARTEX"|160-30-98-170.dynamic-ip.formosabroadband.net
+162.35.242.184|80|console|United States|RoyaleHosting BV|2026-12-01|realm "ARTEX Access Restricted"|184.242.35.162.nl205.servers.guru
+162.251.94.66|443|console|Hong Kong|G NETWORK LLC|2026-11-30|realm "ARTEX"|162-251-94-66.sslip.io
+165.154.231.217|8787|console|Japan|Scloud Pte Ltd|2026-11-24|X-Artex-Auth|
+165.154.233.85|8083|console|Philippines|Scloud Pte Ltd|2026-12-01|realm "ARTEX Restricted"|
+167.253.64.226|80|console|United States|Solid Systems LLC|2026-11-30|X-Artex-Auth|226-64-253-167.static.solidrdns.com
+167.253.156.116|8787|console|United States|365 Group LLC|2026-11-03|realm "ARTEX"|
+168.93.199.71|80|console|United States|Internet Utilities NA LLC|2026-12-01|realm "ARTEX Access"|168-93-199-71.aceips.com
+170.39.194.12|8787|console|Rackdog|Rackdog, LLC|2026-12-01|X-Artex-Auth|
+170.62.130.32|80|console|United States|Internet Utilities NA LLC|2026-11-18|realm "ARTEX Restricted Access"|170-62-130-32.aceips.com
+170.205.38.164|80|console|HostHatch|HostHatch, LLC|2026-11-29|realm "ARTEX"|avkenco.com
+173.249.220.107|8787|console|tzulo|tzulo, inc.|2026-12-01|realm "ARTEX"|
+178.105.25.211|443|console|United Kingdom|INFRA-AW|2026-11-29|realm "ARTEX"|static.211.25.105.178.clients.your-server.de
+180.178.56.10|8787|console|United States|Netsec Limited|2026-11-27|realm "ARTEX"|
+180.178.58.154|8787|console|United States|NETSEC|2026-12-01|X-Artex-Auth|
+180.178.58.155|8787|console|United States|NETSEC|2026-12-01|X-Artex-Auth|
+180.178.58.156|8787|console|United States|NETSEC|2026-11-28|X-Artex-Auth|
+180.178.58.157|8787|console|United States|Netsec Limited|2026-11-24|realm "artex"|
+180.178.58.158|8787|console|United States|NETSEC|2026-11-30|X-Artex-Auth|
+182.16.14.115|80|console|Hong Kong|Netsec Limited|2026-11-30|realm "ARTEX Restricted"|
+182.16.98.88|8787|console|Hong Kong|Netsec Limited|2026-12-01|X-Artex-Auth|
+182.16.98.91|8787|console|Hong Kong|Netsec Limited|2026-12-01|X-Artex-Auth|
+182.92.185.200|443|console|Aliyun Computing Co.|Aliyun Computing Co., LTD|2026-11-30|realm "ARTEX access"|
+182.160.55.67|443|console|Indonesia|Huawei Cloud Indonesia POP|2026-11-30|realm "ARTEX Gateway"|ecs-182-160-55-67.compute.hwclouds-dns.com
+185.8.104.8|443|console|Lithuania|UAB "Cherry Servers"|2026-11-28|realm "artex"|ip-185-8-104-8.001.ptr.cherryservers.net
+185.143.228.53|80,443|console|United States|Virtarix (FZC)|2026-11-24|realm "ARTEX Console"|
+185.173.92.50|8787|console|Russian Federation|Adman LLC|2026-12-01|X-Artex-Auth|
+185.190.53.243|443|console|Germany|Cloud Software - FZCO|2026-11-30|realm "ARTEX"|artex.dvedev.ru scope.dvedev.ru
+185.216.116.143|8787|console|Hong Kong|Law's Cloud Infrastructure Limit|2026-11-30|X-Artex-Auth|
+185.254.97.230|443|console|Germany|dataforest GmbH|2026-11-25|realm "ARTEX"|b4um.xyz
+187.53.82.16|443|console|Brazil|CTCSCI TECH LIMITED|2026-11-23|realm "ARTEX - Restricted"|
+191.96.39.33|8790|console|United States|Company 64d34521K7wWDTwy|2026-11-24|Server ARTEX-Gateway/2.0 Python/3.10.12|
+191.223.217.212|8443|console|Brazil|DMIT Cloud Services|2026-11-23|Server artex-cb Python/3.14.4|host-by.dmit.com
+192.25.102.243|8443|console|United States|Internet Utilities NA LLC|2026-11-24|realm "ARTEX"|
+192.74.254.37||operator-service|United States|PEG TECH INC|2026-11-28|ARTEX-C2 listener up|
+192.210.226.251|8787|console|United States|RackNerd LLC|2026-12-01|realm "ARTEX Console"|192-210-226-251-host.colocrossing.com
+192.236.187.90|8787|console|United States|HostPapa|2026-12-01|realm "ARTEX"|
+194.14.217.65|80,443|console|Romania|EDIS GmbH|2026-12-01|realm "ARTEX Restricted"|65.217.14.194.static.edisglobal.com
+195.177.94.59|18080|console|France|Pitline Ltd|2026-11-20|realm "ARTEX"|59.94.177.195.in-addr.arpa
+198.135.49.18|443|console|Majestic Hosting Solutions|Majestic Hosting Solutions, LLC|2026-12-01|realm "ARTEX"|
+200.222.234.12|443|console|Brazil|HONG KONG COMMUNICATIONS INTERNA|2026-11-30|realm "ARTEX"|
+200.222.234.59|443|console|Brazil|HONG KONG COMMUNICATIONS INTERNA|2026-12-01|realm "ARTEX"|
+200.222.234.88|443|console|Brazil|HONG KONG COMMUNICATIONS INTERNA|2026-11-30|realm "ARTEX"|
+202.182.122.155|8787|console|Japan|TYO_VULTR_CUST|2026-12-01|X-Artex-Auth|202.182.122.155.vultrusercontent.com
+203.88.118.192|8028|console|Australia|5G NETWORK OPERATIONS PTY LTD|2026-11-14|realm "ARTEX"|
+203.88.124.69|443,8787|console|Australia|5G NETWORK OPERATIONS PTY LTD|2026-12-01|realm "ARTEX"|
+204.0.57.13|443|console|NTT America|NTT America, Inc.|2026-12-01|realm "ARTEX Restricted"|204.0.57.13.sslip.io
+204.194.49.181|8443|console|United States|Decision Focus Incorporated|2026-11-21|Server ARTEX-Replay-Portal/2.0 Python/3.14.4|
+204.194.50.37|443|console|United States|Decision Focus Incorporated|2026-11-06|realm "ARTEX Restricted Access"|
+204.194.50.136|80|console|United States|Decision Focus Incorporated|2026-12-01|X-Artex-Auth|
+204.194.54.78|80|console|United States|Decision Focus Incorporated|2026-11-07|realm "Restricted Area - ARTEX"|
+206.119.160.138|443,80|console|Cogent Communications|Cogent Communications, LLC|2026-12-01|X-Artex-Cache|
+206.119.178.109|8443,8787|console|Cogent Communications|Cogent Communications, LLC|2026-12-01|X-Artex-Auth|
+207.56.11.102|80|console|NTT America|NTT America, Inc.|2026-11-10|realm "ARTEX Restricted"|
+207.56.11.109|80|console|NTT America|NTT America, Inc.|2026-11-09|realm "ARTEX Restricted"|
+207.56.119.79|8899|console|NTT America|NTT America, Inc.|2026-11-03|Server artex-upload/1.0 Python/3.12.3|
+207.57.126.196|80,443,8787|console|NTT America|NTT America, Inc.|2026-11-10|realm "ARTEX"; X-Cline-Instance: yecao-artex|
+208.92.93.68|8787|console|United States|zbusa LLC|2026-12-01|X-Artex-Auth|
+208.92.93.69|8787|console|United States|zbusa LLC|2026-12-01|X-Artex-Auth|
+212.17.238.218|443|console|Germany|YUNYOO LTD|2026-11-29|realm "ARTEX"|
+212.47.70.10|8099|console|Germany|Contabo GmbH|2026-11-04|realm "Artex Backup"; Server artex-serve|vmi3712441.contaboserver.net
+216.236.33.88|443|console|United States|Eons Data Communications Limited|2026-11-28|realm "ARTEX"|
+216.236.33.89|443|console|United States|Eons Data Communications Limited|2026-11-29|realm "ARTEX"|
+217.60.196.160|443,80|console||Gold IP L.L.C-FZ administers the|2026-11-28|realm "ARTEX"|
+220.255.32.4|9001|console|Singapore|SINGTEL BUSINESS INTERNET|2026-11-07|realm "ARTEX"|bb220-255-32-4.singnet.com.sg
+223.26.59.200|18790|console|Hong Kong|MEGA-II IDC|2026-11-29|realm "artex restricted"|
+223.223.219.127|8787|console|Hong Kong|vps hosting|2026-12-01|X-Artex-Auth|223.223.219.127.layerdns.cloud

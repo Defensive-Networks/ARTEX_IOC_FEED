@@ -1,0 +1,574 @@
+indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
+1.14.96.177,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,X-Artex-Auth (Tencent cloud computing (Beijing)),Shodan 2026-12-01
+1.15.59.173,ipv4,block,artex-operator-service,80,2026-11-26,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,Server: artex-oast/1.0 Python/3.12.3 (Tencent cloud computing (Beijing)),Shodan 2026-11-26
+1.15.226.7,ipv4,block,artex-console,80,2026-11-30,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX' (Tencent cloud computing (Beijing)),Shodan 2026-11-30
+1.94.166.13,ipv4,block,artex-console,80,2026-11-21,55990,HWCSNET - Huawei Cloud Service data center,realm 'ARTEX Auth' (Beijing Teletron Telecom Enginee),Shodan 2026-11-21
+2.26.7.122,ipv4,block,artex-console,80,2026-11-29,215439,PLAY2GO-NET PLAY2GO INTERNATIONAL LIMITED,realm 'ARTEX' (play2go.cloud - Cheap and reliab; United Kingdom),Shodan 2026-11-29
+2.26.225.135,ipv4,block,attacker-vps,80,,201988,VPSPay-ASN VPSPay Networks LTD,Stolen credentials + wide probing/spraying (VPSPay Networks),Wiz
+2.26.225.235,ipv4,block,attacker-vps,80,,201988,VPSPay-ASN VPSPay Networks LTD,Stolen credentials + wide probing/spraying (VPSPay Networks),Wiz
+2.26.226.17,ipv4,block,attacker-vps,80,,201988,VPSPay-ASN VPSPay Networks LTD,Stolen credentials + wide probing/spraying (VPSPay Networks),Wiz
+2.29.208.245,ipv4,block,artex-console,80,2026-12-01,24940,HETZNER-AS Hetzner Online GmbH,realm 'ARTEX - restricted access' (Hetzner Online GmbH; United Kingdom),Shodan 2026-12-01
+2.57.241.174,ipv4,block,artex-console,80,2026-11-03,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX' (Trunk Networks LTD; Singapore),Shodan 2026-11-03
+3.25.96.80,ipv4,block,artex-console,80,2026-11-16,16509,"AMAZON-02 - Amazon.com, Inc.",Server artex (Amazon Technologies Inc.; Australia),Shodan 2026-11-16
+3.136.234.44,ipv4,block,artex-console,80,2026-11-16,16509,"AMAZON-02 - Amazon.com, Inc.",X-Artex-UI-Revision; redirect to artex.w0x7ce.eu (host page) (Amazon Technologies Inc.; United States),Shodan 2026-11-16
+5.175.233.215,ipv4,block,artex-console,80,2026-11-30,48314,IP-PROJECTS Michael Sebastian Schinzel trading as IP-Projects GmbH Co. KG,realm 'ARTEX' (noezIplease; Germany),Shodan 2026-11-30
+5.181.181.168,ipv4,block,attacker-vps,80,,211673,Mynymbox Mynymbox Hosting LLC,Used with stolen cloud credentials (Mynymbox),Wiz
+8.134.193.134,ipv4,block,artex-console,80,2026-12-01,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",realm 'ARTEX Restricted Access' (Aliyun Computing Co.LTD; China),Shodan 2026-12-01
+8.208.101.210,ipv4,monitor,cloud-shared,30,,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",Stolen credentials (Alibaba Cloud - reassignment likely),Wiz
+8.216.54.254,ipv4,block,artex-console,80,2026-12-01,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",X-Artex-Auth (Alibaba Cloud (Singapore) Privat; Japan),Shodan 2026-12-01
+8.219.82.21,ipv4,block,payload-host,80,,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",Serves yuze-Windows-X64.exe (Alibaba Cloud),HackForLab
+8.222.148.117,ipv4,monitor,cloud-shared,30,,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",Stolen credentials (Alibaba Cloud - reassignment likely),Wiz
+13.140.39.150,ipv4,block,artex-console,80,2026-12-01,40021,CONTABO-40021 - Contabo Inc.,X-Artex-Auth (Contabo GmbH; United States),Shodan 2026-12-01
+20.205.40.141,ipv4,block,artex-image-registry,80,2026-12-01,8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,registry hosts ARTEX builds: mianhuatang11/artex ruoji6/artex (Microsoft Corporation; Hong Kong),Shodan 2026-12-01
+23.94.184.13,ipv4,block,artex-console,80,2026-11-30,36352,AS-COLOCROSSING - HostPapa,realm 'ARTEX' (HostPapa; United States),Shodan 2026-11-30
+23.134.124.241,ipv4,block,artex-console,80,2026-11-29,36744,ELYSIA - Valex Cloud LLC,X-Artex-Config (Elysia Cloud; United States),Shodan 2026-11-29
+23.158.220.98,ipv4,monitor,proxy,30,,7361,DATAZONE - DataZone Networks LLC,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+23.225.198.146,ipv4,block,artex-console,80,2026-11-29,40065,CNSERVERS - CNSERVERS LLC,X-Artex-Auth (CloudRadium L.L.C; United States),Shodan 2026-11-29
+23.248.203.0/24,cidr,block_ranges,artex-console-range,60,,138415,YANCYLIMITED-AS-HK - Yancy Limited,C3 RedLuff/Yancy operator (AS138415),SOCRadar
+23.248.226.250,ipv4,monitor,proxy,30,,138415,YANCYLIMITED-AS-HK - Yancy Limited,Work server / proxy - MMD T3,Zscaler via MMD
+23.248.226.251,ipv4,monitor,proxy,30,,138415,YANCYLIMITED-AS-HK - Yancy Limited,Work server / proxy - MMD T3,Zscaler via MMD
+23.248.226.252,ipv4,monitor,proxy,30,,138415,YANCYLIMITED-AS-HK - Yancy Limited,Work server / proxy - MMD T3,Zscaler via MMD
+23.248.226.253,ipv4,monitor,proxy,30,,138415,YANCYLIMITED-AS-HK - Yancy Limited,Work server / proxy - MMD T3,Zscaler via MMD
+23.248.226.254,ipv4,monitor,proxy,30,,138415,YANCYLIMITED-AS-HK - Yancy Limited,Work server / proxy - MMD T3,Zscaler via MMD
+23.248.249.90,ipv4,monitor,proxy,30,,138415,YANCYLIMITED-AS-HK - Yancy Limited,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+23.254.158.183,ipv4,block,artex-console,80,2026-11-24,36352,AS-COLOCROSSING - HostPapa,realm 'ARTEX' (RackNerd LLC; United States),Shodan 2026-11-24
+31.22.91.125,ipv4,block,artex-console,80,2026-12-01,30893,NOACKHOSTING-AS No ACK Group Holding AB,Server artex (No ACK Group Holding AB; Sweden),Shodan 2026-12-01
+31.22.91.156,ipv4,monitor,scanner,30,,30893,NOACKHOSTING-AS No ACK Group Holding AB,Campaign 1 (AI API key theft) - Oct 14-19 2026,AWS Threat Intelligence
+31.40.205.155,ipv4,block,artex-operator-service,80,2026-12-01,209737,AS209737 Meric Internet Teknolojileri A.S.,Server: ARTEX-Pool/1.0 Python/3.14.4; realm 'ARTEX' (Merhaba Internet; Turkey),Shodan 2026-12-01
+31.57.51.146,ipv4,block,artex-console,80,2026-11-30,138648,ASLINE-AS-AP - ASLINE Global Exchange,realm 'ARTEX' (Company 68626952kBebSNgu; Germany),Shodan 2026-11-30
+31.77.229.35,ipv4,block,artex-host,80,,218877,GUARD Samuel Dierich,ARTEX server (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar
+31.207.4.75,ipv4,block,artex-console,80,2026-11-08,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX' (Trunk Networks LTD; United States),Shodan 2026-11-08
+31.222.250.35,ipv4,block,artex-console,80,2026-11-29,217987,XYBERWAVE XYBER WAVE TRADE MARKETING - FZCO,realm 'ARTEX DB panel'; Server artex-dbpanel/1.0 Python/3.13.5 (Xyber Wave Trade Marketing - F; Russian Federation),Shodan 2026-11-29
+36.50.135.20,ipv4,block,artex-console,80,2026-11-05,150862,,realm 'ARTEX Authentication' (LIEN CLOUD TECHNOLOGY COMPANY LI; Viet Nam),Shodan 2026-11-05
+36.99.161.186,ipv4,block,artex-console,80,2026-12-01,137687,"CHINATELECOM-HENAN-LUOYANG-IDC - Luoyang, Henan Province, P.R.China.",realm 'ARTEX' (CHINANET henan province network; China),Shodan 2026-12-01
+36.133.89.149,ipv4,block,artex-console,80,2026-12-01,56041,CMNET-Zhejiang-AP - China Mobile communications corporation,realm 'ARTEX' (China Mobile Communications Grou),Shodan 2026-12-01
+36.138.222.181,ipv4,block,artex-console,80,2026-11-29,56041,CMNET-Zhejiang-AP - China Mobile communications corporation,realm 'ARTEX' (China Mobile Communications Grou),Shodan 2026-11-29
+36.140.27.98,ipv4,block,artex-console,80,2026-12-01,56041,CMNET-Zhejiang-AP - China Mobile communications corporation,realm 'ARTEX' (China Mobile Communications Grou),Shodan 2026-12-01
+37.77.150.119,ipv4,block,attacker-vps,80,,198953,proton66 Proton66 OOO,Used with stolen cloud credentials (Proton66),Wiz
+38.11.56.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600),SOCRadar
+38.11.63.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600),SOCRadar
+38.11.173.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C1 PEG TECH (AS54600) dense ARTEX console fleet,SOCRadar
+38.11.173.11,ipv4,block,artex-console,80,2026-11-27,54600,PEG-SV - PEG TECH INC,Server artex-export/1.0 Python/3.12.3 (Cogent Communications; LLC),Shodan 2026-11-27
+38.11.221.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C1 PEG TECH (AS54600) dense ARTEX console fleet,SOCRadar
+38.12.72.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600),SOCRadar
+38.12.90.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600),SOCRadar
+38.38.166.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600); HackForLab recommends blocking,SOCRadar; HackForLab
+38.38.166.97,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.166.98,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.166.99,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.166.120,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.166.121,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.166.122,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.174.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600); HackForLab recommends blocking,SOCRadar; HackForLab
+38.38.174.129,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.174.130,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.174.131,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.174.132,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.174.133,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.174.134,ipv4,block,c2,80,,54600,PEG-SV - PEG TECH INC,C&C server,HackForLab
+38.38.175.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600),SOCRadar
+38.38.190.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600),SOCRadar
+38.45.125.0/24,cidr,block_ranges,artex-console-range,60,,22427,,Certificate-bound ARTEX cluster (5 hosts),SOCRadar
+38.54.85.138,ipv4,block,artex-console,80,2026-12-01,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,X-Artex-Auth (Kaopu Cloud HK Limited; Hong Kong),Shodan 2026-12-01
+38.55.131.38,ipv4,block,artex-console,80,2026-11-29,402169,USCLOUD INC - Uscloud Inc,realm 'ARTEX' (PEG TECH INC; United States),Shodan 2026-11-29
+38.55.148.251,ipv4,block,artex-console,80,2026-12-01,400619,AROSS-AS - AROSSCLOUD INC.,realm 'ARTEX Console' (PEG TECH INC; United States),Shodan 2026-12-01
+38.60.171.80,ipv4,block,artex-console,80,2026-11-21,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,realm 'ARTEX' (Kaopu Cloud HK Limited; Indonesia),Shodan 2026-11-21
+38.60.171.222,ipv4,block,attacker-vps,80,2026-11-25,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,Used with stolen cloud credentials (LIGHT NODE) | realm 'ARTEX Proxy Access (user: artex)' (Kaopu Cloud HK Limited; Indonesia),Wiz; Shodan 2026-11-25
+38.60.194.170,ipv4,block,artex-console,80,2026-11-25,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,X-Artex-Auth (Kaopu Cloud HK Limited; Malaysia),Shodan 2026-11-25
+38.60.199.52,ipv4,block,artex-console,80,2026-11-30,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,realm 'ARTEX Access' (Kaopu Cloud HK Limited; Singapore),Shodan 2026-11-30
+38.76.194.239,ipv4,block,artex-console,80,2026-12-01,401701,COGNETCLOUD-2 - cognetcloud INC,realm 'ARTEX Restricted' (Cogent Communications; LLC),Shodan 2026-12-01
+38.76.213.81,ipv4,block,artex-console,80,2026-11-30,401701,COGNETCLOUD-2 - cognetcloud INC,realm 'ARTEX' (Cogent Communications; LLC),Shodan 2026-11-30
+38.110.228.10,ipv4,block,artex-console,80,2026-12-01,174,"COGENT-174 - Cogent Communications, LLC",realm 'ARTEX' (Cogent Communications; LLC),Shodan 2026-12-01
+38.207.161.115,ipv4,block,artex-console,80,2026-12-01,967,VMISS-CA - VMISS Inc.,realm 'ARTEX - Restricted' (VMISS Inc.; Hong Kong),Shodan 2026-12-01
+38.244.6.84,ipv4,block,artex-console,80,2026-11-30,174,"COGENT-174 - Cogent Communications, LLC",realm 'ARTEX Gateway' (Cogent Communications; LLC),Shodan 2026-11-30
+38.244.50.120,ipv4,block,artex-host,80,,174,"COGENT-174 - Cogent Communications, LLC",ARTEX instance + open directory (port 18899) - South Korea finance intrusion,FBI FLASH-20261113-001; CrowdStrike; SOCRadar; HackForLab
+39.106.227.69,ipv4,block,artex-console,80,2026-12-01,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",X-Artex-Auth; realm 'ARTEX Restricted' (Aliyun Computing Co.; LTD),Shodan 2026-12-01
+43.98.163.80,ipv4,block,artex-console,80,2026-11-10,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud (Singapore) Privat; Singapore),Shodan 2026-11-10
+43.98.168.25,ipv4,block,artex-console,80,2026-11-13,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud (Singapore) Privat; Singapore),Shodan 2026-11-13
+43.98.181.63,ipv4,block,artex-console,80,2026-11-11,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud (Singapore) Privat; Singapore),Shodan 2026-11-11
+43.98.184.89,ipv4,block,artex-console,80,2026-11-13,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud (Singapore) Privat; Singapore),Shodan 2026-11-13
+43.98.196.73,ipv4,block,artex-console,80,2026-11-12,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud (Singapore) Privat; Singapore),Shodan 2026-11-12
+43.106.70.210,ipv4,block,artex-console,80,2026-11-22,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX' (Alibaba Cloud (Singapore) Privat; Singapore),Shodan 2026-11-22
+43.106.102.56,ipv4,block,artex-console,80,2026-11-08,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud (Singapore) Privat; Singapore),Shodan 2026-11-08
+43.133.180.116,ipv4,block,artex-console,80,2026-11-30,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",realm 'ARTEX' (Tencent Building; Kejizhongyi Av),Shodan 2026-11-30
+43.142.22.253,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,X-ARTEX-UI-Release (Tencent Cloud Computing (Beijing)),Shodan 2026-12-01
+43.142.48.90,ipv4,block,artex-operator-service,80,2026-11-26,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,Cache-Status: artex-proxy (Tencent Cloud Computing (Beijing)),Shodan 2026-11-26
+43.153.8.251,ipv4,block,artex-console,80,2026-12-01,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",realm 'ARTEX web shell' (Tencent Building; Kejizhongyi Av),Shodan 2026-12-01
+43.165.128.43,ipv4,block,artex-console,80,2026-12-01,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",realm 'ARTEX' (Tencent Building; Kejizhongyi Av),Shodan 2026-12-01
+43.167.165.229,ipv4,block,artex-console,80,2026-12-01,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",realm 'ARTEX' (ACEVILLE PTE.LTD.; Japan),Shodan 2026-12-01
+43.172.40.251,ipv4,monitor,cloud-shared,30,,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",Stolen credentials (Tencent Cloud - reassignment likely),Wiz
+43.224.224.216,ipv4,block,artex-console,80,2026-11-20,400619,AROSS-AS - AROSSCLOUD INC.,X-Artex-Auth (LANLIAN INTERNATIONAL HOLDING GR; Hong Kong),Shodan 2026-11-20
+43.239.249.39,ipv4,block,artex-console,80,2026-11-29,3258,XTOM-JAPAN xTom Japan Corporation,realm 'ARTEX' (365 Group LLC; Japan),Shodan 2026-11-29
+43.254.164.56,ipv4,block,artex-console,80,2026-12-01,42960,VH-GLOBAL - VH Global Limited,realm 'ARTEX Private' (VH Global Limited; Hong Kong),Shodan 2026-12-01
+43.255.156.154,ipv4,block,artex-console,80,2026-12-01,42960,VH-GLOBAL - VH Global Limited,X-Artex-Auth (VH Global Limited; Hong Kong),Shodan 2026-12-01
+45.38.20.153,ipv4,block,attacker-vps,80,,215659,MOEMOEKYUN Aokigahara SRL,Used with stolen cloud credentials (Aokigahara),Wiz
+45.61.136.169,ipv4,block,artex-console,80,2026-12-01,399629,BLNWX - BL Networks,realm 'ARTEX' (BL Networks; United States),Shodan 2026-12-01
+45.61.158.106,ipv4,block,artex-console,80,2026-11-13,14956,ROUTERHOSTING - RouterHosting LLC,realm 'ARTEX' (RouterHosting LLC; United States),Shodan 2026-11-13
+45.61.180.146,ipv4,block,artex-console,80,2026-11-12,14956,ROUTERHOSTING - RouterHosting LLC,X-Artex-Auth (RouterHosting LLC; United States),Shodan 2026-11-12
+45.76.96.33,ipv4,block,artex-console,80,2026-12-01,20473,"AS-VULTR - The Constant Company, LLC",X-Artex-Auth (Vultr Holdings; LLC),Shodan 2026-12-01
+45.76.225.196,ipv4,block,attacker-vps,80,,20473,"AS-VULTR - The Constant Company, LLC",Used with stolen cloud credentials (Vultr),Wiz
+45.112.207.106,ipv4,block,artex-console,80,2026-11-30,133115,HKKFGL-AS-AP - HK Kwaifong Group Limited,realm 'ARTEX' (TELEGLOBAL COMMUNICATION SERVICE; Hong Kong),Shodan 2026-11-30
+45.129.8.97,ipv4,block,artex-console,80,2026-11-19,3258,XTOM-JAPAN xTom Japan Corporation,realm 'ARTEX' (Greencloud LLC; Germany),Shodan 2026-11-19
+45.135.148.31,ipv4,block,artex-console,80,2026-12-01,30823,AUROLOGIC aurologic GmbH,realm 'artex restricted' (Shared Assignment; Canada),Shodan 2026-12-01
+45.197.4.0/24,cidr,block_ranges,artex-console-range,60,,54801,ZILLION-NETWORK - Zillion Network Inc.,8 live X-Artex-Proxy hosts in one /24 (Zillion Network AS54801),Shodan 2026-12-01 (density)
+45.197.4.77,ipv4,block,artex-console,80,2026-11-23,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-23
+45.197.4.85,ipv4,block,artex-console,80,2026-11-22,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-22
+45.197.4.121,ipv4,block,artex-console,80,2026-11-22,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-22
+45.197.4.129,ipv4,block,artex-console,80,2026-11-23,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-23
+45.197.4.131,ipv4,block,artex-console,80,2026-11-22,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-22
+45.197.4.134,ipv4,block,artex-console,80,2026-11-23,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-23
+45.197.4.137,ipv4,block,artex-console,80,2026-11-23,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-23
+45.197.4.138,ipv4,block,artex-console,80,2026-11-23,54801,ZILLION-NETWORK - Zillion Network Inc.,X-Artex-Proxy (Zillion Network Inc.; United States),Shodan 2026-11-23
+45.199.130.245,ipv4,block,attacker-vps,80,,54801,ZILLION-NETWORK - Zillion Network Inc.,Stolen credentials + wide probing/spraying (Zillion Network),Wiz
+45.199.130.250,ipv4,block,attacker-vps,80,,54801,ZILLION-NETWORK - Zillion Network Inc.,Used with stolen cloud credentials (Zillion Network),Wiz
+46.19.136.212,ipv4,block,artex-console,80,2026-12-01,51852,PLI-AS Private Layer INC,realm 'ARTEX Operator Reports'; Server ArtexDash/1.0 Python/3.12.3 (Private Layer INC; Switzerland),Shodan 2026-12-01
+47.79.34.63,ipv4,block,artex-console,80,2026-11-29,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Admin' (Alibaba Cloud LLC; Japan),Shodan 2026-11-29
+47.79.39.182,ipv4,block,artex-console,80,2026-11-30,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud LLC; Japan),Shodan 2026-11-30
+47.79.40.236,ipv4,monitor,cloud-shared,30,,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",Stolen credentials (Alibaba Cloud - reassignment likely),Wiz
+47.79.89.122,ipv4,monitor,cloud-shared,30,,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",Stolen credentials (Alibaba Cloud - reassignment likely),Wiz
+47.84.13.4,ipv4,block,artex-console,80,2026-11-30,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX' (Alibaba Cloud LLC; Singapore),Shodan 2026-11-30
+47.84.82.39,ipv4,monitor,cloud-shared,30,,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",Stolen credentials (Alibaba Cloud - reassignment likely),Wiz
+47.84.111.176,ipv4,block,artex-console,80,2026-11-12,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud LLC; Singapore),Shodan 2026-11-12
+47.84.127.146,ipv4,block,artex-console,80,2026-11-04,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud LLC; Singapore),Shodan 2026-11-04
+47.84.228.237,ipv4,block,artex-console,80,2026-11-30,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX' (Alibaba Cloud LLC; Singapore),Shodan 2026-11-30
+47.120.54.84,ipv4,block,artex-console,80,2026-11-28,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",realm 'ARTEX updates' (Aliyun Computing Co.; LTD),Shodan 2026-11-28
+47.236.38.40,ipv4,block,artex-console,80,2026-11-14,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud LLC; Singapore),Shodan 2026-11-14
+47.237.6.12,ipv4,block,artex-console,80,2026-11-10,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX Gateway' (Alibaba Cloud LLC; Singapore),Shodan 2026-11-10
+47.237.9.254,ipv4,block,artex-console,80,2026-12-01,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX' (Alibaba Cloud LLC; Singapore),Shodan 2026-12-01
+47.243.80.118,ipv4,block,artex-console,80,2026-12-01,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX' (Alibaba Cloud LLC; Hong Kong),Shodan 2026-12-01
+47.254.78.110,ipv4,block,artex-console,80,2026-12-01,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",realm 'ARTEX' (Alibaba Cloud LLC; United States),Shodan 2026-12-01
+48.103.145.193,ipv4,block,artex-console,80,2026-11-30,211019,servers-guru Moula World LLC,X-Artex-Auth (servers-guru Moula World LLC; United States),Shodan 2026-11-30
+49.0.198.109,ipv4,block,artex-console,80,2026-11-29,136907,HWCLOUDS-AS-AP - HUAWEI CLOUDS,realm 'ARTEX Gateway' (Huawei Cloud Thailand POP; Thailand),Shodan 2026-11-29
+52.74.22.194,ipv4,block,artex-console,80,2026-11-20,16509,"AMAZON-02 - Amazon.com, Inc.",realm 'artex' (Amazon Technologies Inc.; Singapore),Shodan 2026-11-20
+52.82.104.127,ipv4,block,artex-console,80,2026-12-01,135629,WESTCLOUDDATA - Ningxia West Cloud Data Technology Co.Ltd.,realm 'ARTEX' (Ningxia West Cloud Data Technolo; China),Shodan 2026-12-01
+52.128.238.126,ipv4,monitor,historical,30,,963,N963-AS-AP - N963 PTE. LTD.,Historical - verify against current telemetry,Barracuda via dev.to
+52.128.242.246,ipv4,block,artex-console,80,2026-12-01,963,N963-AS-AP - N963 PTE. LTD.,X-Artex-Auth (Netsec Limited; Hong Kong),Shodan 2026-12-01
+54.157.246.25,ipv4,block,artex-console,80,2026-11-05,14618,"AMAZON-AES - Amazon.com, Inc.",realm 'ARTEX' (Amazon Technologies Inc.; United States),Shodan 2026-11-05
+54.255.163.55,ipv4,block,artex-console,80,2026-11-10,16509,"AMAZON-02 - Amazon.com, Inc.",realm 'artex' (Amazon Technologies Inc.; Singapore),Shodan 2026-11-10
+58.243.42.153,ipv4,monitor,isp-dynamic,30,,140726,UNICOM-HEFEI-MAN - UNICOM AnHui province network,Stolen credentials (China Unicom - dynamic ISP address),Wiz
+62.171.141.206,ipv4,block,artex-console,80,2026-12-01,51167,CONTABO Contabo GmbH,realm 'Chanhee ARTEX' (Contabo GmbH; Germany),Shodan 2026-12-01
+62.234.92.87,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,X-Artex-Auth (Tencent Cloud Computing (Beijing)),Shodan 2026-12-01
+64.23.160.10,ipv4,block,artex-console,80,2026-11-24,14061,,redirect to artex.64-23-160-10.sslip.io (DigitalOcean; LLC),Shodan 2026-11-24
+64.90.7.21,ipv4,block,artex-operator-service,80,2026-12-01,979,NETLAB-SDN - NetLab Global,220 artex-ftp ready (NetLab Global - AP; United States),Shodan 2026-12-01
+64.118.143.136,ipv4,block,artex-console,80,2026-12-01,138997,,realm 'ARTEX' (Eons Data Communications Limited; United States),Shodan 2026-12-01
+64.176.62.117,ipv4,block,artex-console,80,2026-12-01,20473,"AS-VULTR - The Constant Company, LLC",X-Artex-Auth (The Constant Company; LLC),Shodan 2026-12-01
+64.177.59.135,ipv4,block,artex-console,80,2026-11-30,20473,"AS-VULTR - The Constant Company, LLC",realm 'ARTEX private access'; redirect to artex-64-177-59-135.sslip.io (The Constant Company; LLC),Shodan 2026-11-30
+65.87.223.26,ipv4,block,attacker-vps,80,,203662,,Exploit attempts and recon against Azure AI workloads (2026-11-05),Microsoft via StepSecurity
+66.42.86.61,ipv4,block,artex-console,80,2026-11-06,20473,"AS-VULTR - The Constant Company, LLC",realm 'ARTEX access gate' (Vultr Holdings; LLC),Shodan 2026-11-06
+66.154.100.50,ipv4,block,artex-console,80,2026-12-01,7393,"CYBERCON - CYBERCON, INC.",realm 'ARTEX Restricted' (ASSERTIVENET; United States),Shodan 2026-12-01
+66.179.31.32,ipv4,block,attacker-vps,80,,399629,BLNWX - BL Networks,Used with stolen cloud credentials (BL Networks),Wiz
+66.179.31.38,ipv4,block,artex-console,80,2026-11-12,399629,BLNWX - BL Networks,realm 'ARTEX Restricted' (BL Networks; United States),Shodan 2026-11-12
+66.179.31.136,ipv4,block,artex-console,80,2026-11-12,399629,BLNWX - BL Networks,realm 'ARTEX' (BL Networks; United States),Shodan 2026-11-12
+68.64.179.48,ipv4,block,artex-console,80,2026-12-01,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,redirect to artex.68.64.179.48.nip.io (PacketExchange; Inc),Shodan 2026-12-01
+68.68.250.114,ipv4,block,artex-host,80,,1054,ZONT-LLC - Zont LLC,ARTEX operator host,Wiz
+68.166.169.20,ipv4,block,attacker-vps,80,,30058,FDCSERVERS - FDCservers.net,Used with stolen cloud credentials (FDCservers),Wiz
+69.48.229.205,ipv4,block,artex-console,80,2026-11-21,399629,BLNWX - BL Networks,realm 'ARTEX Restricted' (BL Networks; United States),Shodan 2026-11-21
+69.235.133.208,ipv4,block,artex-console,80,2026-11-27,135629,WESTCLOUDDATA - Ningxia West Cloud Data Technology Co.Ltd.,realm 'ARTEX' (Ningxia West Cloud Data Technolo; China),Shodan 2026-11-27
+72.57.131.24,ipv4,block,attacker-vps,80,,3491,PCCWG-APAC-HK - PCCW Global (HK) Ltd.,Used with stolen cloud credentials,Wiz
+74.81.48.172,ipv4,block,artex-console,80,2026-12-01,22439,"PERFECT-INTERNATIONAL - Perfect International, Inc",realm 'ARTEX' (Perfect International; Inc),Shodan 2026-12-01
+76.13.169.197,ipv4,block,attacker-vps,80,,47583,AS-HOSTINGER Hostinger Operations UAB,Stolen credentials + wide probing/spraying (Hostinger),Wiz
+77.42.15.133,ipv4,block,artex-console,80,2026-11-28,24940,HETZNER-AS Hetzner Online GmbH,realm 'ARTEX' (Hetzner Online GmbH),Shodan 2026-11-28
+78.17.93.232,ipv4,block,artex-console,80,2026-11-27,26832,RICAWEBSERVICES - Rica Web Services,realm 'ARTEX Access Restricted' (Rica Web Services; Ireland),Shodan 2026-11-27
+80.90.189.238,ipv4,block,artex-console,80,2026-11-28,9123,"TimeWeb-AS JSC ""TIMEWEB""",redirect to artex-ex.axiomica.io (lease for Timeweb; Russian Federation),Shodan 2026-11-28
+81.168.62.240,ipv4,block,artex-console,80,2026-11-06,399486,VIRTUO - 12651980 CANADA INC.,realm 'ARTEX ' (Private Customer; United Kingdom),Shodan 2026-11-06
+81.169.220.176,ipv4,block,artex-console,80,2026-11-29,6724,STRATO Strato GmbH,realm 'ARTEX' (Strato GmbH; Germany),Shodan 2026-11-29
+82.29.53.185,ipv4,block,attacker-vps,80,,142036,,Used with stolen cloud credentials (Hosteons),Wiz
+82.29.131.60,ipv4,block,attacker-vps,80,,142036,,Stolen credentials + wide probing/spraying (Hosteons),Wiz
+82.64.4.131,ipv4,monitor,artex-console,30,2026-11-29,12322,,realm 'ARTEX Private' (broadband/residential address - monitor only) (Free SAS; France),Shodan 2026-11-29
+82.148.239.221,ipv4,block,artex-console,80,2026-12-01,203273,,realm 'tre-artex test' (NetCrafters OU; United Kingdom),Shodan 2026-12-01
+82.158.192.0/24,cidr,block_ranges,artex-console-range,60,,43180,TRUNKNETWORKS-AS Trunk Networks LTD,18 live 'ARTEX Gateway' consoles in one /24 (Trunk Networks AS43180),Shodan 2026-12-01 (density)
+82.158.192.21,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.192.24,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.34,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.38,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.74,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.192.75,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.192.104,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.105,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.106,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.113,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.192.120,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.121,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.192.127,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.192.131,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.192.136,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.159,ipv4,block,artex-console,80,2026-11-25,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-25
+82.158.192.217,ipv4,block,artex-console,80,2026-11-27,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-27
+82.158.192.218,ipv4,block,artex-console,80,2026-11-26,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain),Shodan 2026-11-26
+82.158.193.227,ipv4,block,artex-console,80,2026-11-24,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX' (Trunk Networks LTD; Spain),Shodan 2026-11-24
+82.158.196.83,ipv4,block,artex-console,80,2026-12-01,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX' (Trunk Networks LTD; Spain),Shodan 2026-12-01
+83.229.121.12,ipv4,block,artex-console,80,2026-11-12,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX Console' (L-L-IX; Hong Kong),Shodan 2026-11-12
+83.229.123.170,ipv4,block,artex-console,80,2026-12-01,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX' (L-L-IX; Hong Kong),Shodan 2026-12-01
+84.200.73.185,ipv4,block,artex-console,80,2026-11-19,214036,,realm 'ARTEX' (firstcolo GmbH; Germany),Shodan 2026-11-19
+84.247.159.125,ipv4,block,artex-operator-service,80,2026-11-15,141995,,X-Listener: artex-i1048110 (Contabo GmbH; Germany),Shodan 2026-11-15
+85.11.167.52,ipv4,block,c2,80,,197170,,C2 server (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar
+85.11.168.45,ipv4,block,artex-host,80,,207144,,ARTEX server (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar
+85.189.41.53,ipv4,monitor,artex-console,30,2026-12-01,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX Admin' (broadband/residential address - monitor only) (LucidaCloud Limited; United Kingdom),Shodan 2026-12-01
+85.189.59.108,ipv4,block,artex-console,80,2026-12-01,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX'; X-Cline-Instance: yecao-artex (LucidaCloud Limited; United Kingdom),Shodan 2026-12-01
+85.193.69.250,ipv4,block,attacker-vps,80,,55286,,Used with stolen cloud credentials (B2 Net Solutions),Wiz
+86.107.168.225,ipv4,block,artex-console,80,2026-11-26,26832,RICAWEBSERVICES - Rica Web Services,realm 'ARTEX Access Restricted' (Rica Web Services; Canada),Shodan 2026-11-26
+87.120.93.248,ipv4,block,artex-console,80,2026-12-01,215730,,realm 'ARTEX Console' (H2NEXUS LTD; Lithuania),Shodan 2026-12-01
+88.216.188.117,ipv4,block,artex-console,80,2026-12-01,210162,,realm 'ARTEX' (Company 64d34573Gz9YjyWz; United States),Shodan 2026-12-01
+91.92.47.26,ipv4,block,artex-console,80,2026-11-30,197170,,realm 'ARTEX' (TechTies Inc.; United Kingdom),Shodan 2026-11-30
+91.92.240.238,ipv4,block,artex-host,80,,,not announced in BGP (RIPEstat 2026-12-01),ARTEX server (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar
+91.98.106.33,ipv4,block,artex-console,80,2026-12-01,24940,HETZNER-AS Hetzner Online GmbH,realm 'ARTEX' (Hetzner Online GmbH; United Arab Emirates),Shodan 2026-12-01
+91.98.146.154,ipv4,block,artex-console,80,2026-12-01,24940,HETZNER-AS Hetzner Online GmbH,realm 'ARTEX' (INFRA-AW; United Arab Emirates),Shodan 2026-12-01
+91.110.232.7,ipv4,block,artex-image-registry,80,2026-11-30,40065,CNSERVERS - CNSERVERS LLC,registry hosts ARTEX builds: ruoji6/artex autumn27/scopesentry the0n3/rce-labs (Globaldata Investments INC; United Kingdom),Shodan 2026-11-30
+91.229.78.35,ipv4,block,artex-console,80,2026-11-19,47987,,realm 'ARTEX' (Zemlyaniy Dmitro Leonidovich; Ukraine),Shodan 2026-11-19
+92.63.180.17,ipv4,block,artex-console,80,2026-11-17,58955,,realm 'ARTEX Restricted' (Swift Server Tech Limited; Thailand),Shodan 2026-11-17
+93.152.214.168,ipv4,block,artex-console,80,2026-11-26,135392,,realm 'ARTEX Admin' (MillenialHost Limited; United States),Shodan 2026-11-26
+95.169.20.166,ipv4,monitor,scanner,30,,25820,,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious,WorkOS via StepSecurity
+96.44.159.220,ipv4,block,artex-console,80,2026-11-04,36352,AS-COLOCROSSING - HostPapa,realm 'ARTEX' (HostPapa; United States),Shodan 2026-11-04
+96.126.176.37,ipv4,block,artex-console,80,2026-11-30,19318,,X-Artex-Auth (Internet Utilities NA LLC; United States),Shodan 2026-11-30
+96.126.176.136,ipv4,block,artex-console,80,2026-12-01,19318,,X-Artex-Auth (Internet Utilities NA LLC; United States),Shodan 2026-12-01
+98.159.102.208,ipv4,block,artex-console,80,2026-11-12,63023,,realm 'ARTEX' (IDC; United States),Shodan 2026-11-12
+101.34.205.108,ipv4,block,artex-console,80,2026-11-20,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'artex' (Tencent Cloud Computing (Beijing)),Shodan 2026-11-20
+101.36.109.248,ipv4,block,artex-console,80,2026-11-29,135377,,realm 'ARTEX' (UCLOUD INFORMATION TECHNOLOGY (H); Hong Kong),Shodan 2026-11-29
+101.43.61.123,ipv4,block,artex-console,80,2026-11-27,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX-TEST' (Tencent Cloud Computing (Beijing)),Shodan 2026-11-27
+101.53.80.20,ipv4,monitor,proxy,30,,395793,,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+101.55.59.160,ipv4,block,artex-console,80,2026-12-01,133448,,realm 'ARTEX Access' (KOREA DATA; Hong Kong),Shodan 2026-12-01
+103.27.80.145,ipv4,monitor,cloud-shared,30,,2914,,Stolen credentials (NTT),Wiz
+103.30.79.49,ipv4,block,artex-console,80,2026-11-03,42960,VH-GLOBAL - VH Global Limited,realm 'ARTEX Authentication' (VH Global Limited; Hong Kong),Shodan 2026-11-03
+103.48.132.0/24,cidr,block_ranges,artex-console-range,60,,138415,YANCYLIMITED-AS-HK - Yancy Limited,C3 RedLuff/Yancy operator (AS138415),SOCRadar
+103.114.163.152,ipv4,block,artex-console,80,2026-11-30,142036,,realm 'ARTEX' (Hosteons.com; United States),Shodan 2026-11-30
+103.114.163.188,ipv4,block,artex-console,80,2026-11-30,142036,,realm 'ARTEX Restricted' (Hosteons.com; United States),Shodan 2026-11-30
+103.118.243.100,ipv4,block,artex-console,80,2026-12-01,152918,,realm 'artex package download' (Sakura Network Limited; Hong Kong),Shodan 2026-12-01
+103.142.140.158,ipv4,monitor,scanner,30,,41378,,Campaign 2 (deepfake KYC bypass),AWS Threat Intelligence
+103.213.248.181,ipv4,block,artex-console,80,2026-11-30,138968,,realm 'ARTEX Gateway' (host page) (QY (JAPAN) LTD; Japan),Shodan 2026-11-30
+103.214.172.39,ipv4,block,artex-console,80,2026-12-01,42960,VH-GLOBAL - VH Global Limited,realm 'ARTEX' (Hong Kong YunLiFang Co.; Limited),Shodan 2026-12-01
+103.230.14.10,ipv4,block,artex-console,80,2026-12-01,55953,,X-Artex-Auth (135-0061 Tokyo; Koto; 6 Chome 2; Japan),Shodan 2026-12-01
+103.236.80.53,ipv4,block,artex-console,80,2026-11-30,134768,,redirect to artex-cn.otoken.pro (Sichuan Xiaoteyun Technology Co.),Shodan 2026-11-30
+103.242.2.204,ipv4,block,artex-operator-service,80,2026-11-30,55933,,ESMTP artex-rcpt-relay 1.0.0; Server artex-fixture/1 Python/3.10.12 (Rainbow network limited; Hong Kong),Shodan 2026-11-30
+103.242.3.46,ipv4,block,artex-console,80,2026-11-06,55933,,X-Artex-Marker (Rainbow network limited; Hong Kong),Shodan 2026-11-06
+103.248.148.84,ipv4,monitor,proxy,30,,395793,,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+104.28.219.97,ipv4,monitor,shared-egress,30,,13335,,Campaign 2 - Cloudflare AS13335 shared egress (WARP) - NEVER hard block,AWS Threat Intelligence
+104.28.225.223,ipv4,monitor,shared-egress,30,,13335,,Campaign 1 (AI API key theft) - Cloudflare AS13335 shared egress (WARP) - NEVER hard block,AWS Threat Intelligence
+104.28.251.98,ipv4,monitor,shared-egress,30,,13335,,Campaign 2 - Cloudflare AS13335 shared egress (WARP) - NEVER hard block,AWS Threat Intelligence
+104.28.251.99,ipv4,monitor,shared-egress,30,,13335,,Campaign 2 - Cloudflare AS13335 shared egress (WARP) - NEVER hard block,AWS Threat Intelligence
+104.192.80.25,ipv4,block,artex-console,80,2026-11-23,398478,,realm 'artex' (Dignitas Technology Inc; United States),Shodan 2026-11-23
+104.194.150.21,ipv4,block,attacker-vps,80,,198983,,ARTEX node observed by Wiz,Wiz via MMD
+104.207.150.173,ipv4,block,artex-host,80,,20473,"AS-VULTR - The Constant Company, LLC",ARTEX operator host (Vultr),Wiz
+104.223.50.72,ipv4,block,attacker-vps,80,,36352,AS-COLOCROSSING - HostPapa,Used with stolen cloud credentials (HostPapa),Wiz
+104.250.149.210,ipv4,block,artex-host,80,,53850,,ARTEX MX rebrand host,SOCRadar
+104.250.149.211,ipv4,block,artex-host,80,,53850,,ARTEX MX rebrand host,SOCRadar
+104.250.149.212,ipv4,block,artex-host,80,,53850,,ARTEX MX rebrand host,SOCRadar
+104.250.149.213,ipv4,block,artex-host,80,,53850,,ARTEX MX rebrand host,SOCRadar
+104.251.181.197,ipv4,block,artex-console,80,2026-11-30,402253,,realm 'ARTEX alertas' (SKN Subnet Telecom Ltd; United States),Shodan 2026-11-30
+106.13.28.176,ipv4,block,artex-console,80,2026-12-01,38365,,X-Artex-Auth (Beijing Baidu Netcom Science and),Shodan 2026-12-01
+107.149.90.0/24,cidr,block_ranges,artex-console-range,60,,54600,PEG-SV - PEG TECH INC,C2 certificate-bound PEG cluster (AS54600),SOCRadar
+107.149.182.14,ipv4,block,artex-console,80,2026-11-26,398823,,Vary X-Artex-Key (PEG TECH INC; United States),Shodan 2026-11-26
+107.149.182.15,ipv4,block,artex-console,80,2026-11-28,398823,,Vary X-Artex-Key (PEG TECH INC; United States),Shodan 2026-11-28
+107.161.86.90,ipv4,block,artex-console,80,2026-11-28,36352,AS-COLOCROSSING - HostPapa,realm 'ARTEX' (HostPapa; United States),Shodan 2026-11-28
+107.172.5.167,ipv4,block,attacker-vps,80,,36352,AS-COLOCROSSING - HostPapa,Used with stolen cloud credentials (HostPapa),Wiz
+107.172.176.220,ipv4,block,artex-console,80,2026-11-25,36352,AS-COLOCROSSING - HostPapa,X-Artex-Auth (HostPapa; United States),Shodan 2026-11-25
+107.173.104.66,ipv4,block,attacker-vps,80,,36352,AS-COLOCROSSING - HostPapa,Used with stolen cloud credentials (HostPapa),Wiz
+107.174.39.59,ipv4,block,artex-console,80,2026-11-11,36352,AS-COLOCROSSING - HostPapa,realm 'ARTEX' (HostPapa; United States),Shodan 2026-11-11
+107.175.87.4,ipv4,block,artex-console,80,2026-12-01,36352,AS-COLOCROSSING - HostPapa,X-Artex-Auth (HostPapa; United States),Shodan 2026-12-01
+108.165.20.205,ipv4,block,payload-host,80,,140869,,Serves sqlrun2.ps1 on :8080,HackForLab
+109.66.243.154,ipv4,block,artex-console,80,2026-12-01,57043,,realm 'ARTEX' (HOSTKEY B.V.; Israel),Shodan 2026-12-01
+109.238.87.4,ipv4,block,attacker-vps,80,,55286,,Stolen credentials + wide probing/spraying (B2 Net Solutions),Wiz
+110.42.188.74,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX ' (Tencent cloud computing (Beijing)),Shodan 2026-12-01
+110.42.229.253,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX' (Tencent cloud computing (Beijing)),Shodan 2026-12-01
+111.68.15.53,ipv4,block,artex-console,80,2026-11-22,963,N963-AS-AP - N963 PTE. LTD.,Server ARTEX-FileServer (Netsec; Hong Kong),Shodan 2026-11-22
+111.223.247.165,ipv4,block,attacker-vps,80,,64050,,Used with stolen cloud credentials (BGP Network),Wiz
+111.223.247.202,ipv4,block,attacker-vps,80,,64050,,Stolen credentials + wide probing/spraying (BGP Network),Wiz
+111.228.45.87,ipv4,block,artex-console,80,2026-12-01,141679,,realm 'ARTEX' (B block 16 layer; China),Shodan 2026-12-01
+111.228.56.252,ipv4,block,artex-console,80,2026-11-30,141679,,realm 'ARTEX' (B block 16 layer; China),Shodan 2026-11-30
+111.231.106.149,ipv4,block,artex-console,80,2026-11-30,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,X-Artex-Auth (Tencent cloud computing (Beijing)),Shodan 2026-11-30
+113.45.22.170,ipv4,block,artex-console,80,2026-11-21,55990,HWCSNET - Huawei Cloud Service data center,Server artex-authd (Huawei Public Cloud Service (Hua); China),Shodan 2026-11-21
+114.66.41.129,ipv4,block,artex-console,80,2026-11-30,136188,,X-Artex-Auth (Beijing Yunlin Network Technolog; China),Shodan 2026-11-30
+115.159.34.155,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,X-Artex-Auth (Tencent cloud computing (Beijing)),Shodan 2026-12-01
+116.181.10.212,ipv4,block,artex-console,80,2026-11-24,133119,,realm 'ARTEX' (China United Network Communicati; China),Shodan 2026-11-24
+117.55.229.137,ipv4,block,artex-console,80,2026-12-01,35916,,X-Artex-Auth (UberGlobal UBRCBRVL389-420; Australia),Shodan 2026-12-01
+117.72.64.46,ipv4,block,artex-console,80,2026-11-28,141679,,realm 'ARTEX' (Beijing Jingdong 360 Degree E-co),Shodan 2026-11-28
+118.107.19.99,ipv4,block,attacker-vps,80,,152194,,Used with stolen cloud credentials (CTG Server),Wiz
+118.195.133.234,ipv4,block,artex-console,80,2026-11-27,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX' (Guangxi SeeHu Technology Co.; Lt),Shodan 2026-11-27
+119.45.105.71,ipv4,block,artex-console,80,2026-11-13,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX 401 Authentication' (Tencent cloud computing (Beijing)),Shodan 2026-11-13
+120.53.223.242,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'Artex Restricted' (Shandong Servsd Technology Co. L; China),Shodan 2026-12-01
+122.51.46.17,ipv4,block,artex-console,80,2026-11-30,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX' (Tencent cloud computing (Beijing)),Shodan 2026-11-30
+122.114.225.205,ipv4,block,artex-console,80,2026-12-01,4837,,X-Artex-Auth (Zhengzhou GIANT Computer Network),Shodan 2026-12-01
+123.58.198.236,ipv4,block,artex-console,80,2026-12-01,135377,,X-Artex-Auth (UCLOUD INFORMATION TECHNOLOGY (H); Viet Nam),Shodan 2026-12-01
+123.116.51.114,ipv4,monitor,isp-dynamic,30,,4808,,Stolen credentials (China Unicom - dynamic ISP address),Wiz
+124.70.98.81,ipv4,block,artex-console,80,2026-11-30,55990,HWCSNET - Huawei Cloud Service data center,realm 'ARTEX' (Huawei Public Cloud Service (Hua); China),Shodan 2026-11-30
+124.155.252.63,ipv4,monitor,proxy,30,,9304,,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+124.220.188.136,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX' (Tencent cloud computing (Beijing)),Shodan 2026-12-01
+124.243.189.69,ipv4,block,artex-console,80,2026-11-30,136907,HWCLOUDS-AS-AP - HUAWEI CLOUDS,realm 'ARTEX Gateway' (Huawei-Cloud-SG; Singapore),Shodan 2026-11-30
+125.103.213.41,ipv4,monitor,scanner,30,,17506,,Campaign 2 (deepfake KYC bypass),AWS Threat Intelligence
+128.242.115.131,ipv4,monitor,scanner,30,,2914,,Campaign 1 (AI API key theft),AWS Threat Intelligence
+129.80.215.35,ipv4,monitor,cloud-shared,30,,31898,,Stolen credentials (Oracle Cloud - reassignment likely),Wiz
+129.121.162.36,ipv4,monitor,cloud-shared,30,,31898,,Stolen credentials (Oracle Cloud - reassignment likely),Wiz
+129.226.56.74,ipv4,monitor,cloud-shared,30,,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",Stolen credentials (Tencent Cloud - reassignment likely),Wiz
+130.94.13.163,ipv4,block,artex-console,80,2026-12-01,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,realm 'ARTEX' (LIGHT NODE LIMITED; United States),Shodan 2026-12-01
+130.94.24.38,ipv4,block,artex-console,80,2026-11-28,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,realm 'ARTEX' (LIGHT NODE LIMITED; United States),Shodan 2026-11-28
+130.94.35.151,ipv4,block,attacker-vps,80,,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,Stolen credentials + wide probing/spraying (LIGHT NODE),Wiz
+130.94.94.47,ipv4,block,artex-console,80,2026-11-30,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,realm 'ARTEX' (LIGHT NODE LIMITED; United States),Shodan 2026-11-30
+130.94.95.24,ipv4,block,artex-console,80,2026-11-27,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,realm 'ARTEX' (LIGHT NODE LIMITED; United States),Shodan 2026-11-27
+130.94.102.111,ipv4,block,attacker-vps,80,,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,Used with stolen cloud credentials (LIGHT NODE),Wiz
+130.94.103.64,ipv4,block,attacker-vps,80,,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,Used with stolen cloud credentials (LIGHT NODE),Wiz
+130.94.103.197,ipv4,block,attacker-vps,80,,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,Stolen credentials + wide probing/spraying (LIGHT NODE),Wiz
+130.94.108.151,ipv4,block,attacker-vps,80,,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,Stolen credentials + wide probing/spraying (LIGHT NODE),Wiz
+130.94.109.218,ipv4,block,attacker-vps,80,,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,Used with stolen cloud credentials (LIGHT NODE),Wiz
+130.94.112.225,ipv4,block,artex-console,80,2026-11-30,154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,realm 'ARTEX' (LIGHT NODE LIMITED; United States),Shodan 2026-11-30
+134.122.134.69,ipv4,block,artex-console,80,2026-11-30,152194,,X-Artex-Auth (CTG Server Ltd.; Hong Kong),Shodan 2026-11-30
+134.122.134.70,ipv4,block,artex-console,80,2026-11-30,152194,,X-Artex-Auth (CTG Server Ltd.; Hong Kong),Shodan 2026-11-30
+134.122.134.78,ipv4,block,artex-console,80,2026-11-29,152194,,X-Artex-Auth (CTG Server Ltd.; Hong Kong),Shodan 2026-11-29
+134.122.137.132,ipv4,block,artex-console,80,2026-11-21,152194,,realm 'ARTEX' (CTG Server Ltd.; Japan),Shodan 2026-11-21
+134.122.152.202,ipv4,block,artex-console,80,2026-11-11,152194,,realm 'ARTEX' (CTG Server Ltd.; Japan),Shodan 2026-11-11
+134.122.163.240,ipv4,block,attacker-vps,80,,152194,,Used with stolen cloud credentials (CTG Server),Wiz
+134.122.169.14,ipv4,block,artex-console,80,2026-12-01,152194,,Server artex-oob/1.0 Python/3.6.8 (CTG Server Ltd.; Hong Kong),Shodan 2026-12-01
+134.122.173.40,ipv4,block,attacker-vps,80,,152194,,Used with stolen cloud credentials (CTG Server),Wiz
+134.122.173.60,ipv4,block,attacker-vps,80,,152194,,Stolen credentials + wide probing/spraying (CTG Server),Wiz
+134.222.209.136,ipv4,block,attacker-vps,80,,18779,,Used with stolen cloud credentials (EGIHosting),Wiz
+137.220.181.189,ipv4,block,artex-console,80,2026-12-01,152194,,realm 'ARTEX' (CTG Server Ltd.; Japan),Shodan 2026-12-01
+137.220.202.200,ipv4,block,attacker-vps,80,,152194,,Used with stolen cloud credentials (CTG Server),Wiz
+137.220.205.17,ipv4,block,artex-console,80,2026-12-01,152194,,X-Artex-Auth (CTG Server Ltd.; Hong Kong),Shodan 2026-12-01
+137.220.205.114,ipv4,block,artex-console,80,2026-12-01,152194,,X-Artex-Auth (CTG Server Ltd.; Hong Kong),Shodan 2026-12-01
+138.68.47.236,ipv4,block,artex-console,80,2026-12-01,14061,,realm 'ARTEX' (DigitalOcean; LLC),Shodan 2026-12-01
+139.9.143.50,ipv4,block,artex-console,80,2026-12-01,55990,HWCSNET - Huawei Cloud Service data center,realm 'ARTEX Restricted' (Huawei Public Cloud Service (Hua); China),Shodan 2026-12-01
+139.9.200.89,ipv4,block,artex-console,80,2026-12-01,55990,HWCSNET - Huawei Cloud Service data center,X-Artex-Auth (Huawei Public Cloud Service (Hua); China),Shodan 2026-12-01
+139.162.40.118,ipv4,block,artex-console,80,2026-11-29,63949,,realm 'ARTEX' (Linode; LLC),Shodan 2026-11-29
+139.162.40.209,ipv4,block,artex-console,80,2026-11-30,63949,,X-Artex-Auth (Linode; LLC),Shodan 2026-11-30
+140.210.13.29,ipv4,block,artex-console,80,2026-11-21,134765,,realm 'ARTEX Private' (HanMing Group Limited; China),Shodan 2026-11-21
+140.210.15.208,ipv4,block,artex-console,80,2026-12-01,134765,,X-Artex-Auth (HanMing Group Limited; China),Shodan 2026-12-01
+142.11.225.6,ipv4,block,artex-console,80,2026-11-15,36352,AS-COLOCROSSING - HostPapa,realm 'ARTEX' (HostPapa; United States),Shodan 2026-11-15
+142.86.89.21,ipv4,monitor,cloud-shared,30,,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",Stolen credentials (Tencent Cloud - reassignment likely),Wiz
+143.92.37.131,ipv4,block,attacker-vps,80,,152194,,Used with stolen cloud credentials (CTG Server),Wiz
+143.92.39.43,ipv4,block,artex-console,80,2026-11-24,152194,,realm 'ARTEX' (CTG Server Ltd.; Hong Kong),Shodan 2026-11-24
+144.31.7.211,ipv4,block,artex-console,80,2026-11-28,215730,,realm 'ARTEX Console' (H2NEXUS CLOUD SERVICES FZCO; United States),Shodan 2026-11-28
+144.172.64.0/24,cidr,monitor,abuse-segment,30,,14956,ROUTERHOSTING - RouterHosting LLC,Storm-0940 segment - T1 only when combined with ConnectWise app-ID sign-in,MMD
+144.172.64.60,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Storm-0940 ConnectWise campaign - sign-in/Graph activity,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab
+144.172.64.99,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Storm-0940 password-spray source,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab
+144.172.64.128,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Storm-0940 primary app-only sign-in source,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab
+145.239.194.18,ipv4,block,artex-console,80,2026-12-01,16276,OVH OVH SAS,X-Artex-Auth (OVH SAS; France),Shodan 2026-12-01
+146.56.198.215,ipv4,block,artex-console,80,2026-11-12,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX' (Tencent Cloud Computing (Beijing)),Shodan 2026-11-12
+146.103.50.217,ipv4,block,artex-console,80,2026-12-01,207994,,realm 'ARTEX' (Blockchain Creek; Netherlands),Shodan 2026-12-01
+147.90.205.97,ipv4,block,artex-console,80,2026-12-01,44259,,realm 'ARTEX' (Company 655e5fc8eNNWHV3A; United States),Shodan 2026-12-01
+147.124.215.108,ipv4,block,artex-console,80,2026-11-30,396073,,realm 'ARTEX' (Majestic Hosting Solutions; LLC),Shodan 2026-11-30
+147.124.221.69,ipv4,block,artex-console,80,2026-12-01,396073,,realm 'ARTEX eeN2D5N0vGfqDLYvEB8IOaw7' (Majestic Hosting Solutions; LLC),Shodan 2026-12-01
+148.135.91.226,ipv4,block,artex-console,80,2026-11-30,35916,,realm 'ARTEX' (Company 64d3456fRJhdnz7J; United States),Shodan 2026-11-30
+148.251.253.126,ipv4,block,artex-image-registry,80,2026-11-22,24940,HETZNER-AS Hetzner Online GmbH,registry hosts ARTEX builds: artex-mcp artex-poc/proof artex-runtime artex-ui i11741-poc (Openwave Messaging GmbH; Germany),Shodan 2026-11-22
+149.88.66.95,ipv4,block,artex-console,80,2026-12-01,401696,,X-Artex-Auth (Cogent Communications; LLC),Shodan 2026-12-01
+149.88.69.228,ipv4,block,artex-console,80,2026-11-30,401696,,realm 'ARTEX' (Cogent Communications; LLC),Shodan 2026-11-30
+149.88.73.92,ipv4,block,artex-console,80,2026-12-01,401701,COGNETCLOUD-2 - cognetcloud INC,realm 'ARTEX' (Cogent Communications; LLC),Shodan 2026-12-01
+149.104.27.140,ipv4,block,artex-console,80,2026-11-23,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX' (STARCLOUD GLOBAL PTE. LTD.; Hong Kong),Shodan 2026-11-23
+149.104.31.69,ipv4,block,artex-console,80,2026-11-30,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX' (STARCLOUD GLOBAL PTE. LTD.; Hong Kong),Shodan 2026-11-30
+149.202.64.73,ipv4,block,artex-console,80,2026-11-30,16276,OVH OVH SAS,realm 'ARTEX' (OVH SAS; France),Shodan 2026-11-30
+149.255.35.138,ipv4,block,attacker-vps,80,,29802,,Used with stolen cloud credentials (Hivelocity),Wiz
+150.5.140.203,ipv4,block,artex-console,80,2026-11-13,150436,,realm 'ARTEX Restricted' (BYTEPLUS; Hong Kong),Shodan 2026-11-13
+150.136.38.110,ipv4,monitor,cloud-shared,30,,31898,,Campaign 1 (AI API key theft) - Oracle Cloud,AWS Threat Intelligence
+153.76.248.73,ipv4,block,artex-console,80,2026-11-25,36007,,realm 'ARTEX' (Kamatera; Inc.),Shodan 2026-11-25
+154.9.244.0/24,cidr,block_ranges,artex-console-range,60,,979,NETLAB-SDN - NetLab Global,Fleet sharing one SSH host key,SOCRadar
+154.12.86.207,ipv4,block,artex-host,80,,401696,,Open directory (:18080) with operator home dir next to ARTEX install,SOCRadar
+154.12.94.161,ipv4,block,artex-console,80,2026-12-01,402506,,X-Artex-Auth (Cogent Communications; LLC),Shodan 2026-12-01
+154.26.214.22,ipv4,block,artex-console,80,2026-11-26,8796,,realm 'ARTEX' (KURUN CLOUD INC; United States),Shodan 2026-11-26
+154.26.214.75,ipv4,block,artex-console,80,2026-11-20,8796,,realm 'ARTEX' (Cogent Communications; LLC),Shodan 2026-11-20
+154.36.158.34,ipv4,block,artex-console,80,2026-11-18,979,NETLAB-SDN - NetLab Global,realm 'ARTEX Browser' (NetLab Global; United States),Shodan 2026-11-18
+154.64.252.77,ipv4,monitor,scanner,30,,979,NETLAB-SDN - NetLab Global,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious,WorkOS via StepSecurity
+154.81.37.136,ipv4,block,payload-host,80,,140869,,Serves server.ps1,HackForLab
+154.86.0.28,ipv4,block,attacker-vps,80,,"54801,139646",ZILLION-NETWORK - Zillion Network Inc.; ,Used with stolen cloud credentials (LightLayer),Wiz
+154.201.79.246,ipv4,monitor,proxy,30,,402506,,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+154.219.118.196,ipv4,block,artex-console,80,2026-11-30,401696,,X-Artex-Auth (cognetcloud INC; Hong Kong),Shodan 2026-11-30
+156.233.235.164,ipv4,block,artex-console,80,2026-12-01,401701,COGNETCLOUD-2 - cognetcloud INC,realm 'ARTEX' (I LAYER LIMITED; United States),Shodan 2026-12-01
+156.234.100.66,ipv4,block,artex-console,80,2026-12-01,138415,YANCYLIMITED-AS-HK - Yancy Limited,realm 'ARTEX - Authorized Access Only' (cf-validation: 655d02a1-9026-43f; Hong Kong),Shodan 2026-12-01
+156.239.47.73,ipv4,block,artex-console,80,2026-12-01,400619,AROSS-AS - AROSSCLOUD INC.,Server artex-updates/1 Python/3.10.12 (AROSSCLOUD INC.; United States),Shodan 2026-12-01
+156.240.52.251,ipv4,block,artex-console,80,2026-11-28,54801,ZILLION-NETWORK - Zillion Network Inc.,Server ARTEX-KB/1.0 Python/3.12.3 (Zillion Network Inc.; Hong Kong),Shodan 2026-11-28
+156.240.236.18,ipv4,block,artex-console,80,2026-12-01,399077,,realm 'ARTEX Restricted' (Tcloudnet; Hong Kong),Shodan 2026-12-01
+156.247.40.47,ipv4,block,artex-console,80,2026-12-01,401739,,realm 'ARTEX' (RedLuff; LLC),Shodan 2026-12-01
+157.22.126.128,ipv4,block,attacker-vps,80,,213954,,Used with stolen cloud credentials (Global Transit Systems),Wiz
+158.220.83.23,ipv4,block,artex-console,80,2026-11-13,51167,CONTABO Contabo GmbH,realm 'ARTEX Admin' (Contabo GmbH; United Kingdom),Shodan 2026-11-13
+158.247.231.144,ipv4,block,artex-console,80,2026-11-30,20473,"AS-VULTR - The Constant Company, LLC",realm 'ARTEX' (The Constant Company; LLC),Shodan 2026-11-30
+159.195.31.15,ipv4,block,artex-console,80,2026-11-29,197540,,Server artex (netcup GmbH; Denmark),Shodan 2026-11-29
+160.30.98.170,ipv4,monitor,artex-console,30,2026-11-16,9923,,realm 'ARTEX' (broadband/residential address - monitor only) (Simple Information; Inc.),Shodan 2026-11-16
+161.77.116.139,ipv4,block,attacker-vps,80,,7849,,Stolen credentials + wide probing/spraying (RingSquared),Wiz
+162.35.242.184,ipv4,block,artex-console,80,2026-12-01,212477,,realm 'ARTEX Access Restricted' (RoyaleHosting BV; United States),Shodan 2026-12-01
+162.251.94.66,ipv4,block,artex-console,80,2026-11-30,154321,,realm 'ARTEX' (G NETWORK LLC; Hong Kong),Shodan 2026-11-30
+162.251.248.190,ipv4,block,attacker-vps,80,,10753,,Used with stolen cloud credentials,Wiz
+165.154.231.217,ipv4,block,artex-console,80,2026-11-24,142002,,X-Artex-Auth (Scloud Pte Ltd; Japan),Shodan 2026-11-24
+165.154.233.85,ipv4,block,artex-console,80,2026-12-01,142002,,realm 'ARTEX Restricted' (Scloud Pte Ltd; Philippines),Shodan 2026-12-01
+166.0.23.89,ipv4,block,attacker-vps,80,,149440,,Used with stolen cloud credentials (Evoxt),Wiz
+166.0.25.106,ipv4,block,payload-host,80,,8796,,Serves filemanager.asp,HackForLab
+167.88.172.97,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,ARTEX node observed by Wiz,Wiz via MMD
+167.253.64.226,ipv4,block,artex-console,80,2026-11-30,399275,,X-Artex-Auth (Solid Systems LLC; United States),Shodan 2026-11-30
+167.253.156.116,ipv4,block,artex-console,80,2026-11-03,3258,XTOM-JAPAN xTom Japan Corporation,realm 'ARTEX' (365 Group LLC; United States),Shodan 2026-11-03
+168.93.199.71,ipv4,block,artex-console,80,2026-12-01,140869,,realm 'ARTEX Access' (Internet Utilities NA LLC; United States),Shodan 2026-12-01
+168.143.104.44,ipv4,monitor,cloud-shared,30,,2914,,Stolen credentials (NTT),Wiz
+170.39.194.12,ipv4,block,artex-console,80,2026-12-01,399296,,X-Artex-Auth (Rackdog; LLC),Shodan 2026-12-01
+170.62.130.32,ipv4,block,artex-console,80,2026-11-18,140869,,realm 'ARTEX Restricted Access' (Internet Utilities NA LLC; United States),Shodan 2026-11-18
+170.205.38.164,ipv4,block,artex-console,80,2026-11-29,63473,,realm 'ARTEX' (HostHatch; LLC),Shodan 2026-11-29
+172.86.80.80,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+172.86.82.159,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+172.86.82.160,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+172.86.82.161,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+172.86.82.163,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+172.86.82.164,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+172.86.82.178,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+172.86.82.179,ipv4,block,attacker-vps,80,,14956,ROUTERHOSTING - RouterHosting LLC,Used with stolen cloud credentials (RouterHosting),Wiz
+173.0.3.0/24,cidr,block_ranges,artex-console-range,60,,54702,,QuickMeg fleet (shared SSH host keys),SOCRadar
+173.249.220.107,ipv4,block,artex-console,80,2026-12-01,11878,,realm 'ARTEX' (tzulo; inc.),Shodan 2026-12-01
+178.16.54.0/24,cidr,monitor,abuse-segment,30,,,not announced in BGP (RIPEstat 2026-12-01),OMEGATECH abuse segment - MMD alert-only never auto-block,MMD
+178.16.54.129,ipv4,block,artex-host,80,,,not announced in BGP (RIPEstat 2026-12-01),ARTEX server (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; MMD
+178.105.25.211,ipv4,block,artex-console,80,2026-11-29,24940,HETZNER-AS Hetzner Online GmbH,realm 'ARTEX' (INFRA-AW; United Kingdom),Shodan 2026-11-29
+180.178.51.150,ipv4,block,attacker-vps,80,,963,N963-AS-AP - N963 PTE. LTD.,Used with stolen cloud credentials (N963),Wiz
+180.178.56.10,ipv4,block,artex-console,80,2026-11-27,963,N963-AS-AP - N963 PTE. LTD.,Historical - verify against current telemetry | realm 'ARTEX' (Netsec Limited; United States),Barracuda via dev.to; Shodan 2026-11-27
+180.178.58.0/24,cidr,block_ranges,artex-console-range,60,,963,N963-AS-AP - N963 PTE. LTD.,5 consecutive ARTEX consoles .154-.158 (N963 / Netsec AS963),Shodan 2026-12-01 (density)
+180.178.58.154,ipv4,block,artex-console,80,2026-12-01,963,N963-AS-AP - N963 PTE. LTD.,X-Artex-Auth (NETSEC; United States),Shodan 2026-12-01
+180.178.58.155,ipv4,block,artex-console,80,2026-12-01,963,N963-AS-AP - N963 PTE. LTD.,X-Artex-Auth (NETSEC; United States),Shodan 2026-12-01
+180.178.58.156,ipv4,block,artex-console,80,2026-11-28,963,N963-AS-AP - N963 PTE. LTD.,X-Artex-Auth (NETSEC; United States),Shodan 2026-11-28
+180.178.58.157,ipv4,block,artex-console,80,2026-11-24,963,N963-AS-AP - N963 PTE. LTD.,realm 'artex' (Netsec Limited; United States),Shodan 2026-11-24
+180.178.58.158,ipv4,block,artex-console,80,2026-11-30,963,N963-AS-AP - N963 PTE. LTD.,X-Artex-Auth (NETSEC; United States),Shodan 2026-11-30
+181.41.194.136,ipv4,block,payload-host,80,,16276,OVH OVH SAS,Open directory (:8081) - HTA droppers / batch loaders / wpad.dat / MITM root CA key,SOCRadar
+182.16.14.115,ipv4,block,artex-console,80,2026-11-30,45753,,realm 'ARTEX Restricted' (Netsec Limited; Hong Kong),Shodan 2026-11-30
+182.16.98.88,ipv4,block,artex-console,80,2026-12-01,45753,,X-Artex-Auth (Netsec Limited; Hong Kong),Shodan 2026-12-01
+182.16.98.91,ipv4,block,artex-console,80,2026-12-01,45753,,X-Artex-Auth (Netsec Limited; Hong Kong),Shodan 2026-12-01
+182.92.185.200,ipv4,block,artex-console,80,2026-11-30,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",realm 'ARTEX access' (Aliyun Computing Co.; LTD),Shodan 2026-11-30
+182.160.55.67,ipv4,block,artex-console,80,2026-11-30,136907,HWCLOUDS-AS-AP - HUAWEI CLOUDS,realm 'ARTEX Gateway' (Huawei Cloud Indonesia POP; Indonesia),Shodan 2026-11-30
+183.1.65.106,ipv4,monitor,scanner,30,,140318,,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious,WorkOS via StepSecurity
+185.8.104.8,ipv4,block,artex-console,80,2026-11-28,16125,,realm 'artex' (UAB 'Cherry Servers'; Lithuania),Shodan 2026-11-28
+185.87.121.140,ipv4,block,attacker-vps,80,,153810,,Stolen credentials + wide probing/spraying (MDN Technology),Wiz
+185.143.228.53,ipv4,block,artex-console,80,2026-11-24,29802,,realm 'ARTEX Console' (Virtarix (FZC); United States),Shodan 2026-11-24
+185.173.92.50,ipv4,block,artex-console,80,2026-12-01,57494,,X-Artex-Auth (Adman LLC; Russian Federation),Shodan 2026-12-01
+185.190.53.243,ipv4,block,artex-console,80,2026-11-30,218764,,realm 'ARTEX' (Cloud Software - FZCO; Germany),Shodan 2026-11-30
+185.216.116.143,ipv4,block,artex-console,80,2026-11-30,24544,,X-Artex-Auth (Law's Cloud Infrastructure Limit; Hong Kong),Shodan 2026-11-30
+185.254.97.230,ipv4,block,artex-console,80,2026-11-25,58212,,realm 'ARTEX' (dataforest GmbH; Germany),Shodan 2026-11-25
+187.15.88.186,ipv4,monitor,vpn-exit,30,,212238,,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4,FBI FLASH-20261113-001; Microsoft
+187.15.89.186,ipv4,monitor,vpn-exit,30,,212238,,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4,FBI FLASH-20261113-001; Microsoft
+187.15.90.217,ipv4,monitor,vpn-exit,30,,212238,,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4,FBI FLASH-20261113-001; Microsoft
+187.53.82.16,ipv4,block,artex-console,80,2026-11-23,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX - Restricted' (CTCSCI TECH LIMITED; Brazil),Shodan 2026-11-23
+187.77.250.192,ipv4,block,attacker-vps,80,,47583,AS-HOSTINGER Hostinger Operations UAB,Used with stolen cloud credentials (Hostinger),Wiz
+191.96.39.33,ipv4,block,artex-console,80,2026-11-24,394760,,Server ARTEX-Gateway/2.0 Python/3.10.12 (Company 64d34521K7wWDTwy; United States),Shodan 2026-11-24
+191.223.217.212,ipv4,block,artex-console,80,2026-11-23,906,,Server artex-cb Python/3.14.4 (DMIT Cloud Services; Brazil),Shodan 2026-11-23
+192.25.102.243,ipv4,block,artex-console,80,2026-11-24,8796,,realm 'ARTEX' (Internet Utilities NA LLC; United States),Shodan 2026-11-24
+192.74.254.37,ipv4,block,artex-operator-service,80,2026-11-28,54600,PEG-SV - PEG TECH INC,ARTEX-C2 listener up (PEG TECH INC; United States),Shodan 2026-11-28
+192.210.226.251,ipv4,block,artex-console,80,2026-12-01,36352,AS-COLOCROSSING - HostPapa,realm 'ARTEX Console' (RackNerd LLC; United States),Shodan 2026-12-01
+192.236.166.73,ipv4,block,artex-host,80,,36352,AS-COLOCROSSING - HostPapa,ARTEX (8787) + CyberStrikeAI (8080) + LunaFox ASM (443),SOCRadar
+192.236.187.90,ipv4,block,attacker-vps,80,2026-12-01,36352,AS-COLOCROSSING - HostPapa,Used with stolen cloud credentials (HostPapa) | realm 'ARTEX' (HostPapa; United States),Wiz; Shodan 2026-12-01
+192.238.245.116,ipv4,block,artex-host,80,,138995,,ARTEX (8787) + Sub2API (8080) + New API LLM proxy (80) - SpeedVM AS138995,SOCRadar
+192.238.246.157,ipv4,block,artex-host,80,,138995,,ARTEX operator host,Wiz
+192.253.229.113,ipv4,block,artex-host,80,,152194,,ARTEX (8787) + CyberStrikeAI (8080) + agent workbench (8790) - CTG Server,SOCRadar
+194.14.217.65,ipv4,block,artex-console,80,2026-12-01,9009,,realm 'ARTEX Restricted' (EDIS GmbH; Romania),Shodan 2026-12-01
+194.59.30.231,ipv4,block,attacker-vps,80,,399486,VIRTUO - 12651980 CANADA INC.,Used with stolen cloud credentials,Wiz
+195.177.94.59,ipv4,block,artex-console,80,2026-11-20,214961,,realm 'ARTEX' (Pitline Ltd; France),Shodan 2026-11-20
+198.135.49.18,ipv4,block,artex-console,80,2026-12-01,396073,,realm 'ARTEX' (Majestic Hosting Solutions; LLC),Shodan 2026-12-01
+199.19.77.84,ipv4,block,attacker-vps,80,,203662,,Used with stolen cloud credentials / exposed-secrets SP sign-ins (3K33),Wiz; MMD
+199.19.95.66,ipv4,block,c2,80,,7040,,WISP C2 node (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab
+199.19.95.67,ipv4,block,c2,80,,7040,,WISP C2 node (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab
+199.19.95.68,ipv4,block,c2,80,,7040,,WISP C2 node (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab
+200.222.234.12,ipv4,block,artex-console,80,2026-11-30,140227,,realm 'ARTEX' (HONG KONG COMMUNICATIONS INTERNA; Brazil),Shodan 2026-11-30
+200.222.234.59,ipv4,block,artex-console,80,2026-12-01,140227,,realm 'ARTEX' (HONG KONG COMMUNICATIONS INTERNA; Brazil),Shodan 2026-12-01
+200.222.234.88,ipv4,block,artex-console,80,2026-11-30,140227,,realm 'ARTEX' (HONG KONG COMMUNICATIONS INTERNA; Brazil),Shodan 2026-11-30
+202.182.122.155,ipv4,block,artex-console,80,2026-12-01,20473,"AS-VULTR - The Constant Company, LLC",X-Artex-Auth (TYO_VULTR_CUST; Japan),Shodan 2026-12-01
+203.88.118.192,ipv4,block,artex-console,80,2026-11-14,35916,,realm 'ARTEX' (5G NETWORK OPERATIONS PTY LTD; Australia),Shodan 2026-11-14
+203.88.124.69,ipv4,block,artex-console,80,2026-12-01,35916,,realm 'ARTEX' (5G NETWORK OPERATIONS PTY LTD; Australia),Shodan 2026-12-01
+203.160.133.172,ipv4,monitor,proxy,30,,131429,,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+203.190.1.60,ipv4,monitor,scanner,30,,8849,,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious,WorkOS via StepSecurity
+204.0.57.13,ipv4,block,artex-console,80,2026-12-01,214432,,realm 'ARTEX Restricted' (NTT America; Inc.),Shodan 2026-12-01
+204.194.49.129,ipv4,block,payload-host,80,,140869,,Serves log.dll and qwdajhsd.asp on :8080,HackForLab
+204.194.49.181,ipv4,block,artex-console,80,2026-11-21,140869,,Server ARTEX-Replay-Portal/2.0 Python/3.14.4 (Decision Focus Incorporated; United States),Shodan 2026-11-21
+204.194.50.37,ipv4,block,artex-console,80,2026-11-06,140869,,realm 'ARTEX Restricted Access' (Decision Focus Incorporated; United States),Shodan 2026-11-06
+204.194.50.136,ipv4,block,artex-console,80,2026-12-01,140869,,X-Artex-Auth (Decision Focus Incorporated; United States),Shodan 2026-12-01
+204.194.54.78,ipv4,block,artex-console,80,2026-11-07,140869,,realm 'Restricted Area - ARTEX' (Decision Focus Incorporated; United States),Shodan 2026-11-07
+205.214.59.31,ipv4,monitor,proxy,30,,3257,,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+206.119.160.138,ipv4,block,artex-console,80,2026-12-01,133199,,X-Artex-Cache (Cogent Communications; LLC),Shodan 2026-12-01
+206.119.178.109,ipv4,block,artex-console,80,2026-12-01,133199,,X-Artex-Auth (Cogent Communications; LLC),Shodan 2026-12-01
+207.5.195.93,ipv4,block,attacker-vps,80,,399647,,ARTEX operator infrastructure,Eye Security via MMD
+207.56.11.102,ipv4,block,artex-console,80,2026-11-10,2914,,realm 'ARTEX Restricted' (NTT America; Inc.),Shodan 2026-11-10
+207.56.11.109,ipv4,block,artex-console,80,2026-11-09,2914,,realm 'ARTEX Restricted' (NTT America; Inc.),Shodan 2026-11-09
+207.56.119.79,ipv4,block,artex-console,80,2026-11-03,2914,,Server artex-upload/1.0 Python/3.12.3 (NTT America; Inc.),Shodan 2026-11-03
+207.57.126.196,ipv4,block,artex-console,80,2026-11-10,2914,,realm 'ARTEX'; X-Cline-Instance: yecao-artex (NTT America; Inc.),Shodan 2026-11-10
+208.92.93.68,ipv4,block,artex-console,80,2026-12-01,22552,,X-Artex-Auth (zbusa LLC; United States),Shodan 2026-12-01
+208.92.93.69,ipv4,block,artex-console,80,2026-12-01,22552,,X-Artex-Auth (zbusa LLC; United States),Shodan 2026-12-01
+209.209.85.38,ipv4,monitor,proxy,30,,215748,,Proxy (South Korea finance campaign) - alert do not auto-block,FBI FLASH-20261113-001; CrowdStrike
+212.17.238.218,ipv4,block,artex-console,80,2026-11-29,206300,,realm 'ARTEX' (YUNYOO LTD; Germany),Shodan 2026-11-29
+212.47.70.10,ipv4,block,artex-console,80,2026-11-04,51167,CONTABO Contabo GmbH,realm 'Artex Backup'; Server artex-serve (Contabo GmbH; Germany),Shodan 2026-11-04
+212.107.28.51,ipv4,monitor,scanner,30,,41378,,Campaign 2 (deepfake KYC bypass),AWS Threat Intelligence
+216.176.239.231,ipv4,monitor,scanner,30,,152900,,Campaign 1 (AI API key theft),AWS Threat Intelligence
+216.203.20.186,ipv4,block,attacker-vps,80,,399629,BLNWX - BL Networks,Used with stolen cloud credentials (BL Networks),Wiz
+216.236.33.88,ipv4,block,artex-console,80,2026-11-28,138997,,realm 'ARTEX' (Eons Data Communications Limited; United States),Shodan 2026-11-28
+216.236.33.89,ipv4,block,artex-console,80,2026-11-29,138997,,realm 'ARTEX' (Eons Data Communications Limited; United States),Shodan 2026-11-29
+217.60.196.160,ipv4,block,artex-console,80,2026-11-28,16276,OVH OVH SAS,realm 'ARTEX' (Gold IP L.L.C-FZ administers the),Shodan 2026-11-28
+220.255.32.4,ipv4,monitor,artex-console,30,2026-11-07,9506,,realm 'ARTEX' (broadband/residential address - monitor only) (SINGTEL BUSINESS INTERNET; Singapore),Shodan 2026-11-07
+221.146.68.107,ipv4,monitor,historical,30,,4766,,Historical - verify against current telemetry (likely Korean ISP),Barracuda via dev.to
+223.26.59.200,ipv4,block,artex-console,80,2026-11-29,152194,,realm 'artex restricted' (MEGA-II IDC; Hong Kong),Shodan 2026-11-29
+223.223.219.127,ipv4,block,artex-console,80,2026-12-01,133380,,X-Artex-Auth (vps hosting; Hong Kong),Shodan 2026-12-01
+2a09:bac1:7680:3d0::26b:5b,ipv6,monitor,shared-egress,30,,,,Cloudflare WARP IPv6 egress (2a09:bac0::/29) - NEVER hard block,Barracuda via dev.to
+249626244f23928c75e6c382da62278ed1d4e012a0c0f62beafefc1e4d7c5baa,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+aidog.lol,domain,block,artex-console,80,,,,Dedicated domain serving an ARTEX console (cert CN) on 103.214.172.39,Shodan 2026-12-01
+api.gamsterb.ink,domain,block,c2,80,,,,C&C / malware activity - guard-install-log / guard-launcher-result beacons,HackForLab
+art-tis.stark-its.de,domain,monitor,artex-console,30,,,,Cert CN on ARTEX console 2.29.208.245 - possibly an authorized tester - monitor only,Shodan 2026-12-01
+artex-64-177-59-135.sslip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 64.177.59.135,Shodan 2026-11-30
+artex-cn.otoken.pro,domain,block,artex-console,80,,,,ARTEX console FQDN (103.236.80.53 redirects here),Shodan 2026-11-30
+artex-ex.axiomica.io,domain,block,artex-console,80,,,,ARTEX console FQDN (80.90.189.238 redirects here),Shodan 2026-11-28
+artex.62-171-141-206.sslip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 62.171.141.206,Shodan 2026-12-01
+artex.64-23-160-10.sslip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 64.23.160.10,Shodan 2026-11-24
+artex.68.64.179.48.nip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 68.64.179.48,Shodan 2026-12-01
+artex.dvedev.ru,domain,block,artex-console,80,,,,ARTEX console FQDN on 185.190.53.243,Shodan 2026-11-30
+artex.elysiacloud.com,domain,block,artex-console,80,,,,ARTEX console FQDN on 23.134.124.241 (X-Artex-Config header),Shodan 2026-11-29
+artex.hvequestrian.com,domain,block,artex-console,80,,,,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only,Shodan 2026-11-29
+artex.lol,domain,block,artex-host,80,,,,Past-incident ARTEX operator domain (T3),MMD
+artex.noog2infra.site,domain,block,artex-host,80,,,,Past-incident ARTEX operator domain (T3) - block FQDN only,MMD
+artex.ok7777.eu.cc,domain,block,artex-host,80,,,,Past-incident ARTEX operator domain (T3) - block FQDN only (eu.cc is a shared suffix),MMD
+artex.stark-its.de,domain,block,artex-console,80,,,,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only,Shodan 2026-11-28
+artex.tokena2b.top,domain,block,artex-host,80,,,,Past-incident ARTEX operator domain (T3) - block FQDN only,MMD
+artex.w0x7ce.eu,domain,block,artex-console,80,,,,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header),Shodan 2026-11-16
+avkenco.com,domain,monitor,artex-console,30,,,,Hostname on ARTEX console 170.205.38.164,Shodan 2026-11-29
+b4um.xyz,domain,monitor,artex-console,30,,,,Hostname on ARTEX console 185.254.97.230,Shodan 2026-11-25
+buildwithsei.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+buildwithsonic.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+c3ccd1c9a55ae2b32a4a47f0f601cf82,md5,block,malware,80,,,,C&C / malware sample,HackForLab
+c7a884afcd7f91408921890d9617bef6bfac3dae992bc25bb9c48c0395a60842,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+c9a5e9799f2844a71d0085697b3c2adb5528f4b9516146826193ddbe4d89423c,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+cc891f54ef2fbf3550c1d6636519b701,md5,block,malware,80,,,,C&C / malware sample,HackForLab
+cd20f43f985f7df7ba3ad9b08e5bdbecc20aaa4d8f60dc09e8468bdd1b249fe6,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+centoos.com,domain,block,artex-console,80,,,,CentOS typosquat resolving to three ARTEX consoles (134.122.134.69/.70/.78),Shodan 2026-11-30
+d376e01930adabbe40634b8b16664a088d8bec2dc99aa88c16db9d302e45aaf5,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573,sha256,block,backdoored-binary,80,,,,/app/artex binary in backdoored tomicdd/artex + congdonglinux/artex images (MMD: on hold pending VT confirmation),Kodem
+d92f20d73ade9a6134bec960aed0c02873e19cd03d707c85064c73ce0f852104,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+dac237636f2fb1e44e28117999e77fc42a53d3b59b80cfb84928452ffe561793,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+direct.xcai.pro,domain,block,llm-reseller,80,,,,LLM API reseller endpoint,HackForLab
+dnslog.cn,domain,monitor,callback-service,30,,,,DNS OOB callback - legit testing service - block from servers only,MMD
+dokamacto.xyz,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+e95a265bf220a4330f77f842b3eeed8b1ed8c61f51d7e3f2fd33bac14b6b26af,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+ef7c23619cf9293002fbe4f50147e806de0168cf186ca01fea2e113dc2eb1dce,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+f8b67854d119da08c704b78f7c9fae0501417f5e63ffece86d2e811f1c7dea68,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+fad5dc8987df3206fdc50d0f4889bee06721d54a373bdc2f5545ba560562647e,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
+fofoapi.com,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+gamsterb.ink,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+ggm.my.id,domain,monitor,artex-console,30,,,,Hostname on ARTEX console 38.54.85.138,Shodan 2026-12-01
+http://108.165.20.205:8080/sqlrun2.ps1,url,block,payload,80,,,,Payload / C2,HackForLab
+http://154.81.37.136/server.ps1,url,block,payload,80,,,,Payload / C2,HackForLab
+http://166.0.25.106/filemanager.asp,url,block,payload,80,,,,Payload / C2,HackForLab
+http://204.194.49.129:8080/log.dll,url,block,payload,80,,,,Payload / C2,HackForLab
+http://204.194.49.129:8080/qwdajhsd.asp,url,block,payload,80,,,,Payload / C2,HackForLab
+http://8.219.82.21/yuze-Windows-X64.exe,url,block,payload,80,,,,Payload / C2,HackForLab
+https://api.gamsterb.ink/guard-install-log,url,block,payload,80,,,,Payload / C2 beacon,HackForLab
+https://api.gamsterb.ink/guard-launcher-result,url,block,payload,80,,,,Payload / C2 beacon,HackForLab
+inv2bullish.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+joinaztec.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+joineigencloud.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+lanmao666.com,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+lanmao666.xyz,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+mail.zhyy10.com,domain,monitor,artex-console,30,,,,Hostname on ARTEX console 38.110.228.10,Shodan 2026-12-01
+nginxmysql.com,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+oast.me,domain,monitor,callback-service,30,,,,Interactsh OOB callback - legit testing service - block from servers only,MMD
+pantheon-i.com,domain,monitor,artex-console,30,,,,Hostname on ARTEX console 147.124.215.108,Shodan 2026-11-30
+pantherbuilders.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+pen.chaos.cat,domain,monitor,artex-console,30,,,,Hostname on ARTEX console 23.254.158.183,Shodan 2026-11-24
+qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,30,,,,Hosts artex-2511db1-dirty-linux-amd64.zip - payload never retrieved - unresolved,Harper Johns gist
+relay.ptaf2020.com,domain,monitor,artex-operator-service,30,,,,SMTP banner name of ARTEX rcpt-relay on 103.242.2.204,Shodan 2026-11-30
+safe.lantiannet.top,domain,monitor,artex-console,30,,,,Cert CN on ARTEX console 43.142.22.253,Shodan 2026-12-01
+sagatalents.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+scope.dvedev.ru,domain,monitor,artex-console,30,,,,Sibling of artex.dvedev.ru on 185.190.53.243,Shodan 2026-11-30
+seitalents.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+servernew.sf-notificati0ns.com,domain,block,artex-console,80,,,,Look-alike 'notificati0ns' host resolving to ARTEX gateway 82.158.192.131,Shodan 2026-11-26
+spk.laws.ms,domain,monitor,artex-operator-service,30,,,,Hostname on ARTEX SMTP relay 103.242.2.204 / console 103.242.3.46,Shodan 2026-11-30
+sqlserver-sqlite.com,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+staging.artex.lol,domain,block,artex-host,80,,,,Past-incident ARTEX operator domain (T3),MMD
+tre-artex.ru,domain,monitor,artex-console,30,,,,Apex domain on an ARTEX test console (82.148.239.221) - may be a legitimate business - monitor only,Shodan 2026-12-01
+usetokens.art,domain,monitor,artex-console,30,,,,Hostname on ARTEX console 149.104.27.140 (possible LLM-token reseller),Shodan 2026-11-23
+validator.dokamacto.xyz,domain,block,c2,80,,,,C&C / malware activity,HackForLab
+webhook.site,domain,monitor,exfil-service,30,,,,Legit request-bin service used for command-output exfil - block from SERVERS only,FBI FLASH-20261113-001; HackForLab; MMD
+whaleradar.ink,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
+www.aidog.lol,domain,block,artex-console,80,,,,Dedicated domain serving an ARTEX console on 103.214.172.39,Shodan 2026-12-01
+www.tre-artex.ru,domain,monitor,artex-console,30,,,,See tre-artex.ru,Shodan 2026-12-01
+xcai.pro,domain,block,llm-reseller,80,,,,LLM API reseller used by ARTEX operators - egress from your network suggests an operator inside,FBI FLASH-20261113-001; CrowdStrike; HackForLab; MMD
+xey.asia,domain,monitor,artex-console,30,,,,Hostname on ARTEX-TEST console 101.43.61.123,Shodan 2026-11-27

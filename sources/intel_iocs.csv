@@ -1,0 +1,225 @@
+indicator,type,tier,category,source,notes
+38.244.50.120,ipv4,block,artex-host,FBI FLASH-20261113-001; CrowdStrike; SOCRadar; HackForLab,ARTEX instance + open directory (port 18899) - South Korea finance intrusion
+144.172.64.60,ipv4,block,attacker-vps,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab,Storm-0940 ConnectWise campaign - sign-in/Graph activity
+144.172.64.99,ipv4,block,attacker-vps,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab,Storm-0940 password-spray source
+144.172.64.128,ipv4,block,attacker-vps,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab,Storm-0940 primary app-only sign-in source
+199.19.95.66,ipv4,block,c2,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab,WISP C2 node (Storm-3358)
+199.19.95.67,ipv4,block,c2,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab,WISP C2 node (Storm-3358)
+199.19.95.68,ipv4,block,c2,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab,WISP C2 node (Storm-3358)
+91.92.240.238,ipv4,block,artex-host,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar,ARTEX server (Storm-3358)
+85.11.168.45,ipv4,block,artex-host,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar,ARTEX server (Storm-3358)
+178.16.54.129,ipv4,block,artex-host,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; MMD,ARTEX server (Storm-3358)
+31.77.229.35,ipv4,block,artex-host,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar,ARTEX server (Storm-3358)
+85.11.167.52,ipv4,block,c2,FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar,C2 server (Storm-3358)
+38.38.166.97,ipv4,block,c2,HackForLab,C&C server
+38.38.166.98,ipv4,block,c2,HackForLab,C&C server
+38.38.166.99,ipv4,block,c2,HackForLab,C&C server
+38.38.166.120,ipv4,block,c2,HackForLab,C&C server
+38.38.166.121,ipv4,block,c2,HackForLab,C&C server
+38.38.166.122,ipv4,block,c2,HackForLab,C&C server
+38.38.174.129,ipv4,block,c2,HackForLab,C&C server
+38.38.174.130,ipv4,block,c2,HackForLab,C&C server
+38.38.174.131,ipv4,block,c2,HackForLab,C&C server
+38.38.174.132,ipv4,block,c2,HackForLab,C&C server
+38.38.174.133,ipv4,block,c2,HackForLab,C&C server
+38.38.174.134,ipv4,block,c2,HackForLab,C&C server
+108.165.20.205,ipv4,block,payload-host,HackForLab,Serves sqlrun2.ps1 on :8080
+154.81.37.136,ipv4,block,payload-host,HackForLab,Serves server.ps1
+166.0.25.106,ipv4,block,payload-host,HackForLab,Serves filemanager.asp
+204.194.49.129,ipv4,block,payload-host,HackForLab,Serves log.dll and qwdajhsd.asp on :8080
+8.219.82.21,ipv4,block,payload-host,HackForLab,Serves yuze-Windows-X64.exe (Alibaba Cloud)
+154.12.86.207,ipv4,block,artex-host,SOCRadar,Open directory (:18080) with operator home dir next to ARTEX install
+181.41.194.136,ipv4,block,payload-host,SOCRadar,Open directory (:8081) - HTA droppers / batch loaders / wpad.dat / MITM root CA key
+104.250.149.210,ipv4,block,artex-host,SOCRadar,ARTEX MX rebrand host
+104.250.149.211,ipv4,block,artex-host,SOCRadar,ARTEX MX rebrand host
+104.250.149.212,ipv4,block,artex-host,SOCRadar,ARTEX MX rebrand host
+104.250.149.213,ipv4,block,artex-host,SOCRadar,ARTEX MX rebrand host
+192.253.229.113,ipv4,block,artex-host,SOCRadar,ARTEX (8787) + CyberStrikeAI (8080) + agent workbench (8790) - CTG Server
+192.238.245.116,ipv4,block,artex-host,SOCRadar,ARTEX (8787) + Sub2API (8080) + New API LLM proxy (80) - SpeedVM AS138995
+192.236.166.73,ipv4,block,artex-host,SOCRadar,ARTEX (8787) + CyberStrikeAI (8080) + LunaFox ASM (443)
+68.68.250.114,ipv4,block,artex-host,Wiz,ARTEX operator host
+192.238.246.157,ipv4,block,artex-host,Wiz,ARTEX operator host
+104.207.150.173,ipv4,block,artex-host,Wiz,ARTEX operator host (Vultr)
+104.194.150.21,ipv4,block,attacker-vps,Wiz via MMD,ARTEX node observed by Wiz
+167.88.172.97,ipv4,block,attacker-vps,Wiz via MMD,ARTEX node observed by Wiz
+207.5.195.93,ipv4,block,attacker-vps,Eye Security via MMD,ARTEX operator infrastructure
+192.236.187.90,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (HostPapa)
+104.223.50.72,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (HostPapa)
+107.172.5.167,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (HostPapa)
+107.173.104.66,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (HostPapa)
+130.94.102.111,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (LIGHT NODE)
+130.94.103.64,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (LIGHT NODE)
+130.94.109.218,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (LIGHT NODE)
+38.60.171.222,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (LIGHT NODE)
+172.86.80.80,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+172.86.82.159,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+172.86.82.160,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+172.86.82.161,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+172.86.82.163,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+172.86.82.164,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+172.86.82.178,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+172.86.82.179,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (RouterHosting)
+118.107.19.99,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (CTG Server)
+137.220.202.200,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (CTG Server)
+134.122.173.40,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (CTG Server)
+134.122.163.240,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (CTG Server)
+143.92.37.131,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (CTG Server)
+68.166.169.20,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (FDCservers)
+134.222.209.136,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (EGIHosting)
+216.203.20.186,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (BL Networks)
+66.179.31.32,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (BL Networks)
+5.181.181.168,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Mynymbox)
+37.77.150.119,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Proton66)
+45.76.225.196,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Vultr)
+72.57.131.24,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials
+149.255.35.138,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Hivelocity)
+154.86.0.28,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (LightLayer)
+157.22.126.128,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Global Transit Systems)
+162.251.248.190,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials
+166.0.23.89,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Evoxt)
+180.178.51.150,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (N963)
+187.77.250.192,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Hostinger)
+194.59.30.231,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials
+199.19.77.84,ipv4,block,attacker-vps,Wiz; MMD,Used with stolen cloud credentials / exposed-secrets SP sign-ins (3K33)
+45.199.130.250,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Zillion Network)
+111.223.247.165,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (BGP Network)
+45.38.20.153,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Aokigahara)
+85.193.69.250,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (B2 Net Solutions)
+82.29.53.185,ipv4,block,attacker-vps,Wiz,Used with stolen cloud credentials (Hosteons)
+2.26.225.135,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (VPSPay Networks)
+109.238.87.4,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (B2 Net Solutions)
+111.223.247.202,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (BGP Network)
+130.94.108.151,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (LIGHT NODE)
+161.77.116.139,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (RingSquared)
+185.87.121.140,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (MDN Technology)
+45.199.130.245,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (Zillion Network)
+2.26.226.17,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (VPSPay Networks)
+2.26.225.235,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (VPSPay Networks)
+134.122.173.60,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (CTG Server)
+130.94.103.197,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (LIGHT NODE)
+76.13.169.197,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (Hostinger)
+82.29.131.60,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (Hosteons)
+130.94.35.151,ipv4,block,attacker-vps,Wiz,Stolen credentials + wide probing/spraying (LIGHT NODE)
+38.11.173.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C1 PEG TECH (AS54600) dense ARTEX console fleet
+38.11.221.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C1 PEG TECH (AS54600) dense ARTEX console fleet
+38.11.56.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C2 certificate-bound PEG cluster (AS54600)
+38.11.63.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C2 certificate-bound PEG cluster (AS54600)
+38.12.72.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C2 certificate-bound PEG cluster (AS54600)
+38.12.90.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C2 certificate-bound PEG cluster (AS54600)
+38.38.166.0/24,cidr,block_ranges,artex-console-range,SOCRadar; HackForLab,C2 certificate-bound PEG cluster (AS54600); HackForLab recommends blocking
+38.38.174.0/24,cidr,block_ranges,artex-console-range,SOCRadar; HackForLab,C2 certificate-bound PEG cluster (AS54600); HackForLab recommends blocking
+38.38.175.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C2 certificate-bound PEG cluster (AS54600)
+38.38.190.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C2 certificate-bound PEG cluster (AS54600)
+107.149.90.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C2 certificate-bound PEG cluster (AS54600)
+103.48.132.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C3 RedLuff/Yancy operator (AS138415)
+23.248.203.0/24,cidr,block_ranges,artex-console-range,SOCRadar,C3 RedLuff/Yancy operator (AS138415)
+38.45.125.0/24,cidr,block_ranges,artex-console-range,SOCRadar,Certificate-bound ARTEX cluster (5 hosts)
+173.0.3.0/24,cidr,block_ranges,artex-console-range,SOCRadar,QuickMeg fleet (shared SSH host keys)
+154.9.244.0/24,cidr,block_ranges,artex-console-range,SOCRadar,Fleet sharing one SSH host key
+187.15.88.186,ipv4,monitor,vpn-exit,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
+187.15.90.217,ipv4,monitor,vpn-exit,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
+187.15.89.186,ipv4,monitor,vpn-exit,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
+101.53.80.20,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+205.214.59.31,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+124.155.252.63,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+154.201.79.246,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+23.248.249.90,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+23.158.220.98,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+103.248.148.84,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+203.160.133.172,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+209.209.85.38,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+23.248.226.250,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
+23.248.226.251,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
+23.248.226.252,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
+23.248.226.253,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
+23.248.226.254,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
+178.16.54.0/24,cidr,monitor,abuse-segment,MMD,OMEGATECH abuse segment - MMD alert-only never auto-block
+144.172.64.0/24,cidr,monitor,abuse-segment,MMD,Storm-0940 segment - T1 only when combined with ConnectWise app-ID sign-in
+129.80.215.35,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Oracle Cloud - reassignment likely)
+129.121.162.36,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Oracle Cloud - reassignment likely)
+43.172.40.251,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Tencent Cloud - reassignment likely)
+129.226.56.74,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Tencent Cloud - reassignment likely)
+142.86.89.21,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Tencent Cloud - reassignment likely)
+168.143.104.44,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (NTT)
+103.27.80.145,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (NTT)
+8.208.101.210,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Alibaba Cloud - reassignment likely)
+8.222.148.117,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Alibaba Cloud - reassignment likely)
+47.79.40.236,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Alibaba Cloud - reassignment likely)
+47.84.82.39,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Alibaba Cloud - reassignment likely)
+47.79.89.122,ipv4,monitor,cloud-shared,Wiz,Stolen credentials (Alibaba Cloud - reassignment likely)
+58.243.42.153,ipv4,monitor,isp-dynamic,Wiz,Stolen credentials (China Unicom - dynamic ISP address)
+123.116.51.114,ipv4,monitor,isp-dynamic,Wiz,Stolen credentials (China Unicom - dynamic ISP address)
+104.28.225.223,ipv4,monitor,shared-egress,AWS Threat Intelligence,Campaign 1 (AI API key theft) - Cloudflare AS13335 shared egress (WARP) - NEVER hard block
+31.22.91.156,ipv4,monitor,scanner,AWS Threat Intelligence,Campaign 1 (AI API key theft) - Oct 14-19 2026
+150.136.38.110,ipv4,monitor,cloud-shared,AWS Threat Intelligence,Campaign 1 (AI API key theft) - Oracle Cloud
+128.242.115.131,ipv4,monitor,scanner,AWS Threat Intelligence,Campaign 1 (AI API key theft)
+216.176.239.231,ipv4,monitor,scanner,AWS Threat Intelligence,Campaign 1 (AI API key theft)
+212.107.28.51,ipv4,monitor,scanner,AWS Threat Intelligence,Campaign 2 (deepfake KYC bypass)
+103.142.140.158,ipv4,monitor,scanner,AWS Threat Intelligence,Campaign 2 (deepfake KYC bypass)
+104.28.251.98,ipv4,monitor,shared-egress,AWS Threat Intelligence,Campaign 2 - Cloudflare AS13335 shared egress (WARP) - NEVER hard block
+104.28.251.99,ipv4,monitor,shared-egress,AWS Threat Intelligence,Campaign 2 - Cloudflare AS13335 shared egress (WARP) - NEVER hard block
+104.28.219.97,ipv4,monitor,shared-egress,AWS Threat Intelligence,Campaign 2 - Cloudflare AS13335 shared egress (WARP) - NEVER hard block
+125.103.213.41,ipv4,monitor,scanner,AWS Threat Intelligence,Campaign 2 (deepfake KYC bypass)
+180.178.56.10,ipv4,monitor,historical,Barracuda via dev.to,Historical - verify against current telemetry
+52.128.238.126,ipv4,monitor,historical,Barracuda via dev.to,Historical - verify against current telemetry
+221.146.68.107,ipv4,monitor,historical,Barracuda via dev.to,Historical - verify against current telemetry (likely Korean ISP)
+2a09:bac1:7680:3d0::26b:5b,ipv6,monitor,shared-egress,Barracuda via dev.to,Cloudflare WARP IPv6 egress (2a09:bac0::/29) - NEVER hard block
+xcai.pro,domain,block,llm-reseller,FBI FLASH-20261113-001; CrowdStrike; HackForLab; MMD,LLM API reseller used by ARTEX operators - egress from your network suggests an operator inside
+direct.xcai.pro,domain,block,llm-reseller,HackForLab,LLM API reseller endpoint
+fofoapi.com,domain,block,c2,HackForLab,C&C / malware activity
+lanmao666.com,domain,block,c2,HackForLab,C&C / malware activity
+lanmao666.xyz,domain,block,c2,HackForLab,C&C / malware activity
+nginxmysql.com,domain,block,c2,HackForLab,C&C / malware activity
+sqlserver-sqlite.com,domain,block,c2,HackForLab,C&C / malware activity
+dokamacto.xyz,domain,block,c2,HackForLab,C&C / malware activity
+validator.dokamacto.xyz,domain,block,c2,HackForLab,C&C / malware activity
+gamsterb.ink,domain,block,c2,HackForLab,C&C / malware activity
+api.gamsterb.ink,domain,block,c2,HackForLab,C&C / malware activity - guard-install-log / guard-launcher-result beacons
+buildwithsei.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+buildwithsonic.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+joineigencloud.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+joinaztec.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+seitalents.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+pantherbuilders.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+sagatalents.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+inv2bullish.xyz,domain,block,lure,HackForLab,Recruitment-lure domain
+whaleradar.ink,domain,block,lure,HackForLab,Recruitment-lure domain
+artex.lol,domain,block,artex-host,MMD,Past-incident ARTEX operator domain (T3)
+staging.artex.lol,domain,block,artex-host,MMD,Past-incident ARTEX operator domain (T3)
+artex.tokena2b.top,domain,block,artex-host,MMD,Past-incident ARTEX operator domain (T3) - block FQDN only
+artex.ok7777.eu.cc,domain,block,artex-host,MMD,Past-incident ARTEX operator domain (T3) - block FQDN only (eu.cc is a shared suffix)
+artex.noog2infra.site,domain,block,artex-host,MMD,Past-incident ARTEX operator domain (T3) - block FQDN only
+webhook.site,domain,monitor,exfil-service,FBI FLASH-20261113-001; HackForLab; MMD,Legit request-bin service used for command-output exfil - block from SERVERS only
+oast.me,domain,monitor,callback-service,MMD,Interactsh OOB callback - legit testing service - block from servers only
+dnslog.cn,domain,monitor,callback-service,MMD,DNS OOB callback - legit testing service - block from servers only
+http://108.165.20.205:8080/sqlrun2.ps1,url,block,payload,HackForLab,Payload / C2
+http://154.81.37.136/server.ps1,url,block,payload,HackForLab,Payload / C2
+http://166.0.25.106/filemanager.asp,url,block,payload,HackForLab,Payload / C2
+http://204.194.49.129:8080/log.dll,url,block,payload,HackForLab,Payload / C2
+http://204.194.49.129:8080/qwdajhsd.asp,url,block,payload,HackForLab,Payload / C2
+http://8.219.82.21/yuze-Windows-X64.exe,url,block,payload,HackForLab,Payload / C2
+https://api.gamsterb.ink/guard-install-log,url,block,payload,HackForLab,Payload / C2 beacon
+https://api.gamsterb.ink/guard-launcher-result,url,block,payload,HackForLab,Payload / C2 beacon
+249626244f23928c75e6c382da62278ed1d4e012a0c0f62beafefc1e4d7c5baa,sha256,block,malware,HackForLab,C&C / malware sample
+c9a5e9799f2844a71d0085697b3c2adb5528f4b9516146826193ddbe4d89423c,sha256,block,malware,HackForLab,C&C / malware sample
+cd20f43f985f7df7ba3ad9b08e5bdbecc20aaa4d8f60dc09e8468bdd1b249fe6,sha256,block,malware,HackForLab,C&C / malware sample
+d376e01930adabbe40634b8b16664a088d8bec2dc99aa88c16db9d302e45aaf5,sha256,block,malware,HackForLab,C&C / malware sample
+d92f20d73ade9a6134bec960aed0c02873e19cd03d707c85064c73ce0f852104,sha256,block,malware,HackForLab,C&C / malware sample
+dac237636f2fb1e44e28117999e77fc42a53d3b59b80cfb84928452ffe561793,sha256,block,malware,HackForLab,C&C / malware sample
+e95a265bf220a4330f77f842b3eeed8b1ed8c61f51d7e3f2fd33bac14b6b26af,sha256,block,malware,HackForLab,C&C / malware sample
+ef7c23619cf9293002fbe4f50147e806de0168cf186ca01fea2e113dc2eb1dce,sha256,block,malware,HackForLab,C&C / malware sample
+f8b67854d119da08c704b78f7c9fae0501417f5e63ffece86d2e811f1c7dea68,sha256,block,malware,HackForLab,C&C / malware sample
+fad5dc8987df3206fdc50d0f4889bee06721d54a373bdc2f5545ba560562647e,sha256,block,malware,HackForLab,C&C / malware sample
+c7a884afcd7f91408921890d9617bef6bfac3dae992bc25bb9c48c0395a60842,sha256,block,malware,HackForLab,C&C / malware sample
+c3ccd1c9a55ae2b32a4a47f0f601cf82,md5,block,malware,HackForLab,C&C / malware sample
+cc891f54ef2fbf3550c1d6636519b701,md5,block,malware,HackForLab,C&C / malware sample
+d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573,sha256,block,backdoored-binary,Kodem,/app/artex binary in backdoored tomicdd/artex + congdonglinux/artex images (MMD: on hold pending VT confirmation)
+65.87.223.26,ipv4,block,attacker-vps,Microsoft via StepSecurity,Exploit attempts and recon against Azure AI workloads (2026-11-05)
+154.64.252.77,ipv4,monitor,scanner,WorkOS via StepSecurity,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
+183.1.65.106,ipv4,monitor,scanner,WorkOS via StepSecurity,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
+95.169.20.166,ipv4,monitor,scanner,WorkOS via StepSecurity,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
+203.190.1.60,ipv4,monitor,scanner,WorkOS via StepSecurity,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
+qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,Harper Johns gist,Hosts artex-2511db1-dirty-linux-amd64.zip - payload never retrieved - unresolved
+82.158.192.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),18 live 'ARTEX Gateway' consoles in one /24 (Trunk Networks AS43180)
+45.197.4.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),8 live X-Artex-Proxy hosts in one /24 (Zillion Network AS54801)
+180.178.58.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),5 consecutive ARTEX consoles .154-.158 (N963 / Netsec AS963)

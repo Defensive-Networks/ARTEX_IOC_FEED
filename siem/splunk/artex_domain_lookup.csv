@@ -1,0 +1,119 @@
+indicator,tier,category,description
+aidog.lol,block,artex-console,Dedicated domain serving an ARTEX console (cert CN) on 103.214.172.39
+*.aidog.lol,block,artex-console,Dedicated domain serving an ARTEX console (cert CN) on 103.214.172.39
+api.gamsterb.ink,block,c2,C&C / malware activity - guard-install-log / guard-launcher-result beacons
+*.api.gamsterb.ink,block,c2,C&C / malware activity - guard-install-log / guard-launcher-result beacons
+art-tis.stark-its.de,monitor,artex-console,Cert CN on ARTEX console 2.29.208.245 - possibly an authorized tester - monitor only
+*.art-tis.stark-its.de,monitor,artex-console,Cert CN on ARTEX console 2.29.208.245 - possibly an authorized tester - monitor only
+artex-64-177-59-135.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 64.177.59.135
+*.artex-64-177-59-135.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 64.177.59.135
+artex-cn.otoken.pro,block,artex-console,ARTEX console FQDN (103.236.80.53 redirects here)
+*.artex-cn.otoken.pro,block,artex-console,ARTEX console FQDN (103.236.80.53 redirects here)
+artex-ex.axiomica.io,block,artex-console,ARTEX console FQDN (80.90.189.238 redirects here)
+*.artex-ex.axiomica.io,block,artex-console,ARTEX console FQDN (80.90.189.238 redirects here)
+artex.62-171-141-206.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 62.171.141.206
+*.artex.62-171-141-206.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 62.171.141.206
+artex.64-23-160-10.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 64.23.160.10
+*.artex.64-23-160-10.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 64.23.160.10
+artex.68.64.179.48.nip.io,block,artex-console,ARTEX console wildcard-DNS name for 68.64.179.48
+*.artex.68.64.179.48.nip.io,block,artex-console,ARTEX console wildcard-DNS name for 68.64.179.48
+artex.dvedev.ru,block,artex-console,ARTEX console FQDN on 185.190.53.243
+*.artex.dvedev.ru,block,artex-console,ARTEX console FQDN on 185.190.53.243
+artex.elysiacloud.com,block,artex-console,ARTEX console FQDN on 23.134.124.241 (X-Artex-Config header)
+*.artex.elysiacloud.com,block,artex-console,ARTEX console FQDN on 23.134.124.241 (X-Artex-Config header)
+artex.hvequestrian.com,block,artex-console,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only
+*.artex.hvequestrian.com,block,artex-console,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only
+artex.lol,block,artex-host,Past-incident ARTEX operator domain (T3)
+*.artex.lol,block,artex-host,Past-incident ARTEX operator domain (T3)
+artex.noog2infra.site,block,artex-host,Past-incident ARTEX operator domain (T3) - block FQDN only
+*.artex.noog2infra.site,block,artex-host,Past-incident ARTEX operator domain (T3) - block FQDN only
+artex.ok7777.eu.cc,block,artex-host,Past-incident ARTEX operator domain (T3) - block FQDN only (eu.cc is a shared suffix)
+*.artex.ok7777.eu.cc,block,artex-host,Past-incident ARTEX operator domain (T3) - block FQDN only (eu.cc is a shared suffix)
+artex.stark-its.de,block,artex-console,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only
+*.artex.stark-its.de,block,artex-console,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only
+artex.tokena2b.top,block,artex-host,Past-incident ARTEX operator domain (T3) - block FQDN only
+*.artex.tokena2b.top,block,artex-host,Past-incident ARTEX operator domain (T3) - block FQDN only
+artex.w0x7ce.eu,block,artex-console,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header)
+*.artex.w0x7ce.eu,block,artex-console,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header)
+avkenco.com,monitor,artex-console,Hostname on ARTEX console 170.205.38.164
+*.avkenco.com,monitor,artex-console,Hostname on ARTEX console 170.205.38.164
+b4um.xyz,monitor,artex-console,Hostname on ARTEX console 185.254.97.230
+*.b4um.xyz,monitor,artex-console,Hostname on ARTEX console 185.254.97.230
+buildwithsei.xyz,block,lure,Recruitment-lure domain
+*.buildwithsei.xyz,block,lure,Recruitment-lure domain
+buildwithsonic.xyz,block,lure,Recruitment-lure domain
+*.buildwithsonic.xyz,block,lure,Recruitment-lure domain
+centoos.com,block,artex-console,CentOS typosquat resolving to three ARTEX consoles (134.122.134.69/.70/.78)
+*.centoos.com,block,artex-console,CentOS typosquat resolving to three ARTEX consoles (134.122.134.69/.70/.78)
+direct.xcai.pro,block,llm-reseller,LLM API reseller endpoint
+*.direct.xcai.pro,block,llm-reseller,LLM API reseller endpoint
+dnslog.cn,monitor,callback-service,DNS OOB callback - legit testing service - block from servers only
+*.dnslog.cn,monitor,callback-service,DNS OOB callback - legit testing service - block from servers only
+dokamacto.xyz,block,c2,C&C / malware activity
+*.dokamacto.xyz,block,c2,C&C / malware activity
+fofoapi.com,block,c2,C&C / malware activity
+*.fofoapi.com,block,c2,C&C / malware activity
+gamsterb.ink,block,c2,C&C / malware activity
+*.gamsterb.ink,block,c2,C&C / malware activity
+ggm.my.id,monitor,artex-console,Hostname on ARTEX console 38.54.85.138
+*.ggm.my.id,monitor,artex-console,Hostname on ARTEX console 38.54.85.138
+inv2bullish.xyz,block,lure,Recruitment-lure domain
+*.inv2bullish.xyz,block,lure,Recruitment-lure domain
+joinaztec.xyz,block,lure,Recruitment-lure domain
+*.joinaztec.xyz,block,lure,Recruitment-lure domain
+joineigencloud.xyz,block,lure,Recruitment-lure domain
+*.joineigencloud.xyz,block,lure,Recruitment-lure domain
+lanmao666.com,block,c2,C&C / malware activity
+*.lanmao666.com,block,c2,C&C / malware activity
+lanmao666.xyz,block,c2,C&C / malware activity
+*.lanmao666.xyz,block,c2,C&C / malware activity
+mail.zhyy10.com,monitor,artex-console,Hostname on ARTEX console 38.110.228.10
+*.mail.zhyy10.com,monitor,artex-console,Hostname on ARTEX console 38.110.228.10
+nginxmysql.com,block,c2,C&C / malware activity
+*.nginxmysql.com,block,c2,C&C / malware activity
+oast.me,monitor,callback-service,Interactsh OOB callback - legit testing service - block from servers only
+*.oast.me,monitor,callback-service,Interactsh OOB callback - legit testing service - block from servers only
+pantheon-i.com,monitor,artex-console,Hostname on ARTEX console 147.124.215.108
+*.pantheon-i.com,monitor,artex-console,Hostname on ARTEX console 147.124.215.108
+pantherbuilders.xyz,block,lure,Recruitment-lure domain
+*.pantherbuilders.xyz,block,lure,Recruitment-lure domain
+pen.chaos.cat,monitor,artex-console,Hostname on ARTEX console 23.254.158.183
+*.pen.chaos.cat,monitor,artex-console,Hostname on ARTEX console 23.254.158.183
+qiniu.joy.henanhuanyu.xin,monitor,possible-trojanized-build,Hosts artex-2511db1-dirty-linux-amd64.zip - payload never retrieved - unresolved
+*.qiniu.joy.henanhuanyu.xin,monitor,possible-trojanized-build,Hosts artex-2511db1-dirty-linux-amd64.zip - payload never retrieved - unresolved
+relay.ptaf2020.com,monitor,artex-operator-service,SMTP banner name of ARTEX rcpt-relay on 103.242.2.204
+*.relay.ptaf2020.com,monitor,artex-operator-service,SMTP banner name of ARTEX rcpt-relay on 103.242.2.204
+safe.lantiannet.top,monitor,artex-console,Cert CN on ARTEX console 43.142.22.253
+*.safe.lantiannet.top,monitor,artex-console,Cert CN on ARTEX console 43.142.22.253
+sagatalents.xyz,block,lure,Recruitment-lure domain
+*.sagatalents.xyz,block,lure,Recruitment-lure domain
+scope.dvedev.ru,monitor,artex-console,Sibling of artex.dvedev.ru on 185.190.53.243
+*.scope.dvedev.ru,monitor,artex-console,Sibling of artex.dvedev.ru on 185.190.53.243
+seitalents.xyz,block,lure,Recruitment-lure domain
+*.seitalents.xyz,block,lure,Recruitment-lure domain
+servernew.sf-notificati0ns.com,block,artex-console,Look-alike 'notificati0ns' host resolving to ARTEX gateway 82.158.192.131
+*.servernew.sf-notificati0ns.com,block,artex-console,Look-alike 'notificati0ns' host resolving to ARTEX gateway 82.158.192.131
+spk.laws.ms,monitor,artex-operator-service,Hostname on ARTEX SMTP relay 103.242.2.204 / console 103.242.3.46
+*.spk.laws.ms,monitor,artex-operator-service,Hostname on ARTEX SMTP relay 103.242.2.204 / console 103.242.3.46
+sqlserver-sqlite.com,block,c2,C&C / malware activity
+*.sqlserver-sqlite.com,block,c2,C&C / malware activity
+staging.artex.lol,block,artex-host,Past-incident ARTEX operator domain (T3)
+*.staging.artex.lol,block,artex-host,Past-incident ARTEX operator domain (T3)
+tre-artex.ru,monitor,artex-console,Apex domain on an ARTEX test console (82.148.239.221) - may be a legitimate business - monitor only
+*.tre-artex.ru,monitor,artex-console,Apex domain on an ARTEX test console (82.148.239.221) - may be a legitimate business - monitor only
+usetokens.art,monitor,artex-console,Hostname on ARTEX console 149.104.27.140 (possible LLM-token reseller)
+*.usetokens.art,monitor,artex-console,Hostname on ARTEX console 149.104.27.140 (possible LLM-token reseller)
+validator.dokamacto.xyz,block,c2,C&C / malware activity
+*.validator.dokamacto.xyz,block,c2,C&C / malware activity
+webhook.site,monitor,exfil-service,Legit request-bin service used for command-output exfil - block from SERVERS only
+*.webhook.site,monitor,exfil-service,Legit request-bin service used for command-output exfil - block from SERVERS only
+whaleradar.ink,block,lure,Recruitment-lure domain
+*.whaleradar.ink,block,lure,Recruitment-lure domain
+www.aidog.lol,block,artex-console,Dedicated domain serving an ARTEX console on 103.214.172.39
+*.www.aidog.lol,block,artex-console,Dedicated domain serving an ARTEX console on 103.214.172.39
+www.tre-artex.ru,monitor,artex-console,See tre-artex.ru
+*.www.tre-artex.ru,monitor,artex-console,See tre-artex.ru
+xcai.pro,block,llm-reseller,LLM API reseller used by ARTEX operators - egress from your network suggests an operator inside
+*.xcai.pro,block,llm-reseller,LLM API reseller used by ARTEX operators - egress from your network suggests an operator inside
+xey.asia,monitor,artex-console,Hostname on ARTEX-TEST console 101.43.61.123
+*.xey.asia,monitor,artex-console,Hostname on ARTEX-TEST console 101.43.61.123

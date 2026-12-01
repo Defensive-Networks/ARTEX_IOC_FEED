@@ -1,0 +1,40 @@
+ARTEX IOC Feed - Customer Use License
+
+Copyright (c) 2026 Defensive Networks. All rights reserved.
+
+1. Grant. Defensive Networks grants each of its current customers, and their
+   employees and contractors acting on their behalf, a non-exclusive,
+   non-transferable, revocable license to download, use, copy and modify the
+   contents of this repository solely to protect the customer's own systems,
+   networks and users (for example, by loading the indicators into the
+   customer's own firewalls, WAFs, DNS filters, EDR, SIEM or other security
+   tools).
+
+2. Restrictions. You may not publish, redistribute, sell, sublicense or share
+   the contents of this repository, in whole or in part, with any third party
+   (including by posting it publicly or adding it to a public or commercial
+   threat-intelligence feed), except to a service provider that manages your
+   security tools on your behalf and is bound by confidentiality.
+
+3. Third-party material. Some indicators are derived from third-party sources,
+   including licensed CrowdStrike threat intelligence and public reporting by
+   the FBI, Microsoft, Wiz, SOCRadar, MalwareMustDie, HackForLab, Kodem,
+   StepSecurity, Amazon and others (see docs/SOURCES.md). That material remains
+   subject to its original owners' terms, which take precedence where they are
+   more restrictive.
+
+4. Scripts. The scripts in the scripts/, firewall/, dns/ and edr/ folders may be
+   used and modified for the customer's internal purposes under the same terms.
+
+5. No warranty. THE CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING ACCURACY, COMPLETENESS, MERCHANTABILITY OR
+   FITNESS FOR A PARTICULAR PURPOSE. Indicators can be stale, reassigned or
+   wrong. You are responsible for validating them before taking action, and
+   Defensive Networks is not liable for any damage, outage or loss arising from
+   their use.
+
+6. Termination. This license ends automatically when you stop being a
+   Defensive Networks customer or breach these terms. On termination, delete
+   any copies that are not already loaded into your security tools.
+
+Questions: contact your Defensive Networks account team.

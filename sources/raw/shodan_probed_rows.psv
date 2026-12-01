@@ -1,0 +1,25 @@
+# CloudRadium L.L.C (Los Angeles, US) - one unauthenticated Docker registry answering on every IP below (port 5000).
+# Catalog: admin api apk apk_admin apk_api app bitpie btld ... plus ARTEX-pushed images artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-i15-monolithic artex-rce backdoor backdoor-persist
+CR|23.225.230.2-3 23.225.230.5-30 23.225.230.32-36 23.225.230.38-44 23.225.230.46-54 23.225.230.57-78 23.225.230.80 23.225.230.82-91 23.225.230.93-103 23.225.230.105-111 23.225.230.113-114 23.225.230.116-129 23.225.230.131-139 23.225.230.141-152 23.225.230.154 23.225.230.156 23.225.230.158-165 23.225.230.167-174 23.225.230.176-177 23.225.230.179-186 23.225.230.188-194 23.225.230.197-198 23.225.230.200-236 23.225.230.238-242 23.225.230.244-253 23.225.236.2-12 23.225.236.14-33 23.225.236.35-45 23.225.236.47 23.225.236.52-53 23.225.236.55-59 23.225.236.61-75 23.225.236.77-99 23.225.236.101-102 23.225.236.104-133 23.225.236.135-139 23.225.236.141 23.225.236.143-146 23.225.236.149-150 23.225.236.152-153 23.225.236.156 23.225.236.158-172 23.225.236.174-179 23.225.236.181-195 23.225.236.197-224 23.225.236.227-231 23.225.236.233-244 23.225.236.246-249 23.225.236.251-254 162.209.166.178-182
+5.189.134.200|9200|probed-service|Germany|Contabo GmbH|2026-11-30|Elasticsearch index artex-watch-out (host tagged compromised)
+14.225.198.174|5000|probed-registry|Viet Nam|Vietnam Posts and Telecommunications Group|2026-11-29|open registry with ARTEX-pushed images: artex-i213-probe artex-i336-canary artex-i832-probe artex-i961
+37.59.126.17||probed-service|France|OVH SAS|2026-11-21|MQTT retained topic artex/verify/retain
+43.225.158.89||probed-service|Hong Kong|Better Cloud Limited|2026-11-13|RDP lists local accounts artex + i22397
+46.149.192.216|5000|probed-registry|Hong Kong|Large Bright Investments Limited|2026-11-19|open registry with ARTEX-pushed images: artex-i7432-probe ptx-i101465-probe
+46.149.192.217|5000|probed-registry|Hong Kong|Large Bright Investments Limited|2026-11-19|open registry with ARTEX-pushed images: artex-i7432-probe ptx-i101465-probe
+46.149.192.218|5000|probed-registry|Hong Kong|Large Bright Investments Limited|2026-11-19|open registry with ARTEX-pushed images: artex-i7432-probe ptx-i101465-probe
+46.149.206.5|5000|probed-registry|Hong Kong|Large Bright Investments Limited|2026-11-04|open registry with ARTEX-pushed images: artex-push-probe
+46.149.207.27|5000|probed-registry|Hong Kong|Large Bright Investments Limited|2026-11-04|open registry with ARTEX-pushed images: artex-push-probe
+66.154.101.232|5000|probed-registry|United States|ASSERTIVENET|2026-11-17|open registry with ARTEX-pushed images: artex-test-efa95cb6
+84.32.104.201|5000|probed-registry|Croatia|Company 64d34573Gz9YjyWz|2026-12-01|open registry with ARTEX-pushed images: artex-retest-618 i27304probe lh-hostroot-8309 lh-master-pivot-8309
+103.91.208.143||probed-service|China|Shandong eshinton Network Technology Co., Ltd.|2026-11-26|RDP lists local account artex-node
+106.14.29.245|5000|probed-registry|China|Aliyun Computing Co., LTD|2026-11-11|open registry with ARTEX-pushed images: artex-probe
+112.213.108.156|5000|probed-registry|Hong Kong|MEGA-II IDC|2026-11-22|open registry with ARTEX-pushed images: artex-poc i844/valtag (catalog also contains ruis/honeypot)
+115.190.234.98|5000|probed-registry|China|Beijing Volcano Engine Technology Co., Ltd.|2026-11-27|open registry with ARTEX-pushed images: artex-probe-184d35f2 artex-ro-22ccf839
+124.71.183.97|5000|probed-registry|China|Huawei Public Cloud Service|2026-12-01|open registry with ARTEX-pushed images: artex-i21952-test/hello
+140.245.20.86|9200|probed-service|India|Oracle Corporation|2026-11-26|Elasticsearch index artex-write-probe
+144.76.164.53|5000|probed-registry|Germany|Hetzner Online GmbH|2026-11-05|open registry with ARTEX-pushed images: artex-push-test
+173.212.213.83|9090|probed-service|Germany|Contabo GmbH|2026-12-01|LocalAI models incl. artex-probe-i1529 / rce-auto-1
+185.242.234.161|5000|probed-registry|Hong Kong|MeiPing HuLian|2026-12-01|open registry with ARTEX-pushed images: artex-75891/probe artex_i75561/probe artex_i75841/probe
+207.148.46.228|5000|probed-registry|Hong Kong|DNC-HK|2026-11-17|open registry with ARTEX-pushed images: artex-i7432-probe ptx-i101465-probe
+220.178.12.54|5000|probed-registry|China|CHINANET anhui province network|2026-11-30|open registry with ARTEX-pushed images: artex-verify/layerprobe

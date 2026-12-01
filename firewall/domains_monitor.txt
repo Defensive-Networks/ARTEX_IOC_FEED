@@ -1,0 +1,22 @@
+# ARTEX IOC feed - domains (monitor)
+# generated 2026-12-01 - 19 entries
+# Source attribution and tier meanings: see README.md
+art-tis.stark-its.de
+avkenco.com
+b4um.xyz
+dnslog.cn
+ggm.my.id
+mail.zhyy10.com
+oast.me
+pantheon-i.com
+pen.chaos.cat
+qiniu.joy.henanhuanyu.xin
+relay.ptaf2020.com
+safe.lantiannet.top
+scope.dvedev.ru
+spk.laws.ms
+tre-artex.ru
+usetokens.art
+webhook.site
+www.tre-artex.ru
+xey.asia

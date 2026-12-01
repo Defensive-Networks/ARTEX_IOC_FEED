@@ -1,0 +1,11 @@
+# ARTEX IOC feed - URLs (block)
+# generated 2026-12-01 - 8 entries
+# Source attribution and tier meanings: see README.md
+http://108.165.20.205:8080/sqlrun2.ps1
+http://154.81.37.136/server.ps1
+http://166.0.25.106/filemanager.asp
+http://204.194.49.129:8080/log.dll
+http://204.194.49.129:8080/qwdajhsd.asp
+http://8.219.82.21/yuze-Windows-X64.exe
+https://api.gamsterb.ink/guard-install-log
+https://api.gamsterb.ink/guard-launcher-result

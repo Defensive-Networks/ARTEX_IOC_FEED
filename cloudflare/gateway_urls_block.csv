@@ -1,0 +1,9 @@
+value,description
+http://108.165.20.205:8080/sqlrun2.ps1,ARTEX payload - Payload / C2 [HackForLab]
+http://154.81.37.136/server.ps1,ARTEX payload - Payload / C2 [HackForLab]
+http://166.0.25.106/filemanager.asp,ARTEX payload - Payload / C2 [HackForLab]
+http://204.194.49.129:8080/log.dll,ARTEX payload - Payload / C2 [HackForLab]
+http://204.194.49.129:8080/qwdajhsd.asp,ARTEX payload - Payload / C2 [HackForLab]
+http://8.219.82.21/yuze-Windows-X64.exe,ARTEX payload - Payload / C2 [HackForLab]
+https://api.gamsterb.ink/guard-install-log,ARTEX payload - Payload / C2 beacon [HackForLab]
+https://api.gamsterb.ink/guard-launcher-result,ARTEX payload - Payload / C2 beacon [HackForLab]

@@ -1,0 +1,24 @@
+fingerprint,type,observed_from,class,recommended_use
+t13d1512h2_8daaf6152771_ab7e3b40a677,ja4,chromium (Playwright) via ARTEX recorder,recorder-hybrid,"Log 7 days, then challenge/block (Enterprise BM)"
+t13d1712h2_5b57614c22b0_ab7e3b40a677,ja4,git via ARTEX recorder,recorder-hybrid,"Log 7 days, then challenge/block (Enterprise BM)"
+t13d2012h2_314f1408a5a6_ab7e3b40a677,ja4,curl via ARTEX recorder,recorder-hybrid,"Log 7 days, then challenge/block (Enterprise BM)"
+t13i201000_314f1408a5a6_ab7e3b40a677,ja4,sqlmap via ARTEX recorder,recorder-hybrid,"Log 7 days, then challenge/block (Enterprise BM)"
+t13d1312h2_f57a46bbacb6_ab7e3b40a677,ja4,artex-webfetch (UA norma/0.4) native,artex-native,Block when paired with UA norma/0.4; otherwise log
+t13d131100_f57a46bbacb6_ab7e3b40a677,ja4,artex-enrich native; ffuf/httpx/artex-webfetch via recorder,go-generic,Pair with UA only - likely shared with other Go clients
+t13d251100_b78ed14e2fd0_ab7e3b40a677,ja4,nuclei / httpx / katana native,offensive-tool,Challenge or log - matches any ProjectDiscovery tool user
+t13d871100_c66346c74e42_24695f2957a7,ja4,sqlmap native,offensive-tool,Challenge or log
+t13d131100_f57a46bbacb6_a089bac06eae,ja4,ffuf native,offensive-tool,Challenge or log
+t13d1011h1_61a7ad8aa9b6_3a8073edd8ef,ja4,dalfox native,offensive-tool,Challenge or log
+t13d1011h1_61a7ad8aa9b6_792d2c6655cb,ja4,dalfox native,offensive-tool,Challenge or log
+t13d781100_ab95583b6d39_d41ae481755e,ja4,nmap NSE (TLS 1.3),offensive-tool,Challenge or log
+t12i060100_eca7c5d91837_338aad02a631,ja4,nmap NSE (TLS 1.2),offensive-tool,Challenge or log
+t13d3112h2_e8f1e7e78f70_c50a3655fff1,ja4,bbot (spoofs Edge 119 UA),offensive-tool,Challenge or log - UA/JA4 mismatch
+t13d3112h2_e8f1e7e78f70_b26ce05bbdd6,ja4,curl 7.88.1 native,generic,Hunt only - never block
+t13d2912h2_723694b0fccc_288f874c93d6,ja4,git 2.39.5 native,generic,Hunt only - never block
+t13d1517h2_8daaf6152771_cb7bf5808d99,ja4,Chromium 158 native,generic,Hunt only - never block (normal Chrome)
+t13d3013h1_1d37bd780c83_8537cf56674e,ja4,WorkOS-observed ARTEX request source,reported,Hunt only (WorkOS via StepSecurity)
+t13d3013h2_1d37bd780c83_8537cf56674e,ja4,WorkOS-observed ARTEX request source,reported,Hunt only (WorkOS via StepSecurity)
+t13d3014h1_1d37bd780c83_5ae85263eb3b,ja4,WorkOS-observed ARTEX request source,reported,Hunt only (WorkOS via StepSecurity)
+ge11nn040000_8391bea91fb6_000000000000_000000000000,ja4h,artex-enrich HTTP client,artex-native,"Hunt (Zeek/Suricata JA4+, proxy logs) - not a Cloudflare WAF field"
+ge20nn020000_fb4f949fd323_000000000000_000000000000,ja4h,artex-webfetch HTTP client (native),artex-native,Hunt - not a Cloudflare WAF field
+64240_2-4-8-1-3_1460_10,ja4t,Linux default TCP stack (all tools),generic,Ignore - matches most Linux hosts

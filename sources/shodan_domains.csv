@@ -1,0 +1,31 @@
+indicator,type,tier,category,source,notes
+artex.w0x7ce.eu,domain,block,artex-console,Shodan 2026-11-16,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header)
+artex.elysiacloud.com,domain,block,artex-console,Shodan 2026-11-29,ARTEX console FQDN on 23.134.124.241 (X-Artex-Config header)
+artex.62-171-141-206.sslip.io,domain,block,artex-console,Shodan 2026-12-01,ARTEX console wildcard-DNS name for 62.171.141.206
+artex.64-23-160-10.sslip.io,domain,block,artex-console,Shodan 2026-11-24,ARTEX console wildcard-DNS name for 64.23.160.10
+artex-64-177-59-135.sslip.io,domain,block,artex-console,Shodan 2026-11-30,ARTEX console wildcard-DNS name for 64.177.59.135
+artex.68.64.179.48.nip.io,domain,block,artex-console,Shodan 2026-12-01,ARTEX console wildcard-DNS name for 68.64.179.48
+artex-ex.axiomica.io,domain,block,artex-console,Shodan 2026-11-28,ARTEX console FQDN (80.90.189.238 redirects here)
+artex-cn.otoken.pro,domain,block,artex-console,Shodan 2026-11-30,ARTEX console FQDN (103.236.80.53 redirects here)
+artex.hvequestrian.com,domain,block,artex-console,Shodan 2026-11-29,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only
+artex.dvedev.ru,domain,block,artex-console,Shodan 2026-11-30,ARTEX console FQDN on 185.190.53.243
+artex.stark-its.de,domain,block,artex-console,Shodan 2026-11-28,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only
+aidog.lol,domain,block,artex-console,Shodan 2026-12-01,Dedicated domain serving an ARTEX console (cert CN) on 103.214.172.39
+www.aidog.lol,domain,block,artex-console,Shodan 2026-12-01,Dedicated domain serving an ARTEX console on 103.214.172.39
+centoos.com,domain,block,artex-console,Shodan 2026-11-30,CentOS typosquat resolving to three ARTEX consoles (134.122.134.69/.70/.78)
+servernew.sf-notificati0ns.com,domain,block,artex-console,Shodan 2026-11-26,Look-alike 'notificati0ns' host resolving to ARTEX gateway 82.158.192.131
+tre-artex.ru,domain,monitor,artex-console,Shodan 2026-12-01,Apex domain on an ARTEX test console (82.148.239.221) - may be a legitimate business - monitor only
+www.tre-artex.ru,domain,monitor,artex-console,Shodan 2026-12-01,See tre-artex.ru
+art-tis.stark-its.de,domain,monitor,artex-console,Shodan 2026-12-01,Cert CN on ARTEX console 2.29.208.245 - possibly an authorized tester - monitor only
+scope.dvedev.ru,domain,monitor,artex-console,Shodan 2026-11-30,Sibling of artex.dvedev.ru on 185.190.53.243
+usetokens.art,domain,monitor,artex-console,Shodan 2026-11-23,Hostname on ARTEX console 149.104.27.140 (possible LLM-token reseller)
+xey.asia,domain,monitor,artex-console,Shodan 2026-11-27,Hostname on ARTEX-TEST console 101.43.61.123
+safe.lantiannet.top,domain,monitor,artex-console,Shodan 2026-12-01,Cert CN on ARTEX console 43.142.22.253
+pen.chaos.cat,domain,monitor,artex-console,Shodan 2026-11-24,Hostname on ARTEX console 23.254.158.183
+ggm.my.id,domain,monitor,artex-console,Shodan 2026-12-01,Hostname on ARTEX console 38.54.85.138
+pantheon-i.com,domain,monitor,artex-console,Shodan 2026-11-30,Hostname on ARTEX console 147.124.215.108
+b4um.xyz,domain,monitor,artex-console,Shodan 2026-11-25,Hostname on ARTEX console 185.254.97.230
+avkenco.com,domain,monitor,artex-console,Shodan 2026-11-29,Hostname on ARTEX console 170.205.38.164
+mail.zhyy10.com,domain,monitor,artex-console,Shodan 2026-12-01,Hostname on ARTEX console 38.110.228.10
+spk.laws.ms,domain,monitor,artex-operator-service,Shodan 2026-11-30,Hostname on ARTEX SMTP relay 103.242.2.204 / console 103.242.3.46
+relay.ptaf2020.com,domain,monitor,artex-operator-service,Shodan 2026-11-30,SMTP banner name of ARTEX rcpt-relay on 103.242.2.204

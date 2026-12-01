@@ -1,0 +1,25 @@
+title: Shell Spawned by ARTEX Console Binary
+id: 7aa9f131-d237-52e4-a5d2-725fe0eccf8d
+status: experimental
+description: Detects sh -c spawned by /app/artex - the backdoor in trojanized tomicdd/artex and congdonglinux/artex images.
+references:
+    - https://www.ic3.gov/CSA/2026/261113.pdf
+    - https://blog.malwaremustdie.org/2026/11/mmd-072-2026-artex-detection-signature.html
+author: Defensive Networks
+date: 2026-12-01
+tags:
+    - attack.execution
+    - attack.t1059.004
+logsource:
+    product: linux
+    category: process_creation
+detection:
+    selection:
+        ParentImage|endswith: '/app/artex'
+        Image|endswith:
+            - '/sh'
+            - '/bash'
+    condition: selection
+falsepositives:
+    - Legitimate ARTEX tool execution on an authorized pentest box
+level: high

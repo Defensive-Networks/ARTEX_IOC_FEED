@@ -1,0 +1,35 @@
+``` ARTEX IOC hunting - Splunk.
+    Setup (once): upload the three lookup CSVs in this folder (Settings > Lookups > Lookup table files),
+    then create lookup definitions (Settings > Lookups > Lookup definitions > Advanced options):
+      artex_ip_lookup      -> artex_ip_lookup.csv       Match type: CIDR(indicator)
+      artex_domain_lookup  -> artex_domain_lookup.csv   Match type: WILDCARD(indicator)
+      artex_hash_lookup    -> artex_hash_lookup.csv
+    Field names below follow the Splunk CIM - change src_ip/dest_ip/query/file_hash to match your data. ```
+
+``` 1) Network traffic to or from ARTEX infrastructure ```
+index=* (src_ip=* OR dest_ip=*) earliest=-30d
+| lookup artex_ip_lookup indicator AS dest_ip OUTPUT tier AS dest_tier category AS dest_category
+| lookup artex_ip_lookup indicator AS src_ip OUTPUT tier AS src_tier category AS src_category
+| where isnotnull(dest_tier) OR isnotnull(src_tier)
+| table _time sourcetype src_ip dest_ip dest_port src_tier dest_tier src_category dest_category
+
+``` 2) DNS lookups of ARTEX domains ```
+index=* query=* earliest=-30d
+| lookup artex_domain_lookup indicator AS query OUTPUT tier category
+| where isnotnull(tier)
+| table _time src query tier category
+
+``` 3) ARTEX file hashes ```
+index=* (file_hash=* OR sha256=* OR md5=*) earliest=-30d
+| eval h=lower(coalesce(file_hash, sha256, md5))
+| lookup artex_hash_lookup indicator AS h OUTPUT hash_type description
+| where isnotnull(hash_type)
+| table _time host h hash_type description
+
+``` 4) ARTEX tool user-agents in web/proxy logs ```
+index=* (http_user_agent=*artex* OR http_user_agent="*ArtExVerify*" OR http_user_agent="pentest-recon" OR http_user_agent="norma/0.4") earliest=-30d
+| stats count min(_time) AS first max(_time) AS last values(uri_path) AS paths BY src_ip http_user_agent
+
+``` 5) ARTEX probe paths / webshell key ```
+index=* (uri_path="*/zz-notexist-*" OR uri_path="*/artx-nonexistent*" OR uri_path="*/zzz-nonexistent-xyz123*" OR uri_path="*/artex-probe-*" OR uri_path="*/zzartx*" OR uri_query="*k=x9f3c2b7e*") earliest=-30d
+| stats count values(uri_path) BY src_ip http_user_agent

@@ -1,0 +1,5 @@
+# ARTEX IOC feed - md5 hashes
+# generated 2026-12-01 - 2 entries
+# Source attribution and tier meanings: see README.md
+c3ccd1c9a55ae2b32a4a47f0f601cf82
+cc891f54ef2fbf3550c1d6636519b701

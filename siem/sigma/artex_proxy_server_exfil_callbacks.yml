@@ -1,0 +1,24 @@
+title: Server Egress to Request-Bin / OAST Services Used by ARTEX
+id: 83cb6f03-19d6-5408-9b5c-5b03a71076ce
+status: experimental
+description: Detects requests to webhook.site, oast.me or dnslog.cn, which ARTEX uses to exfiltrate command output. Tune to servers only.
+references:
+    - https://www.ic3.gov/CSA/2026/261113.pdf
+    - https://blog.malwaremustdie.org/2026/11/mmd-072-2026-artex-detection-signature.html
+author: Defensive Networks
+date: 2026-12-01
+tags:
+    - attack.exfiltration
+    - attack.t1567.004
+logsource:
+    category: proxy
+detection:
+    selection:
+        cs-host|endswith:
+            - 'webhook.site'
+            - '.oast.me'
+            - '.dnslog.cn'
+    condition: selection
+falsepositives:
+    - Developers testing webhooks from workstations
+level: medium

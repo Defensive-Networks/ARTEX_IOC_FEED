@@ -1,0 +1,33 @@
+# Copy into your own repo as .github/workflows/artex-ioc-sync.yml
+# Secrets: CLOUDFLARE_API_TOKEN (Account Filter Lists:Edit, Zone WAF:Edit, Zero Trust:Edit as needed)
+# Variables: CF_ACCOUNT_ID, CF_ZONE_ID
+name: ARTEX IOC -> Cloudflare
+on:
+  schedule:
+    - cron: "17 6 * * *"      # daily
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: {{REPO}}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh WAF IP list
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python3 scripts/push_to_cloudflare.py waf-list --account-id "${{ vars.CF_ACCOUNT_ID }}" --tiers block,block_ranges --list-name artex_ioc_block
+      - name: Ensure WAF rules exist
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python3 scripts/push_to_cloudflare.py waf-rule --zone-id "${{ vars.CF_ZONE_ID }}" --list-name artex_ioc_block
+      # Uncomment if you use Cloudflare Zero Trust Gateway
+      # - name: Refresh Gateway lists and policies
+      #   env:
+      #     CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      #   run: python3 scripts/push_to_cloudflare.py gateway --account-id "${{ vars.CF_ACCOUNT_ID }}" --create-policies
