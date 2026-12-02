@@ -104,6 +104,7 @@
 ||artex.103.85.227.151.sslip.io^
 ||artex.110866.xyz^
 ||artex.134817.xyz^
+||artex.187-53-107-150.sslip.io^
 ||artex.283444.xyz^
 ||artex.297408.xyz^
 ||artex.315600.xyz^
@@ -119,6 +120,8 @@
 ||artex.6orim.com^
 ||artex.766544.xyz^
 ||artex.779776.xyz^
+||artex.82-25-63-92.sslip.io^
+||artex.83.147.39.28.nip.io^
 ||artex.884238.xyz^
 ||artex.924722.xyz^
 ||artex.989995.xyz^
@@ -126,6 +129,8 @@
 ||artex.acumensoft.net^
 ||artex.aebot.top^
 ||artex.aeofarm.com^
+||artex.agentic-ir.com^
+||artex.agenticir.si^
 ||artex.ahssjmhmc.com^
 ||artex.aichibanana.tech^
 ||artex.aihots.cc.cd^
@@ -135,6 +140,7 @@
 ||artex.aoyinai.tv^
 ||artex.aula.nordvela-lab.online^
 ||artex.back404.us.ci^
+||artex.best^
 ||artex.bingoworks.cloud^
 ||artex.btorn.com^
 ||artex.bug.team^
@@ -159,6 +165,7 @@
 ||artex.dfhkfdhfhk.com^
 ||artex.dimosky.online^
 ||artex.direct.qzz.io^
+||artex.discord.ong^
 ||artex.djkang.dev^
 ||artex.dku.digital^
 ||artex.dollars.icu^
@@ -169,6 +176,7 @@
 ||artex.dwwork.live^
 ||artex.dynastia.work^
 ||artex.elysiacloud.com^
+||artex.empmi.ro^
 ||artex.ethereum-rpc.org^
 ||artex.feith.online^
 ||artex.floorltd.com^
@@ -195,6 +203,7 @@
 ||artex.leixin.de^
 ||artex.levifree.ggff.net^
 ||artex.lich.one^
+||artex.lima-os.de^
 ||artex.linbei.de^
 ||artex.linscraft.dpdns.org^
 ||artex.llid.net^
@@ -213,6 +222,7 @@
 ||artex.modole.date^
 ||artex.mxnook.com^
 ||artex.myddls.com^
+||artex.n4t9oe6u55cd.lol^
 ||artex.namuori.net^
 ||artex.navexor.top^
 ||artex.nblord.com^
@@ -244,6 +254,8 @@
 ||artex.shiplyx.net^
 ||artex.simular.cloud^
 ||artex.sirclab.com^
+||artex.srv1102669.hstgr.cloud^
+||artex.srv1744403.hstgr.cloud^
 ||artex.sso952.xyz^
 ||artex.stark-its.de^
 ||artex.startailive.com^
@@ -258,7 +270,9 @@
 ||artex.trainerscenter.org^
 ||artex.tribunny.top^
 ||artex.truel1.com^
+||artex.tsunami.gt-corp.fr^
 ||artex.tuobaoai.com^
+||artex.tututu.win^
 ||artex.txt.cards^
 ||artex.umwl.cn^
 ||artex.ventus.de5.net^
@@ -291,6 +305,7 @@
 ||artex2.tokena2b.top^
 ||artex2.z321.de^
 ||artex8.com^
+||artex88.top^
 ||artexartexartex.dida53.top^
 ||artexartexartexartexartex.18porn.de5.net^
 ||artexgo.com^
@@ -464,6 +479,7 @@
 ||i1.allservers.org^
 ||ideas.resezido.com^
 ||imakeit.cn^
+||img.artex.games^
 ||imk.louislu.tech^
 ||inv2bullish.xyz^
 ||ip.truel1.com^
@@ -673,6 +689,7 @@
 ||st.web9.tech^
 ||staging.artex.lol^
 ||static.194.55.55.162.clients.your-server.de^
+||static.artex.games^
 ||stmg.man3i.com^
 ||stories.ziruqen.com^
 ||storyreel.top^
@@ -755,6 +772,7 @@
 ||www.artex.id^
 ||www.artex.oracle-arm.ballenkk.com^
 ||www.artex.truel1.com^
+||www.artex88.top^
 ||www.artextex1.com^
 ||www.artwork.soldec.xyz^
 ||www.ayet.aucfans.com^

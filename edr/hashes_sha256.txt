@@ -1,5 +1,5 @@
 # ARTEX IOC feed - sha256 hashes
-# generated 2026-12-01 - 12 entries
+# data as of 2026-12-02 - 12 entries
 # Source attribution and tier meanings: see README.md
 249626244f23928c75e6c382da62278ed1d4e012a0c0f62beafefc1e4d7c5baa
 c7a884afcd7f91408921890d9617bef6bfac3dae992bc25bb9c48c0395a60842

@@ -1,4 +1,6 @@
 value,description
+107.161.86.90,ARTEX console - realm 'ARTEX' (HostPapa; United States) [Shodan 2026-11-28]
+107.172.5.167,ARTEX attacker-vps - Used with stolen cloud credentials (HostPapa) [Wiz]
 107.172.15.180,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence]
 107.172.23.173,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence]
 107.172.32.149,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence]
@@ -997,5 +999,3 @@ value,description
 168.93.199.89,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence]
 168.93.199.186,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence]
 168.93.199.230,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence]
-168.110.13.57,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence]
-168.110.28.179,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence]

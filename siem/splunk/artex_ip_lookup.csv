@@ -1453,6 +1453,7 @@ indicator,tier,category,description
 81.168.62.240/32,block,artex-console,realm 'ARTEX ' (Private Customer; United Kingdom)
 81.169.220.176/32,block,artex-console,realm 'ARTEX' (Strato GmbH; Germany)
 82.22.31.84/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+82.25.63.92/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.82-25-63-92.sslip.io
 82.25.190.221/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 82.29.53.185/32,block,attacker-vps,Used with stolen cloud credentials (Hosteons) | confidence Medium; updated 2026-11-26
 82.29.53.243/32,block,artex-infrastructure,confidence High; updated 2026-11-29
@@ -1507,6 +1508,7 @@ indicator,tier,category,description
 83.141.90.133/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 83.141.90.134/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 83.141.91.20/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
+83.147.39.28/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.83.147.39.28.nip.io
 83.229.120.132/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 83.229.121.12/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27 | realm 'ARTEX Console' (L-L-IX; Hong Kong)
 83.229.123.170/32,block,artex-console,realm 'ARTEX' (L-L-IX; Hong Kong)
@@ -3219,6 +3221,7 @@ indicator,tier,category,description
 187.15.89.186/32,monitor,vpn-exit,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
 187.15.90.217/32,monitor,vpn-exit,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
 187.53.82.16/32,block,artex-console,realm 'ARTEX - Restricted' (CTCSCI TECH LIMITED; Brazil)
+187.53.107.150/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.187-53-107-150.sslip.io
 187.54.52.214/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 187.77.250.192/32,block,attacker-vps,Used with stolen cloud credentials (Hostinger)
 188.166.167.157/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01

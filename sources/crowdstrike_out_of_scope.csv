@@ -1,0 +1,69 @@
+indicator,type,reason
+http://bartexsystem.pl/,url,not ARTEX: threats 'none'
+http://secure.artex.lc:53/c/msdownload/update/2021/12/K2ICz5dhbVdmAGaELFl7DECTDc,url,not ARTEX: threats 'CobaltStrike'
+secure.artex.lc,domain,not ARTEX: threats 'CobaltStrike'
+https://bartex35.ru/,url,not ARTEX: threats 'none'
+https://apichartexpert.github.io/bbt-pnd51/,url,not ARTEX: threats 'none'
+https://www.bartex35.ru/,url,not ARTEX: threats 'none'
+dorpex-lartex-biz17-selmon-hasrix-sp18ct12.pages.dev,domain,"not ARTEX: threats 'Phishing, Salty2fa'"
+http://dorpex-lartex-biz17-selmon-hasrix-sp18ct12.pages.dev/,url,"not ARTEX: threats 'Salty2fa, Phishing'"
+http://ponvik-hartex-biz16-molrin-sartok-sp17ct12.pages.dev/,url,"not ARTEX: threats 'Phishing, Salty2fa'"
+ponvik-hartex-biz16-molrin-sartok-sp17ct12.pages.dev,domain,"not ARTEX: threats 'Salty2fa, Phishing'"
+https://vexeni-biz-sartex-31126.pages.dev/c9x2m-7bp-k4t8v-3ls?id=506760326025846&amp%3Bpage_name=Easterseals+SoCal,url,"not ARTEX: threats 'Salty2fa, Phishing'"
+vexeni-biz-sartex-31126.pages.dev,domain,"not ARTEX: threats 'Phishing, Salty2fa'"
+[redacted credential],credentials,credentials - never published
+[redacted credential],credentials,credentials - never published
+https://selvik-hantok-biz15-sartex-lenvix-sp16ct12.pages.dev/,url,"not ARTEX: threats 'Phishing, Salty2fa'"
+torvok-linpex-biz-hilvon-sartex-sp14ct12.pages.dev,domain,"not ARTEX: threats 'Phishing, Salty2fa'"
+https://torvok-linpex-biz-hilvon-sartex-sp14ct12.pages.dev/,url,"not ARTEX: threats 'Salty2fa, Phishing'"
+selvik-hantok-biz15-sartex-lenvix-sp16ct12.pages.dev,domain,"not ARTEX: threats 'Salty2fa, Phishing'"
+http://selvik-hantok-biz15-sartex-lenvix-sp16ct12.pages.dev/,url,"not ARTEX: threats 'Phishing, Salty2fa'"
+baykartexh.com,domain,not ARTEX: threats 'none'
+baykartexch.com,domain,not ARTEX: threats 'none'
+artexxiz-64097.portmap.host,domain,not ARTEX: threats 'Xworm'
+artexxiz-20573.portmap.host,domain,not ARTEX: threats 'Xworm'
+http://xeltuve.com/c3?utm_term=jartex+network+report+hacker,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://gumefarotipag.eelruxe.com/gdy?utm_term%3Dcleartext%2Bhttp%2Btraffic%2Bnot%2Bpermitted%2Bandroid%2B9,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://resizuwutixez.cafij.co.za/gdy?utm_term%3Dartex%2Bcr%2Barticulator%2Bmanual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://bologen.ru/123?utm_term%3Dartex%2Bme406%2Belt%2Bmanual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://lobabu.wirut.co.za/gdy?utm_term%3Derror%2Bcleartext%2Bnot%2Bpermitted%2Bandroid%2Bstudio,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://lovig.co.za/XSRYdR1H?utm_term%3Dartex%2Belt%2Bprogrammer%2Bmanual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://sunuf.co.za/XSRYdR1H?utm_term%3Dartex%2Belt%2B4000%2Bmanual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://lazav.co.za/XSRYdR1H?utm_term%3Dcleartext%2Bnot%2Bpermitted%2Bandroid%2Bionic,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://golowaki.ru/123?utm_term=err+cleartext+not+permitted+android,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://loheb.co.za/M2HxxccK?utm_term=cleartext+http+traffic+not+permitted+android,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.link/aws?keyword=artex+elt+345+pdf,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://gettraff.ru/pify?keyword=artex+elt+c406+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.cc/pify?keyword=cleartext+traffic+not+permitted+android,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.ru/pify?keyword=artex+elt+345+pdf,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.com/wix?keyword=cleartext+not+permitted+android+webview,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.com/pify?keyword=android+cleartext+not+permitted,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.ru/pify?keyword=android+network+security+config+cleartext,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.cc/pify?keyword=artex+elt+453+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://ttraff.cc/pify?keyword=android+cleartext+traffic+not+permitted,url,not ARTEX: threats 'PdfCaptchaLure21'
+http://buschcreating.site/Hse-Guidance-On-Artex-Removal/pdf/www.fioredesignhouse.com,url,not ARTEX: threats 'SolarMarkerPhishingPDF'
+http://buschcreating.site/Hse-Guidance-On-Artex-Removal/doc/www.fioredesignhouse.com,url,not ARTEX: threats 'SolarMarkerPhishingPDF'
+https://www.fioredesignhouse.com/wp-content/uploads/formidable/6/hse-guidance-on-artex-removal.pdf,url,not ARTEX: threats 'SolarMarkerPhishingPDF'
+http://mongkoktrip.site/Iicl-Exam-Sample-Questions/doc/beijingcontemporaryartexpo.com,url,not ARTEX: threats 'SolarMarkerPhishingPDF'
+http://mongkoktrip.site/Iicl-Exam-Sample-Questions/pdf/beijingcontemporaryartexpo.com,url,not ARTEX: threats 'SolarMarkerPhishingPDF'
+https://trafffi.ru/strik?utm_term=cleartext+traffic+not+permitted+android+9,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://loheb.co.za/XSRYdR1H?utm_term=err+cleartext+not+permitted+android+studio,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://sunuf.co.za/XSRYdR1H?utm_term=cleartext+communication+not+permitted+android,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://krisoc.ru/uplcv?utm_term=artex+elt+1000+installation+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://bologen.ru/123?utm_term=cleartext+not+permitted+android,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://garglob.ru/uplcv?utm_term=artex+elt+406+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://medvor.ru/uplcv?utm_term=artex+elt+tester+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://coretry.ru/uplcv?utm_term=artex+elt+345+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://zajinet.ru/123?utm_term=startex+paint+thinner+sds+sheet,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://druttle.ru/123?utm_term=artex+elt+programmer+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://leonvi.ru/123?utm_term=error+cleartext+not+permitted+android+webview,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://bologen.ru/123?utm_term=artex+me406+elt+manual,url,not ARTEX: threats 'PdfCaptchaLure21'
+https://kuzutuzo.ru/award?keyword=artex+elt+345+pdf,url,not ARTEX: threats 'PdfCaptchaLure21'
+kdmgqzrhxkxepaykrfgartexa.biz,domain,not ARTEX: threats 'QakBot'
+qvsdfizartexonv.info,domain,not ARTEX: threats 'QakBot'
+njartexe.ddns.net,domain,not ARTEX: threats 'njRAT'
+ggscartexlnblerci.click,domain,not ARTEX: threats 'LockyRansomware'
+nasqqgartexwfdf.org,domain,not ARTEX: threats 'QakBot'
+ikuartexptvvsorpbzspzoxq.net,domain,not ARTEX: threats 'QakBot'
+http://gartex.dk/plugins/dboxshopshipping/csc/gate.php,url,not ARTEX: threats 'Pony'
+gartex.dk,domain,not ARTEX: threats 'Pony'

@@ -1,5 +1,5 @@
 # ARTEX IOC feed - URLs (block)
-# generated 2026-12-01 - 15 entries
+# data as of 2026-12-02 - 15 entries
 # Source attribution and tier meanings: see README.md
 http://108.165.20.205:8080/sqlrun2.ps1
 http://118.89.106.157:18080/my1888/artex_rjdl_m1_mounts.py

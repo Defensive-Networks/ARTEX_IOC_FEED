@@ -172,8 +172,9 @@ def main():
                 return (1, 0, r["indicator"], 0)
         return sorted(rows, key=k)
 
-    today = dt.date.today().isoformat()
-    head = lambda title, n: (f"# ARTEX IOC feed - {title}\n# generated {today} - {n} entries\n"
+    # "data as of" = newest last_seen in the feed, so files only change when indicators do
+    today = max((r["last_seen"] for r in iocs.values() if r["last_seen"]), default=dt.date.today().isoformat())
+    head = lambda title, n: (f"# ARTEX IOC feed - {title}\n# data as of {today} - {n} entries\n"
                              f"# Source attribution and tier meanings: see README.md\n")
 
     def comment(r):

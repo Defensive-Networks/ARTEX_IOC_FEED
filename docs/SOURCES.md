@@ -13,7 +13,7 @@
 | [HackForLab](https://hackforlab.com/artex-autonomous-ai-attack-framework/) | 2026-11-17 | C2 IPs, 20 domains, payload URLs, 13 hashes, Sigma logic, hunt list |
 | [Rewterz advisory](https://rewterz.com/threat-advisory/fbi-warns-of-artex-ai-framework-enabling-automated-cyberattacks-active-iocs) | 2026-11-18 | Cross-check of the FBI IP list |
 | [dev.to: FBI ARTEX overview](https://dev.to/anoymask/fbi-artex-threat-overview-ttps-iocs-and-investigation-items-for-multi-agent-attacks-18o9) | 2026-11-16 | Barracuda historical IPs, CI artifact names |
-| CrowdStrike Falcon Intelligence indicator export (published with CrowdStrike's permission) | 2026-12-02 | 3,994 ARTEX indicators: 3,926 kept (3,073 IPv4, 7 IPv6, 839 domains, 7 payload URLs), 68 skipped (see METHODOLOGY.md) |
+| CrowdStrike Falcon Intelligence indicator export (published with CrowdStrike's permission) | 2026-12-02 | 3,994 ARTEX indicators: 3,926 kept (3,073 IPv4, 7 IPv6, 839 domains, 7 payload URLs), 68 skipped (see METHODOLOGY.md). 2026-12-02 update: 18 new ARTEX hostnames, plus 3 IPs taken from new sslip.io/nip.io hostnames |
 | JA4/JA4H tool fingerprints, contributed by a Defensive Networks customer (published with their permission) | 2026-12 | `hunting/ja4_*.csv` and the JA4 WAF rules |
 | [StepSecurity](https://www.stepsecurity.io/blog/artex-ai-pentesting-tool-attackers-leaked-secrets) | 2026-11-12 | Microsoft and WorkOS IPs, WorkOS UAs and JA4s |
 | [Harper Johns IOC gist](https://gist.github.com/harperjohnsai/fe5f0e89394194886eaab6bafeb6f9c1) | 2026-11-17 | Console fingerprints, backdoored image lineage, Datadog UAs |

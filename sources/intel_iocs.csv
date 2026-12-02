@@ -223,3 +223,6 @@ qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,Harper Johns 
 82.158.192.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),18 live 'ARTEX Gateway' consoles in one /24 (Trunk Networks AS43180)
 45.197.4.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),8 live X-Artex-Proxy hosts in one /24 (Zillion Network AS54801)
 180.178.58.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),5 consecutive ARTEX consoles .154-.158 (N963 / Netsec AS963)
+82.25.63.92,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.82-25-63-92.sslip.io
+83.147.39.28,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.83.147.39.28.nip.io
+187.53.107.150,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.187-53-107-150.sslip.io

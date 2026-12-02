@@ -1,6 +1,6 @@
 ; ARTEX IOC - DNS Response Policy Zone (BIND, Unbound, PowerDNS, Infoblox)
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. (2026120101 3600 600 86400 300)
+@ IN SOA localhost. hostmaster.localhost. (2026120201 3600 600 86400 300)
   IN NS localhost.
 
 1.aao8.eu.cc CNAME .
@@ -213,6 +213,8 @@ artex.110866.xyz CNAME .
 *.artex.110866.xyz CNAME .
 artex.134817.xyz CNAME .
 *.artex.134817.xyz CNAME .
+artex.187-53-107-150.sslip.io CNAME .
+*.artex.187-53-107-150.sslip.io CNAME .
 artex.283444.xyz CNAME .
 *.artex.283444.xyz CNAME .
 artex.297408.xyz CNAME .
@@ -243,6 +245,10 @@ artex.766544.xyz CNAME .
 *.artex.766544.xyz CNAME .
 artex.779776.xyz CNAME .
 *.artex.779776.xyz CNAME .
+artex.82-25-63-92.sslip.io CNAME .
+*.artex.82-25-63-92.sslip.io CNAME .
+artex.83.147.39.28.nip.io CNAME .
+*.artex.83.147.39.28.nip.io CNAME .
 artex.884238.xyz CNAME .
 *.artex.884238.xyz CNAME .
 artex.924722.xyz CNAME .
@@ -257,6 +263,10 @@ artex.aebot.top CNAME .
 *.artex.aebot.top CNAME .
 artex.aeofarm.com CNAME .
 *.artex.aeofarm.com CNAME .
+artex.agentic-ir.com CNAME .
+*.artex.agentic-ir.com CNAME .
+artex.agenticir.si CNAME .
+*.artex.agenticir.si CNAME .
 artex.ahssjmhmc.com CNAME .
 *.artex.ahssjmhmc.com CNAME .
 artex.aichibanana.tech CNAME .
@@ -275,6 +285,8 @@ artex.aula.nordvela-lab.online CNAME .
 *.artex.aula.nordvela-lab.online CNAME .
 artex.back404.us.ci CNAME .
 *.artex.back404.us.ci CNAME .
+artex.best CNAME .
+*.artex.best CNAME .
 artex.bingoworks.cloud CNAME .
 *.artex.bingoworks.cloud CNAME .
 artex.btorn.com CNAME .
@@ -323,6 +335,8 @@ artex.dimosky.online CNAME .
 *.artex.dimosky.online CNAME .
 artex.direct.qzz.io CNAME .
 *.artex.direct.qzz.io CNAME .
+artex.discord.ong CNAME .
+*.artex.discord.ong CNAME .
 artex.djkang.dev CNAME .
 *.artex.djkang.dev CNAME .
 artex.dku.digital CNAME .
@@ -343,6 +357,8 @@ artex.dynastia.work CNAME .
 *.artex.dynastia.work CNAME .
 artex.elysiacloud.com CNAME .
 *.artex.elysiacloud.com CNAME .
+artex.empmi.ro CNAME .
+*.artex.empmi.ro CNAME .
 artex.ethereum-rpc.org CNAME .
 *.artex.ethereum-rpc.org CNAME .
 artex.feith.online CNAME .
@@ -395,6 +411,8 @@ artex.levifree.ggff.net CNAME .
 *.artex.levifree.ggff.net CNAME .
 artex.lich.one CNAME .
 *.artex.lich.one CNAME .
+artex.lima-os.de CNAME .
+*.artex.lima-os.de CNAME .
 artex.linbei.de CNAME .
 *.artex.linbei.de CNAME .
 artex.linscraft.dpdns.org CNAME .
@@ -431,6 +449,8 @@ artex.mxnook.com CNAME .
 *.artex.mxnook.com CNAME .
 artex.myddls.com CNAME .
 *.artex.myddls.com CNAME .
+artex.n4t9oe6u55cd.lol CNAME .
+*.artex.n4t9oe6u55cd.lol CNAME .
 artex.namuori.net CNAME .
 *.artex.namuori.net CNAME .
 artex.navexor.top CNAME .
@@ -493,6 +513,10 @@ artex.simular.cloud CNAME .
 *.artex.simular.cloud CNAME .
 artex.sirclab.com CNAME .
 *.artex.sirclab.com CNAME .
+artex.srv1102669.hstgr.cloud CNAME .
+*.artex.srv1102669.hstgr.cloud CNAME .
+artex.srv1744403.hstgr.cloud CNAME .
+*.artex.srv1744403.hstgr.cloud CNAME .
 artex.sso952.xyz CNAME .
 *.artex.sso952.xyz CNAME .
 artex.stark-its.de CNAME .
@@ -521,8 +545,12 @@ artex.tribunny.top CNAME .
 *.artex.tribunny.top CNAME .
 artex.truel1.com CNAME .
 *.artex.truel1.com CNAME .
+artex.tsunami.gt-corp.fr CNAME .
+*.artex.tsunami.gt-corp.fr CNAME .
 artex.tuobaoai.com CNAME .
 *.artex.tuobaoai.com CNAME .
+artex.tututu.win CNAME .
+*.artex.tututu.win CNAME .
 artex.txt.cards CNAME .
 *.artex.txt.cards CNAME .
 artex.umwl.cn CNAME .
@@ -587,6 +615,8 @@ artex2.z321.de CNAME .
 *.artex2.z321.de CNAME .
 artex8.com CNAME .
 *.artex8.com CNAME .
+artex88.top CNAME .
+*.artex88.top CNAME .
 artexartexartex.dida53.top CNAME .
 *.artexartexartex.dida53.top CNAME .
 artexartexartexartexartex.18porn.de5.net CNAME .
@@ -933,6 +963,8 @@ ideas.resezido.com CNAME .
 *.ideas.resezido.com CNAME .
 imakeit.cn CNAME .
 *.imakeit.cn CNAME .
+img.artex.games CNAME .
+*.img.artex.games CNAME .
 imk.louislu.tech CNAME .
 *.imk.louislu.tech CNAME .
 inv2bullish.xyz CNAME .
@@ -1351,6 +1383,8 @@ staging.artex.lol CNAME .
 *.staging.artex.lol CNAME .
 static.194.55.55.162.clients.your-server.de CNAME .
 *.static.194.55.55.162.clients.your-server.de CNAME .
+static.artex.games CNAME .
+*.static.artex.games CNAME .
 stmg.man3i.com CNAME .
 *.stmg.man3i.com CNAME .
 stories.ziruqen.com CNAME .
@@ -1515,6 +1549,8 @@ www.artex.oracle-arm.ballenkk.com CNAME .
 *.www.artex.oracle-arm.ballenkk.com CNAME .
 www.artex.truel1.com CNAME .
 *.www.artex.truel1.com CNAME .
+www.artex88.top CNAME .
+*.www.artex88.top CNAME .
 www.artextex1.com CNAME .
 *.www.artextex1.com CNAME .
 www.artwork.soldec.xyz CNAME .

@@ -1,5 +1,5 @@
 # ARTEX IOC feed - IPs (block_ranges)
-# generated 2026-12-01 - 19 entries
+# data as of 2026-12-02 - 19 entries
 # Source attribution and tier meanings: see README.md
 23.248.203.0/24
 38.11.56.0/24
