@@ -17,14 +17,14 @@ Every banner was classified by hand-reviewed rules (`sources/shodan_observations
 | `artex-operator-service` | block | 7 | ARTEX C2 listener, OAST callback server, proxy pool, Squid `artex-proxy`, `artex-ftp`, `artex-rcpt-relay` SMTP, `X-Listener: artex-i*`, Cline agent instances named `*-artex` |
 | `artex-image-registry` | block | 3 | Docker registries hosting ARTEX builds or related tooling (`ruoji6/artex`, `mianhuatang11/artex`, `artex-runtime`, `artex-ui`, `autumn27/scopesentry`) |
 | `artex-console` (residential) | monitor | 4 | Same evidence, but on consumer or business broadband addresses |
-| `artex-probed-registry` | probed | 471 | Open Docker registries whose catalogs contain images **pushed by ARTEX agents** (`artex-push-probe`, `artex-exploit-i<id>`, `artex-i<id>-escape`, `backdoor-persist`, ...) |
-| `artex-probed-service` | probed | 6 | Elasticsearch, MQTT, LocalAI, and RDP hosts carrying ARTEX write-probe artifacts or ARTEX-created accounts |
+| `victim-compromised-registry` | compromised | 471 | Open Docker registries whose catalogs contain images **pushed by ARTEX agents** (`artex-push-probe`, `artex-exploit-i<id>`, `artex-i<id>-escape`, `backdoor-persist`, ...) |
+| `victim-compromised-service` | compromised | 6 | Elasticsearch, MQTT, LocalAI, and RDP hosts carrying ARTEX write-probe artifacts or ARTEX-created accounts |
 | `defensive-header` | excluded | 11 | Enterprise gateways that return `X-ARTEX-Platform-Control: [ARTEX Platform Control Non-Target Defense]`, a header aimed at telling AI agents to stand down |
 | `false-positive` | excluded | 10 | Keyword collisions: Artex Risk (Gallagher) behind an Imperva edge, ISP routers named "Artex", a Windows server named ARTEX, random strings, and an AWS-owned research load balancer |
 
 ### Key finding: 58% of the Shodan "artex" hosts are victims, not attackers
 
-455 of the 471 probed registries are one unauthenticated Docker registry answering on every IP of two CloudRadium /24s (23.225.230.0/24 and 23.225.236.0/24) plus 162.209.166.178 to .182. The registry's own repositories (`admin`, `api`, `apk_admin`, `bitpie`, ...) sit next to images that several different ARTEX tasks pushed (`artex-exploit-i137302`, `artex-i127739`, `artex-i135597-escape`, `backdoor-persist`). These hosts show **where ARTEX has been**, not where it attacks from. They are kept out of the block tiers and published separately as `firewall/ip_probed.txt` for context.
+455 of the 471 compromised registries are one unauthenticated Docker registry answering on every IP of two CloudRadium /24s (23.225.230.0/24 and 23.225.236.0/24) plus 162.209.166.178 to .182. The registry's own repositories (`admin`, `api`, `apk_admin`, `bitpie`, ...) sit next to images that several different ARTEX tasks pushed (`artex-exploit-i137302`, `artex-i127739`, `artex-i135597-escape`, `backdoor-persist`). These hosts show **where ARTEX has been**, not where it attacks from. They are kept out of the block tiers and published separately as `firewall/ip_compromised_victims.txt` and `cloudflare/waf_ip_list_compromised.csv`. **Treat them as compromised and high risk:** an operator that pushed `backdoor-persist` images may control them, so any connection to or from them deserves an alert.
 
 ## Threat-intel merge
 
@@ -36,9 +36,19 @@ Every banner was classified by hand-reviewed rules (`sources/shodan_observations
 
 Where Shodan and the reporting agree, the stronger tier wins. For example, 180.178.56.10 appears in Barracuda's historical list and is a live ARTEX console on Shodan, so it is in `block`.
 
+## CrowdStrike Falcon Intelligence merge
+
+`scripts/import_crowdstrike.py` turns a Falcon Intelligence indicator export into `sources/crowdstrike_iocs.csv`. The raw export isn't committed, because it carries CrowdStrike report titles and other metadata.
+
+- **block:** ARTEX-tagged with Malicious Confidence High or Medium, or unscored but tied to a finished report or named actor (VAPOR PANDA). It also includes payload URLs whose path is ARTEX tooling (`/artex_src/`, `/ARTEX-Friend/`, `artex_*.py`).
+- **monitor:** ARTEX-tagged with Low confidence, and untagged Low-confidence `artex*` hostnames.
+- **skipped (68):** rows that only match "artex" inside another word or another threat. These are SEO-spam lures for "Artex ELT manual" and "clear**text**", Salty2fa and SolarMarker phishing pages, QakBot/Locky DGAs, CobaltStrike on `secure.artex.lc`, and MailU domains spoofing Baykar. Two credential indicators were also skipped and are never published. The list is in `sources/crowdstrike_out_of_scope.csv`.
+
+The build guards below apply to these indicators too. 523 of the CrowdStrike IPs fall inside our `block_ranges` /24s, and 45 were already in the feed.
+
 ## Enrichment
 
-- **/24 and ASN:** every IP's /24 was looked up in RIPEstat (`network-info`) on 2026-12-01 to get the announced BGP prefix and origin ASN, with AS names from `as-overview` where they resolved. 91.92.240.238 and 178.16.54.0/24 (FBI-listed Storm-3358 servers) were **not announced in BGP** at lookup time.
+- **/24 and ASN:** every IP's /24 was looked up in RIPEstat (`network-info`) on 2026-12-01 to get the announced BGP prefix and origin ASN, with AS names from `as-overview` where they resolved. CrowdStrike-only IPs in /24s we hadn't seen before don't have ASN data yet (blank `asn` in `data/iocs.csv`). 91.92.240.238 and 178.16.54.0/24 (FBI-listed Storm-3358 servers) were **not announced in BGP** at lookup time.
 - **Density ranges:** any /24 holding 5 or more live ARTEX consoles in this pull was promoted to `block_ranges`. That covers 82.158.192.0/24 (18 consoles), 45.197.4.0/24 (8), and 180.178.58.0/24 (5). `data/slash24_summary.csv` lists every /24 so you can choose a different threshold.
 
 ## Build guards

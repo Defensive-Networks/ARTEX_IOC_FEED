@@ -30,13 +30,13 @@ for l in open(os.path.join(ROOT, "sources/raw/shodan_probed_rows.psv"), encoding
             start = ipaddress.ip_address(a)
             end = ipaddress.ip_address(a.rsplit(".", 1)[0] + "." + b) if b else start
             for n in range(int(start), int(end) + 1):
-                rows.append(dict(ip=str(ipaddress.ip_address(n)), port="5000", tier="probed",
-                                 **{"class": "artex-probed-registry"}, country="United States",
+                rows.append(dict(ip=str(ipaddress.ip_address(n)), port="5000", tier="compromised",
+                                 **{"class": "victim-compromised-registry"}, country="United States",
                                  org="CloudRadium L.L.C", date="2026-12-01", evidence=cr_ev, hostnames=""))
         continue
     ip, port, cls, cc, org, date, ev = l.rstrip("\n").split("|")
     cc = cc if cc in COUNTRIES else ""
-    rows.append(dict(ip=ip, port=port, tier="probed", **{"class": "artex-" + cls}, country=cc, org=org, date=date,
+    rows.append(dict(ip=ip, port=port, tier="compromised", **{"class": "victim-compromised-" + cls.split("-", 1)[1]}, country=cc, org=org, date=date,
                      evidence=ev, hostnames=""))
 # keyword collisions / defenders found in the same search (kept for completeness, never fed to block lists)
 for e in csv.DictReader(open(os.path.join(ROOT, "sources/exclusions.csv"), encoding="utf-8")):
@@ -44,15 +44,15 @@ for e in csv.DictReader(open(os.path.join(ROOT, "sources/exclusions.csv"), encod
         rows.append(dict(ip=e["indicator"], port="", tier="exclude",
                          **{"class": "defensive-header" if "Defender" in e["reason"] else "false-positive"},
                          country="", org="", date="", evidence=e["reason"], hostnames=""))
-blk = [r for r in rows if r["tier"] in ("block", "monitor") and r["class"] != "artex-probed-registry"]
-prb = [r for r in rows if r["tier"] == "probed"]
+blk = [r for r in rows if r["tier"] in ("block", "monitor") and r["class"] != "victim-compromised-registry"]
+prb = [r for r in rows if r["tier"] == "compromised"]
 chk = lambda rs: (len(rs), sum(int(ipaddress.ip_address(r["ip"])) for r in rs) % 1000000007)
 print("block+monitor", chk(blk), "expect (322, 928044869)")
-print("probed       ", chk(prb), "expect (477, 548912742)")
+print("compromised  ", chk(prb), "expect (477, 548912742)")
 print("excluded     ", len([r for r in rows if r["tier"] == "exclude"]))
 assert chk(blk) == (322, 928044869) and chk(prb) == (477, 548912742), "checksum mismatch"
 assert len({r["ip"] for r in rows}) == len(rows), "duplicate IPs"
-rows.sort(key=lambda r: ({"block": 0, "monitor": 1, "probed": 2, "exclude": 3}[r["tier"]], int(ipaddress.ip_address(r["ip"]))))
+rows.sort(key=lambda r: ({"block": 0, "monitor": 1, "compromised": 2, "exclude": 3}[r["tier"]], int(ipaddress.ip_address(r["ip"]))))
 with open(os.path.join(ROOT, "sources/shodan_observations.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=["ip", "port", "tier", "class", "country", "org", "date", "evidence", "hostnames"])
     w.writeheader(); w.writerows(rows)
@@ -97,7 +97,8 @@ def main_records():
         o = obs[ip]
         out.append({"ip": ip, "port": port, "last_seen": date, "slash24": k + ".0/24", "announced_prefix": prefix,
                     "asn": asns, "as_name": "; ".join(names.get(a, "") for a in asns.split(",") if a) if asns else "",
-                    "org": o["org"], "country": o["country"], "hostnames": hosts, "tier": o["tier"], "class": o["class"],
+                    "org": o["org"], "country": o["country"],
+                    "hostnames": "" if o["tier"] == "exclude" else hosts,  # don't publish third parties' hostnames "tier": o["tier"], "class": o["class"],
                     "evidence": o["evidence"]})
     out.sort(key=lambda r: (int(ipaddress.ip_address(r["ip"])), int(r["port"] or 0), r["last_seen"]))
     with open(os.path.join(ROOT, "data/shodan_artex_all_results.csv"), "w", newline="", encoding="utf-8") as f:

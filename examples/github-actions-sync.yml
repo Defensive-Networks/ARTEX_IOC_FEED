@@ -14,7 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: {{REPO}}
+          repository: Defensive-Networks/ARTEX_IOC_FEED
+          # token: ${{ secrets.ARTEX_REPO_TOKEN }}   # only if you sync from a private fork
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

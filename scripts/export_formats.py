@@ -185,19 +185,19 @@ def edr(by):
         cs.append([r["type"], r["indicator"], "detect", "high", "windows;mac;linux", desc(r)])
     for r in by(("domain", "ipv4", "ipv6"), ("monitor",)):
         cs.append([r["type"], r["indicator"], "no_action", "", "windows;mac;linux", desc(r)])
-    write_csv(P("edr", "crowdstrike_falcon_iocs.csv"), ["type", "value", "action", "severity", "platforms", "description"], cs)
-    write(P("edr", "crowdstrike_falcon_import.ps1"), r"""<#
+    write_csv(P("crowdstrike", "falcon_iocs.csv"), ["type", "value", "action", "severity", "platforms", "description"], cs)
+    write(P("crowdstrike", "falcon_import.ps1"), r"""<#
   ARTEX IOC -> CrowdStrike Falcon custom IOCs (IOC Management), via PSFalcon.
   1. Install-Module -Name PSFalcon -Scope CurrentUser
   2. Create a Falcon API client with scope "IOC Management: Read + Write"
   3. Request-FalconToken -ClientId <id> -ClientSecret <secret> [-Cloud us-1|us-2|eu-1|us-gov-1]
-  4. .\crowdstrike_falcon_import.ps1            (add -WhatIf to preview)
+  4. .\falcon_import.ps1            (add -WhatIf to preview)
   SHA256 hashes are set to PREVENT (block execution); MD5 hashes to DETECT. Domains/IPs are DETECT (Falcon cannot block network IOCs).
   Monitor-tier IPs/domains are NO_ACTION (visible in searches/dashboards, no alerts).
 #>
 [CmdletBinding(SupportsShouldProcess)] param()
 Import-Module PSFalcon
-$rows = Import-Csv (Join-Path $PSScriptRoot 'crowdstrike_falcon_iocs.csv')
+$rows = Import-Csv (Join-Path $PSScriptRoot 'falcon_iocs.csv')
 $existing = @{}
 Get-FalconIoc -Filter "tags:'ARTEX'" -Detailed -All -ErrorAction SilentlyContinue | ForEach-Object { $existing["$($_.type)|$($_.value)"] = $_.id }
 $new = foreach ($r in $rows) {
@@ -315,7 +315,7 @@ def siem(rows, by):
     write_csv(P("siem", "splunk", "artex_hash_lookup.csv"), ["indicator", "hash_type", "tier", "description"], hl)
 
     # CrowdStrike NG-SIEM (Falcon LogScale) lookup files
-    ng = P("siem", "crowdstrike_ngsiem")
+    ng = P("crowdstrike", "ngsiem")
     write_csv(os.path.join(ng, "artex_ioc_ips.csv"), ["indicator", "tier", "category"],
               [[r["indicator"], r["tier"], r["category"]] for r in by(("ipv4", "ipv6"), ("block", "monitor"))])
     write_csv(os.path.join(ng, "artex_ioc_cidrs.csv"), ["indicator", "tier", "category"],
@@ -466,7 +466,7 @@ index=* (http_user_agent=*artex* OR http_user_agent="*ArtExVerify*" OR http_user
 index=* (uri_path="*/zz-notexist-*" OR uri_path="*/artx-nonexistent*" OR uri_path="*/zzz-nonexistent-xyz123*" OR uri_path="*/artex-probe-*" OR uri_path="*/zzartx*" OR uri_query="*k=x9f3c2b7e*") earliest=-30d
 | stats count values(uri_path) BY src_ip http_user_agent
 """)
-    write(P("siem", "crowdstrike_ngsiem", "artex_queries.cql"), """// ARTEX IOC hunting - CrowdStrike Falcon Next-Gen SIEM / LogScale (CQL)
+    write(P("crowdstrike", "ngsiem", "artex_queries.cql"), """// ARTEX IOC hunting - CrowdStrike Falcon Next-Gen SIEM / LogScale (CQL)
 // Setup: Next-Gen SIEM > Log management > Lookup files > Import the four CSVs in this folder.
 // Run ONE query at a time. Adjust the time picker (e.g. 30 days).
 
@@ -598,14 +598,43 @@ def cloudflare_md():
     write(P("cloudflare", "waf_rules.md"), "\n".join(out))
 
 
+def sase(by):
+    blk_net = by(("ipv4", "cidr"), ("block", "block_ranges"))
+    doms = sorted({r["indicator"].lower() for r in by(("domain",), ("block",))})
+    urls = [r["indicator"] for r in by(("url",), ("block",))]
+    noscheme = lambda u: re.sub(r"^https?://", "", u)
+    md5 = [r["indicator"] for r in by(("md5",), ("block",))]
+    sha = [r["indicator"] for r in by(("sha256",), ("block",))]
+    hdr = lambda t, n: f"# ARTEX IOC - {t} ({n} entries). See README.md in this folder.\n"
+    # Zscaler ZIA
+    write(P("zscaler", "zia_destination_ips.txt"), hdr("ZIA Destination IP Group", len(blk_net)) +
+          "".join(r["indicator"] + "\n" for r in blk_net))
+    zurl = ["." + d for d in doms] + [noscheme(u) for u in urls]
+    write(P("zscaler", "zia_url_denylist.txt"), hdr("ZIA custom URL category / ATP denylist (leading dot = domain + subdomains)", len(zurl)) +
+          "".join(x + "\n" for x in zurl))
+    write(P("zscaler", "zia_md5_hashes.txt"), hdr("ZIA custom file hashes (MD5)", len(md5)) + "".join(x + "\n" for x in md5))
+    # Cato Networks containers: CSV, values in column A, no header
+    write(P("cato", "cato_ip_container.csv"), "".join(r["indicator"] + "\n" for r in blk_net))
+    write(P("cato", "cato_fqdn_container.csv"), "".join(d + "\n" for d in doms))
+    # Netskope URL list (exact + wildcard) and file hash profile
+    nurl = []
+    for d in doms:
+        nurl += [d, "*." + d]
+    nurl += [noscheme(u) for u in urls] + [r["indicator"] for r in blk_net]
+    write(P("netskope", "netskope_url_list.txt"), "".join(x + "\n" for x in nurl))
+    write(P("netskope", "netskope_sha256.csv"), "".join(x + "\n" for x in sha))
+    write(P("netskope", "netskope_md5.csv"), "".join(x + "\n" for x in md5))
+
+
 def main():
     rows, by = load()
+    sase(by)
     firewall(by)
     dns(by)
     edr(by)
     siem(rows, by)
     cloudflare_md()
-    print("export_formats: firewall/ dns/ edr/ siem/ cloudflare/waf_rules.md written")
+    print("export_formats: crowdstrike/ zscaler/ cato/ netskope/ firewall/ dns/ edr/ siem/ cloudflare/waf_rules.md written")
 
 
 if __name__ == "__main__":

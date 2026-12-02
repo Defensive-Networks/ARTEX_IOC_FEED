@@ -69,7 +69,7 @@ Action: **Block**  (optional)
 ((http.user_agent eq "norma/0.4") or (lower(http.user_agent) contains "artex")) and (cf.bot_management.ja4 in {"t13d131100_f57a46bbacb6_ab7e3b40a677" "t13d1312h2_f57a46bbacb6_ab7e3b40a677"})
 ```
 
-Source: CrowdStrike JA4 tool fingerprints (artex-enrich / artex-webfetch, ARTEX v0.5.1)
+Source: Customer-contributed JA4 tool fingerprints (artex-enrich / artex-webfetch, ARTEX v0.5.1)
 
 ## Rule 7 - (optional, Enterprise Bot Management) - TLS re-originated by ARTEX go-mitm recorder (start in Log, review 7 days) (Enterprise + Bot Management)
 
@@ -79,7 +79,7 @@ Action: **Log**  (optional)
 cf.bot_management.ja4 in {"t13d1512h2_8daaf6152771_ab7e3b40a677" "t13d1712h2_5b57614c22b0_ab7e3b40a677" "t13d2012h2_314f1408a5a6_ab7e3b40a677" "t13i201000_314f1408a5a6_ab7e3b40a677" "t13d1312h2_f57a46bbacb6_ab7e3b40a677"}
 ```
 
-Source: CrowdStrike JA4 tool fingerprints (chromium/git/curl/sqlmap via recorder, artex-webfetch native)
+Source: Customer-contributed JA4 tool fingerprints (chromium/git/curl/sqlmap via recorder, artex-webfetch native)
 
 ## Free plan (5 custom rules per zone)
 

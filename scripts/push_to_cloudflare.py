@@ -44,13 +44,15 @@ REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 USER_AGENT = "artex-ioc-push/1.0"
 RULE_PHASE = "http_request_firewall_custom"
 
-WAF_TIERS = ("block", "block_ranges", "monitor")
+WAF_TIERS = ("block", "block_ranges", "monitor", "compromised")
 GATEWAY_FEEDS = {
-    # list type -> (feed file, default list name)
+    # list type -> (single-file feed, default list name). Lists over 1,000 entries are split into
+    # numbered parts (cloudflare/gateway_manifest.json); each part becomes "<name> part N".
     "DOMAIN": ("cloudflare/gateway_domains_block.csv", "ARTEX IOC - domains (block)"),
     "IP": ("cloudflare/gateway_ips_block.csv", "ARTEX IOC - IPs (block)"),
     "URL": ("cloudflare/gateway_urls_block.csv", "ARTEX IOC - URLs (block)"),
 }
+GATEWAY_MANIFEST = "cloudflare/gateway_manifest.json"
 
 
 class CFError(RuntimeError):
@@ -261,49 +263,74 @@ def cmd_waf_rule(a):
 
 
 # --------------------------------------------------------------------------- Gateway
+def gateway_files(source):
+    """list type -> [feed files]; falls back to the single-file layout if there is no manifest."""
+    try:
+        return json.loads(read_feed(GATEWAY_MANIFEST, source))
+    except (OSError, urllib.error.URLError, ValueError):
+        return {t: [f] for t, (f, _) in GATEWAY_FEEDS.items()}
+
+
 def cmd_gateway(a):
     acct = a.account_id
     existing_lists = [] if a.dry_run else cf_paged(f"/accounts/{acct}/gateway/lists")
-    list_ids = {}
-    for ltype, (feed, default_name) in GATEWAY_FEEDS.items():
-        items = load_gateway_items(feed, a.source)
-        name = f"{a.prefix}{default_name}"
-        print(f"[gateway] {ltype:6} {len(items):4} items -> list '{name}'")
-        if a.dry_run:
-            continue
-        lst = next((l for l in existing_lists if l["name"] == name), None)
-        if lst is None:
-            lst = cf("POST", f"/accounts/{acct}/gateway/lists",
-                     {"name": name, "type": ltype, "items": items,
-                      "description": "ARTEX AI attack framework IOCs - managed by artex-ioc push script"})["result"]
-            print(f"          created ({lst['id']})")
-        else:
-            current = cf_paged(f"/accounts/{acct}/gateway/lists/{lst['id']}/items")
-            have = {i["value"] for i in current}
-            want = {i["value"] for i in items}
-            append = [i for i in items if i["value"] not in have]
-            remove = sorted(have - want)
-            if append or remove:
-                cf("PATCH", f"/accounts/{acct}/gateway/lists/{lst['id']}",
-                   {"append": append, "remove": remove})
-            print(f"          updated (+{len(append)} / -{len(remove)})")
-        list_ids[ltype] = lst["id"]
+    files = gateway_files(a.source)
+    list_ids, keep = {}, set()
+    for ltype, (_, default_name) in GATEWAY_FEEDS.items():
+        feeds = files.get(ltype, [])
+        base = f"{a.prefix}{default_name}"
+        list_ids[ltype] = []
+        for n, feed in enumerate(feeds, 1):
+            items = load_gateway_items(feed, a.source)
+            name = base if len(feeds) == 1 else f"{base} part {n}"
+            keep.add(name)
+            print(f"[gateway] {ltype:6} {len(items):4} items -> list '{name}'")
+            if a.dry_run:
+                continue
+            lst = next((l for l in existing_lists if l["name"] == name), None)
+            if lst is None:
+                lst = cf("POST", f"/accounts/{acct}/gateway/lists",
+                         {"name": name, "type": ltype, "items": items,
+                          "description": "ARTEX AI attack framework IOCs - managed by artex-ioc push script"})["result"]
+                print(f"          created ({lst['id']})")
+            else:
+                current = cf_paged(f"/accounts/{acct}/gateway/lists/{lst['id']}/items")
+                have = {i["value"] for i in current}
+                want = {i["value"] for i in items}
+                append = [i for i in items if i["value"] not in have]
+                remove = sorted(have - want)
+                if append or remove:
+                    cf("PATCH", f"/accounts/{acct}/gateway/lists/{lst['id']}",
+                       {"append": append, "remove": remove})
+                print(f"          updated (+{len(append)} / -{len(remove)})")
+            list_ids[ltype].append(lst["id"])
     if a.dry_run:
         print("    ... (dry run, nothing sent)")
         return
+    # lists this script made earlier that the current feed no longer uses (e.g. a part that went away)
+    bases = tuple(f"{a.prefix}{n}" for _, n in GATEWAY_FEEDS.values())
+    stale = [l for l in existing_lists
+             if l["name"] not in keep and any(l["name"] == b or l["name"].startswith(b + " part ") for b in bases)]
     if not a.create_policies:
         print("[gateway] lists ready. Re-run with --create-policies to add DNS + network block policies.")
+        if stale:
+            print("[gateway] note: no longer used (remove from your policies, then delete): "
+                  + ", ".join(l["name"] for l in stale))
         return
+    any_in = lambda field, ids: " or ".join(f"any({field}[*] in ${i})" for i in ids)
     policies = [
         {"name": f"{a.prefix}ARTEX IOC - DNS block", "filters": ["dns"],
-         "traffic": f"any(dns.domains[*] in ${list_ids['DOMAIN']})"},
+         "traffic": any_in("dns.domains", list_ids["DOMAIN"])},
         {"name": f"{a.prefix}ARTEX IOC - DNS resolved-IP block", "filters": ["dns"],
-         "traffic": f"any(dns.resolved_ips[*] in ${list_ids['IP']})"},
+         "traffic": any_in("dns.resolved_ips", list_ids["IP"])},
         {"name": f"{a.prefix}ARTEX IOC - Network IP block", "filters": ["l4"],
-         "traffic": f"net.dst.ip in ${list_ids['IP']}"},
+         "traffic": " or ".join(f"net.dst.ip in ${i}" for i in list_ids["IP"])},
     ]
     current = cf_paged(f"/accounts/{acct}/gateway/rules")
     for p in policies:
+        if not p["traffic"]:
+            print(f"[gateway] skip policy '{p['name']}' (empty list)")
+            continue
         body = dict(p, action="block", enabled=True,
                     description="ARTEX AI attack framework IOCs - managed by artex-ioc push script")
         hit = next((r for r in current if r.get("name") == p["name"]), None)
@@ -313,6 +340,9 @@ def cmd_gateway(a):
         else:
             cf("POST", f"/accounts/{acct}/gateway/rules", body)
             print(f"[gateway] created policy '{p['name']}'")
+    for l in stale:  # policies no longer reference these
+        cf("DELETE", f"/accounts/{acct}/gateway/lists/{l['id']}")
+        print(f"[gateway] deleted unused list '{l['name']}'")
 
 
 # --------------------------------------------------------------------------- CLI
@@ -324,7 +354,7 @@ def main(argv=None):
 
     s = sub.add_parser("waf-list", help="create/refresh a WAF custom IP list")
     s.add_argument("--account-id", required=True)
-    s.add_argument("--tiers", default="block", help="comma list of: block, block_ranges, monitor (default: block)")
+    s.add_argument("--tiers", default="block", help="comma list of: block, block_ranges, monitor, compromised (default: block)")
     s.add_argument("--list-name", help="default: artex_ioc_<tiers>")
     s.set_defaults(fn=cmd_waf_list)
 

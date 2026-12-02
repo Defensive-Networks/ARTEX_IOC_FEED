@@ -1,0 +1,14 @@
+{
+ "DOMAIN": [
+  "cloudflare/gateway_domains_block.csv"
+ ],
+ "IP": [
+  "cloudflare/gateway_ips_block_part1.csv",
+  "cloudflare/gateway_ips_block_part2.csv",
+  "cloudflare/gateway_ips_block_part3.csv",
+  "cloudflare/gateway_ips_block_part4.csv"
+ ],
+ "URL": [
+  "cloudflare/gateway_urls_block.csv"
+ ]
+}

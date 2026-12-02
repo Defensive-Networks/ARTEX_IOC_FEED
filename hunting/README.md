@@ -28,7 +28,7 @@ Cloudflare rate-limiting rule for B2/B3 (any plan with rate limiting): match `/l
 
 ## 2. Artifacts ARTEX leaves on services it reaches
 
-We found these in our Shodan triage (`sources/shodan_observations.csv`, tier `probed`). ARTEX agents prove write access by creating objects with `artex` or intent-ID (`i<digits>`) names. **If any of these exist on your own internet-facing services, assume an ARTEX operator reached them.**
+We found these in our Shodan triage (`sources/shodan_observations.csv`, tier `compromised`; IP list in `../firewall/ip_compromised_victims.txt`). ARTEX agents prove write access by creating objects with `artex` or intent-ID (`i<digits>`) names. **If any of these exist on your own internet-facing services, assume an ARTEX operator reached them.**
 
 | Service | Artifact names seen in the wild |
 |---|---|
@@ -103,13 +103,13 @@ If any of these is found: treat the host as compromised, rotate every credential
 
 | Class | Example | Use |
 |---|---|---|
-| `recorder-hybrid` | `t13d1512h2_8daaf6152771_ab7e3b40a677` (Chromium cipher list re-originated by the recorder) | Most ARTEX-specific. Run in Log for 7 days, then challenge or block. Cloudflare rule `artex_ioc_ja4_recorder` (Enterprise Bot Management) |
+| `recorder-hybrid` | `t13d1512h2_8daaf6152771_ab7e3b40a677` (Chromium cipher list re-originated by the recorder) | Most ARTEX-specific. Run in Log for 7 days, then challenge or block. Cloudflare rule `artex_ioc_ja4_recorder` (Enterprise Bot Management). CrowdStrike NG-SIEM and Zscaler/Netskope logs carrying JA4 can match it too |
 | `artex-native` | `t13d1312h2_f57a46bbacb6_ab7e3b40a677` (artex-webfetch, UA `norma/0.4`) | Block when paired with the UA. Cloudflare rule `artex_ioc_ja4_ua_combo` |
 | `go-generic` | `t13d131100_f57a46bbacb6_ab7e3b40a677` | Probably shared with other Go clients. Pair with a UA only |
 | `offensive-tool` | `t13d251100_b78ed14e2fd0_ab7e3b40a677` (nuclei / httpx / katana) | Matches anyone running these tools, not only ARTEX. Challenge or log |
 | `generic` | curl, git, normal Chromium, JA4T `64240_2-4-8-1-3_1460_10` | Hunt only. **Never block** |
 
-JA4H values (for example `ge11nn040000_8391bea91fb6_…` for artex-enrich) are not available as Cloudflare WAF fields. Use them in Zeek or Suricata with the JA4+ plugin, or in proxy logs. WorkOS also reported three JA4s for ARTEX traffic it received (via StepSecurity): `t13d3013h1_1d37bd780c83_8537cf56674e`, `t13d3013h2_1d37bd780c83_8537cf56674e`, `t13d3014h1_1d37bd780c83_5ae85263eb3b`.
+JA4H values (for example `ge11nn040000_8391bea91fb6_…` for artex-enrich) are not available as Cloudflare WAF fields. Hunt for them in CrowdStrike NG-SIEM, Zscaler/Netskope logs where JA4H is captured, Zeek or Suricata with the JA4+ plugin, or proxy logs. WorkOS also reported three JA4s for ARTEX traffic it received (via StepSecurity): `t13d3013h1_1d37bd780c83_8537cf56674e`, `t13d3013h2_1d37bd780c83_8537cf56674e`, `t13d3014h1_1d37bd780c83_5ae85263eb3b`.
 
 Lower-confidence user-agents to log, not block: `artex-readonly/1.0`, `artex-pentest/1.0`, `artex-audit/1.0`, `Mozilla/5.0 ARTeX`, `artex-spawn/1`, `artex-verify/1.0`, `ARTeX-authorized-pentest`, `ARTEX-worker/1.0` (Datadog via Harper Johns); `Mozilla/5.0 (compatible; infra-hunt/1.0)`, `verify-911-probe/1.0` (WorkOS). The optional `artex_ioc_ua_watch` rule logs all of them.
 

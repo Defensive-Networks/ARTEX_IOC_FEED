@@ -5,14 +5,15 @@ Two ways to use this folder:
 1. **Import the indicators** so your SIEM's built-in threat-intel matching alerts on them.
 2. **Run the ready-made hunting queries** to search the last 30 days right now. The lists are built into the queries, so no import is needed.
 
+> **CrowdStrike Falcon Next-Gen SIEM:** use [`../crowdstrike/ngsiem/`](../crowdstrike/README.md#2-falcon-next-gen-siem-hunt-the-last-30-days-then-alert). It has lookup files and six ready-made queries.
+
 | File / folder | For |
 |---|---|
-| `stix2_bundle.json` | Any platform that takes STIX 2.1: MISP, OpenCTI, ThreatConnect, Anomali, Recorded Future, Google SecOps, Elastic |
+| `stix2_bundle.json` | Any platform that takes STIX 2.1: Netskope Cloud Exchange, Google SecOps, Recorded Future, ThreatConnect, Anomali, MISP, OpenCTI, Elastic |
 | `indicators_all.csv` | Flat list for anything else (QRadar reference sets, Elastic, LogRhythm, Rapid7) |
 | `sentinel/` | Microsoft Sentinel threat-intel import files |
 | `kql/` | Hunting queries for Microsoft Sentinel and Defender XDR |
 | `splunk/` | Splunk lookup tables and searches |
-| `crowdstrike_ngsiem/` | CrowdStrike Falcon Next-Gen SIEM lookup files and queries |
 | `sigma/` | Sigma detection rules, convertible to any SIEM |
 
 Every indicator carries a `tier`:
@@ -22,6 +23,7 @@ Every indicator carries a `tier`:
 | `block` | High confidence. Alert |
 | `block_ranges` | Range of a hosting network full of ARTEX consoles. Alert |
 | `monitor` | Shared or VPN address. Use as context, don't page anyone on it alone |
+| `compromised` | Victim hosts ARTEX broke into. Not in these import files: load `../firewall/ip_compromised_victims.txt` as a watchlist and treat any match as high risk |
 
 ## Microsoft Sentinel
 
@@ -46,12 +48,6 @@ Go to **security.microsoft.com > Hunting > Advanced hunting**. Paste `kql/defend
    - `artex_hash_lookup`
 3. Open `splunk/artex_searches.spl` and run each search. Save the ones that fit as alerts.
 4. Splunk Enterprise Security users: import `indicators_all.csv` or `stix2_bundle.json` under **Configure > Threat Intelligence Management** instead.
-
-## CrowdStrike Falcon Next-Gen SIEM
-
-1. Go to **Next-Gen SIEM > Log management > Lookup files > Import** and upload the four CSVs in `crowdstrike_ngsiem/`.
-2. Open **Advanced event search**, paste one query from `crowdstrike_ngsiem/artex_queries.cql`, and set the time range to 30 days.
-3. Save the useful ones as **correlation rules** (Next-Gen SIEM > Rules).
 
 ## Elastic Security
 

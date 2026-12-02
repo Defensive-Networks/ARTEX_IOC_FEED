@@ -1,4 +1,4 @@
-# ARTEX IOC feed - every Shodan 'artex' IP except false positives (block + monitor + probed) - OPT-IN, includes victims
+# ARTEX IOC feed - every Shodan 'artex' IP except false positives (block + monitor + compromised victims) - OPT-IN
 # generated 2026-12-01 - 799 entries
 # Source attribution and tier meanings: see README.md
 1.14.96.177

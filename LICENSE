@@ -1,40 +1,25 @@
-ARTEX IOC Feed - Customer Use License
+MIT License
 
-Copyright (c) 2026 Defensive Networks. All rights reserved.
+Copyright (c) 2026 Defensive Networks
 
-1. Grant. Defensive Networks grants each of its current customers, and their
-   employees and contractors acting on their behalf, a non-exclusive,
-   non-transferable, revocable license to download, use, copy and modify the
-   contents of this repository solely to protect the customer's own systems,
-   networks and users (for example, by loading the indicators into the
-   customer's own firewalls, WAFs, DNS filters, EDR, SIEM or other security
-   tools).
+This license covers the code in this repository: the scripts/, examples/ and
+.github/ folders. Indicator data, lists, rules, queries and documentation are
+licensed separately under CC BY-NC 4.0; see LICENSE-DATA.md.
 
-2. Restrictions. You may not publish, redistribute, sell, sublicense or share
-   the contents of this repository, in whole or in part, with any third party
-   (including by posting it publicly or adding it to a public or commercial
-   threat-intelligence feed), except to a service provider that manages your
-   security tools on your behalf and is bound by confidentiality.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-3. Third-party material. Some indicators are derived from third-party sources,
-   including licensed CrowdStrike threat intelligence and public reporting by
-   the FBI, Microsoft, Wiz, SOCRadar, MalwareMustDie, HackForLab, Kodem,
-   StepSecurity, Amazon and others (see docs/SOURCES.md). That material remains
-   subject to its original owners' terms, which take precedence where they are
-   more restrictive.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-4. Scripts. The scripts in the scripts/, firewall/, dns/ and edr/ folders may be
-   used and modified for the customer's internal purposes under the same terms.
-
-5. No warranty. THE CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-   EXPRESS OR IMPLIED, INCLUDING ACCURACY, COMPLETENESS, MERCHANTABILITY OR
-   FITNESS FOR A PARTICULAR PURPOSE. Indicators can be stale, reassigned or
-   wrong. You are responsible for validating them before taking action, and
-   Defensive Networks is not liable for any damage, outage or loss arising from
-   their use.
-
-6. Termination. This license ends automatically when you stop being a
-   Defensive Networks customer or breach these terms. On termination, delete
-   any copies that are not already loaded into your security tools.
-
-Questions: contact your Defensive Networks account team.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

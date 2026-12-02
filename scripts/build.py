@@ -3,7 +3,7 @@
 Build every feed in this repo from the curated sources.
 
   sources/intel_iocs.csv          published threat-intel IOCs (FBI, Microsoft, CrowdStrike, Wiz, ...)
-  sources/shodan_observations.csv every Shodan "artex" host, classified (block / monitor / probed / exclude)
+  sources/shodan_observations.csv every Shodan "artex" host, classified (block / monitor / compromised / exclude)
   sources/shodan_domains.csv      domains seen on ARTEX consoles in Shodan (hostnames, redirects, cert CNs)
   sources/exclusions.csv          indicators deliberately kept out of block feeds (false positives)
 
@@ -33,7 +33,7 @@ GUARD_NETS = [ipaddress.ip_network(n) for n in (
     "149.126.72.0/21", "103.28.248.0/22", "185.11.124.0/22", "192.230.64.0/18", "107.154.0.0/16",
 )]
 BLOCK_TIERS = {"block", "block_ranges"}
-DOMAIN_RE = re.compile(r"^(?=.{4,253}$)([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$")
+DOMAIN_RE = re.compile(r"^(?=.{4,253}$)([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+(?:[a-z]{2,63}|xn--[a-z0-9-]{1,59})$")
 HEX = {"sha256": 64, "sha1": 40, "md5": 32}
 errors = []
 
@@ -87,7 +87,7 @@ def main():
         key = (typ, ind.lower())
         if key in iocs:
             r = iocs[key]
-            order = ["block", "block_ranges", "monitor", "probed"]
+            order = ["block", "block_ranges", "monitor", "compromised"]
             if order.index(tier) < order.index(r["tier"]):
                 r["tier"], r["category"] = tier, category
             if source not in r["source"]:
@@ -103,6 +103,14 @@ def main():
 
     for r in intel + read_csv(P("sources", "shodan_domains.csv")):
         add(r["indicator"].strip(), r["type"], r["tier"], r["category"], r["source"], r["notes"])
+
+    # CrowdStrike Falcon Intelligence export (scripts/import_crowdstrike.py)
+    for r in read_csv(P("sources", "crowdstrike_iocs.csv")):
+        if r["indicator"].strip().lower() in excluded:
+            print(f"note: CrowdStrike indicator {r['indicator']} is in exclusions.csv - skipped")
+            continue
+        add(r["indicator"].strip(), r["type"], r["tier"], r["category"], r["source"], r["notes"],
+            last_seen=r["last_seen"])
 
     for r in shodan:
         if r["tier"] in ("", "exclude"):
@@ -176,9 +184,12 @@ def main():
         return re.sub(r"\s+", " ", c).strip()[:480]
 
     ip_types = ("ipv4", "ipv6", "cidr")
-    for tier in ("block", "block_ranges", "monitor", "probed"):
+    for tier in ("block", "block_ranges", "monitor", "compromised"):
         rows = sel(ip_types, {tier})
-        write(P("firewall", f"ip_{tier}.txt"), head(f"IPs ({tier})", len(rows)) +
+        fname = "ip_compromised_victims.txt" if tier == "compromised" else f"ip_{tier}.txt"
+        title = ("COMPROMISED VICTIM HOSTS - servers ARTEX broke into or backdoored; may be attacker-controlled. "
+                 "Treat as high risk: alert, and block if you have no business need to reach them") if tier == "compromised" else f"IPs ({tier})"
+        write(P("firewall", fname), head(title, len(rows)) +
               "".join(r["indicator"] + "\n" for r in rows))
         write(P("cloudflare", f"waf_ip_list_{tier}.csv"),
               "".join(f"{r['indicator']},{comment(r)}\n" for r in rows))
@@ -200,12 +211,25 @@ def main():
     def gw(path, rows):
         lines = ["value,description"] + [f"{r['indicator']},{comment(r)[:280]}" for r in rows]
         write(path, "\n".join(lines) + "\n")
-    gw(P("cloudflare", "gateway_domains_block.csv"), sel(("domain",), {"block"}))
-    gw(P("cloudflare", "gateway_ips_block.csv"), sel(ip_types, BLOCK_TIERS))
-    gw(P("cloudflare", "gateway_urls_block.csv"), urls)
+    # Zero Trust lists hold 1,000 entries on Free/Standard plans (5,000 on Enterprise), so big
+    # lists are split into numbered parts; gateway_manifest.json tells the push script which files exist.
+    GW_MAX = 1000
+    manifest = {}
+    for ltype, base, rows in (("DOMAIN", "gateway_domains_block", sel(("domain",), {"block"})),
+                              ("IP", "gateway_ips_block", sel(ip_types, BLOCK_TIERS)),
+                              ("URL", "gateway_urls_block", urls)):
+        for old in os.listdir(P("cloudflare")):
+            if re.fullmatch(re.escape(base) + r"(_part\d+)?\.csv", old):
+                os.remove(P("cloudflare", old))
+        parts = [rows[i:i + GW_MAX] for i in range(0, len(rows), GW_MAX)] or [[]]
+        names = [f"{base}.csv"] if len(parts) == 1 else [f"{base}_part{n}.csv" for n in range(1, len(parts) + 1)]
+        for name, chunk in zip(names, parts):
+            gw(P("cloudflare", name), chunk)
+        manifest[ltype] = ["cloudflare/" + n for n in names]
+    write(P("cloudflare", "gateway_manifest.json"), json.dumps(manifest, indent=1) + "\n")
 
     # Full dataset
-    allrows = sel(tuple({r["type"] for r in iocs.values()}), {"block", "block_ranges", "monitor", "probed"})
+    allrows = sel(tuple({r["type"] for r in iocs.values()}), {"block", "block_ranges", "monitor", "compromised"})
     asn, names = load_asn()
     for r in allrows:
         r["slash24"] = r["announced_prefix"] = r["asn"] = r["as_name"] = ""
@@ -230,23 +254,23 @@ def main():
         stats[r["tier"]][r["type"]] += 1
     write(P("data", "iocs.json"), json.dumps({"generated": today, "stats": stats,
                                               "indicators": [{c: r[c] for c in cols} for r in allrows]}, indent=1))
-    sh_all = sorted({r["ip"] for r in shodan if r["tier"] in ("block", "monitor", "probed")},
+    sh_all = sorted({r["ip"] for r in shodan if r["tier"] in ("block", "monitor", "compromised")},
                     key=lambda x: int(ipaddress.ip_address(x)))
     write(P("firewall", "ip_shodan_all_artex_related.txt"),
-          head("every Shodan 'artex' IP except false positives (block + monitor + probed) - OPT-IN, includes victims",
+          head("every Shodan 'artex' IP except false positives (block + monitor + compromised victims) - OPT-IN",
                len(sh_all)) + "".join(x + "\n" for x in sh_all))
     # /24 and ASN roll-ups of block-tier IPs
     by24, byasn = {}, {}
     for r in allrows:
-        if r["type"] == "ipv4" and r["tier"] in ("block", "monitor", "probed"):
+        if r["type"] == "ipv4" and r["tier"] in ("block", "monitor", "compromised"):
             d = by24.setdefault(r["slash24"], {"slash24": r["slash24"], "asn": r["asn"], "as_name": r["as_name"],
-                                               "block": 0, "monitor": 0, "probed": 0})
+                                               "block": 0, "monitor": 0, "compromised": 0})
             d[r["tier"]] += 1
             if r["asn"]:
-                e = byasn.setdefault(r["asn"], {"asn": r["asn"], "as_name": r["as_name"], "block": 0, "monitor": 0, "probed": 0})
+                e = byasn.setdefault(r["asn"], {"asn": r["asn"], "as_name": r["as_name"], "block": 0, "monitor": 0, "compromised": 0})
                 e[r["tier"]] += 1
     for name, rows, key in (("slash24_summary.csv", by24, "slash24"), ("asn_summary.csv", byasn, "asn")):
-        rr = sorted(rows.values(), key=lambda d: (-d["block"], -d["probed"], d[key]))
+        rr = sorted(rows.values(), key=lambda d: (-d["block"], -d["compromised"], d[key]))
         with open(P("data", name), "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(rr[0].keys())); w.writeheader(); w.writerows(rr)
     print(json.dumps(stats, indent=1))
