@@ -1,26 +1,30 @@
 # ARTEX IOC feed - domains (monitor)
-# data as of 2026-12-02 - 42 entries
+# data as of 2026-12-07 - 45 entries
 # Source attribution and tier meanings: see README.md
 art-tis.stark-its.de
 artex-demo.mhtsec.com
 artex-mingf848.zeabur.app
+artex.110866.xyz
 artex.4oi.site
+artex.akongjoget888.com
 artex.almy.ccwu.cc
-artex.apps.testsprep.online
 artex.aurynova.com
 artex.citruslink.cn
 artex.de5.net
 artex.edu082313fmk.site
+artex.ethereum-rpc.org
+artex.floorltd.com
 artex.gsn-security.com
-artex.ilustro.co
 artex.kuaikuai.de
+artex.ledge.best
 artex.lexarcai.com
 artex.oaiopen.cn
 artex.pagefault.cc
+artex.powerlaw.club
 artex.rainsfly.xyz
-artex.tail78f4cc.ts.net
-artex.tgagentbot.xyz
+artex.truel1.com
 artex.xiaoku.us.ci
+artex.yygkd.com
 artex.zeabur.app
 artexplus.zeabur.app
 avkenco.com
@@ -40,6 +44,5 @@ spk.laws.ms
 tre-artex.ru
 usetokens.art
 webhook.site
-www.artexgo.com
 www.tre-artex.ru
 xey.asia

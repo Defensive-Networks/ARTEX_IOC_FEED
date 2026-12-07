@@ -69,6 +69,7 @@ indicator,tier,category
 8.140.228.202,block,artex-c2
 8.148.27.125,block,artex-infrastructure
 8.155.130.6,block,artex-infrastructure
+8.160.161.25,block,artex-console
 8.163.76.42,block,artex-infrastructure
 8.163.120.165,block,artex-infrastructure
 8.166.116.93,block,artex-infrastructure
@@ -155,6 +156,7 @@ indicator,tier,category
 31.57.65.15,block,artex-infrastructure
 31.57.65.16,block,artex-infrastructure
 31.58.216.211,block,artex-infrastructure
+31.76.10.80,block,artex-console
 31.76.87.155,block,artex-infrastructure
 31.77.229.35,block,artex-host
 31.207.4.75,block,artex-console
@@ -1038,6 +1040,7 @@ indicator,tier,category
 43.143.74.172,block,artex-infrastructure
 43.143.217.23,block,artex-infrastructure
 43.153.8.251,block,artex-console
+43.153.139.49,block,artex-console
 43.153.154.112,block,artex-infrastructure
 43.153.186.85,block,artex-infrastructure
 43.153.201.188,block,artex-infrastructure
@@ -1425,6 +1428,7 @@ indicator,tier,category
 77.42.15.133,block,artex-console
 77.42.39.177,block,artex-infrastructure
 77.113.160.39,block,artex-infrastructure
+77.216.136.134,block,artex-console
 78.17.93.232,block,artex-console
 78.232.58.49,block,artex-infrastructure
 79.143.186.94,block,artex-infrastructure
@@ -1525,6 +1529,7 @@ indicator,tier,category
 85.193.69.250,block,attacker-vps
 86.107.168.225,block,artex-console
 87.83.207.16,block,artex-infrastructure
+87.83.207.53,block,artex-console
 87.83.207.241,block,artex-infrastructure
 87.83.207.242,block,artex-infrastructure
 87.120.93.248,block,artex-console
@@ -1801,6 +1806,7 @@ indicator,tier,category
 94.183.234.112,block,artex-infrastructure
 95.85.237.156,block,artex-infrastructure
 95.85.238.206,block,artex-infrastructure
+95.111.247.22,block,artex-console
 95.169.20.166,monitor,scanner
 95.179.236.255,block,artex-infrastructure
 96.9.228.52,block,artex-infrastructure
@@ -2397,6 +2403,7 @@ indicator,tier,category
 143.92.37.131,block,attacker-vps
 143.92.39.43,block,artex-console
 143.109.37.51,block,artex-infrastructure
+143.198.190.82,block,artex-console
 143.198.196.143,block,artex-infrastructure
 144.31.4.135,block,artex-infrastructure
 144.31.7.211,block,artex-console
@@ -3157,6 +3164,7 @@ indicator,tier,category
 185.166.154.130,block,artex-infrastructure
 185.166.155.213,block,artex-infrastructure
 185.173.92.50,block,artex-console
+185.183.159.176,block,artex-console
 185.190.53.243,block,artex-console
 185.205.244.151,block,artex-infrastructure
 185.216.68.123,block,artex-infrastructure
@@ -3225,6 +3233,7 @@ indicator,tier,category
 189.105.112.116,block,artex-infrastructure
 189.105.112.118,block,artex-infrastructure
 189.105.112.196,block,artex-infrastructure
+190.102.41.233,block,artex-console
 191.40.46.50,block,artex-infrastructure
 191.96.39.33,block,artex-infrastructure
 191.124.5.20,block,artex-infrastructure

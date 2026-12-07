@@ -1,0 +1,10 @@
+IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+DomainName,qiniu.joy.henanhuanyu.xin,,Audit,Low,ARTEX monitor possible-trojanized-build,ARTEX possible-trojanized-build - Hosts artex-2511db1-dirty-linux-amd64.zip - payload never retrieved - unresolved [Harper Johns gist],,,,,False
+DomainName,relay.ptaf2020.com,,Audit,Low,ARTEX monitor operator-service,ARTEX operator-service - SMTP banner name of ARTEX rcpt-relay on 103.242.2.204 [Shodan 2026-11-30],,,,,False
+DomainName,scope.dvedev.ru,,Audit,Low,ARTEX monitor console,ARTEX console - Sibling of artex.dvedev.ru on 185.190.53.243 [Shodan 2026-11-30],,,,,False
+DomainName,spk.laws.ms,,Audit,Low,ARTEX monitor operator-service,ARTEX operator-service - Hostname on ARTEX SMTP relay 103.242.2.204 / console 103.242.3.46 [Shodan 2026-11-30],,,,,False
+DomainName,tre-artex.ru,,Audit,Low,ARTEX monitor console,ARTEX console - Apex domain on an ARTEX test console (82.148.239.221) - may be a legitimate business - monitor only [Shodan 2026-12-01],,,,,False
+DomainName,usetokens.art,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 149.104.27.140 (possible LLM-token reseller) [Shodan 2026-11-23],,,,,False
+DomainName,webhook.site,,Audit,Low,ARTEX monitor exfil-service,ARTEX exfil-service - Legit request-bin service used for command-output exfil - block from SERVERS only [FBI FLASH-20261113-001; HackForLab; MMD],,,,,False
+DomainName,www.tre-artex.ru,,Audit,Low,ARTEX monitor console,ARTEX console - See tre-artex.ru [Shodan 2026-12-01],,,,,False
+DomainName,xey.asia,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX-TEST console 101.43.61.123 [Shodan 2026-11-27],,,,,False

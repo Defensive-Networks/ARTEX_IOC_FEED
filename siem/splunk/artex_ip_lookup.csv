@@ -69,6 +69,7 @@ indicator,tier,category,description
 8.140.228.202/32,block,artex-c2,confidence Medium; also Bottles; VShell; kill chain C2; updated 2026-11-25
 8.148.27.125/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 8.155.130.6/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+8.160.161.25/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex-048.8-160-161-25.sslip.io
 8.163.76.42/32,block,artex-infrastructure,confidence Medium; updated 2026-11-22
 8.163.120.165/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 8.166.116.93/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -156,6 +157,7 @@ indicator,tier,category,description
 31.57.65.15/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 31.57.65.16/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 31.58.216.211/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+31.76.10.80/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.31-76-10-80.sslip.io
 31.76.87.155/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 31.77.229.35/32,block,artex-host,ARTEX server (Storm-3358)
 31.207.4.75/32,block,artex-console,realm 'ARTEX' (Trunk Networks LTD; United States)
@@ -1050,6 +1052,7 @@ indicator,tier,category,description
 43.143.74.172/32,block,artex-infrastructure,confidence High; updated 2026-11-28
 43.143.217.23/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 43.153.8.251/32,block,artex-console,realm 'ARTEX web shell' (Tencent Building; Kejizhongyi Av)
+43.153.139.49/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.43.153.139.49.nip.io
 43.153.154.112/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 43.153.186.85/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 43.153.201.188/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -1438,6 +1441,7 @@ indicator,tier,category,description
 77.42.15.133/32,block,artex-console,realm 'ARTEX' (Hetzner Online GmbH)
 77.42.39.177/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 77.113.160.39/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+77.216.136.134/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.77.216.136.134.nip.io
 78.17.93.232/32,block,artex-console,realm 'ARTEX Access Restricted' (Rica Web Services; Ireland)
 78.232.58.49/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 79.143.186.94/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -1539,6 +1543,7 @@ indicator,tier,category,description
 85.193.69.250/32,block,attacker-vps,Used with stolen cloud credentials (B2 Net Solutions)
 86.107.168.225/32,block,artex-console,realm 'ARTEX Access Restricted' (Rica Web Services; Canada)
 87.83.207.16/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+87.83.207.53/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.87-83-207-53.sslip.io
 87.83.207.241/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 87.83.207.242/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 87.120.93.248/32,block,artex-console,realm 'ARTEX Console' (H2NEXUS LTD; Lithuania)
@@ -1815,6 +1820,7 @@ indicator,tier,category,description
 94.183.234.112/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 95.85.237.156/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 95.85.238.206/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+95.111.247.22/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.95-111-247-22.sslip.io
 95.169.20.166/32,monitor,scanner,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
 95.179.236.255/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 96.9.228.52/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -2413,6 +2419,7 @@ indicator,tier,category,description
 143.92.37.131/32,block,attacker-vps,Used with stolen cloud credentials (CTG Server)
 143.92.39.43/32,block,artex-console,realm 'ARTEX' (CTG Server Ltd.; Hong Kong)
 143.109.37.51/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+143.198.190.82/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.143.198.190.82.sslip.io
 143.198.196.143/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 144.31.4.135/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 144.31.7.211/32,block,artex-console,realm 'ARTEX Console' (H2NEXUS CLOUD SERVICES FZCO; United States)
@@ -3178,6 +3185,7 @@ indicator,tier,category,description
 185.166.154.130/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 185.166.155.213/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 185.173.92.50/32,block,artex-console,X-Artex-Auth (Adman LLC; Russian Federation)
+185.183.159.176/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.185.183.159.176.sslip.io
 185.190.53.243/32,block,artex-console,realm 'ARTEX' (Cloud Software - FZCO; Germany)
 185.205.244.151/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 185.216.68.123/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3246,6 +3254,7 @@ indicator,tier,category,description
 189.105.112.116/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 189.105.112.118/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 189.105.112.196/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+190.102.41.233/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.190-102-41-233.nip.io
 191.40.46.50/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 191.96.39.33/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01 | Server ARTEX-Gateway/2.0 Python/3.10.12 (Company 64d34521K7wWDTwy; United States)
 191.124.5.20/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
