@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Turn a CrowdStrike Falcon Intelligence indicator export (CSV) into sources/crowdstrike_iocs.csv.
 
-Usage:  python3 scripts/import_crowdstrike.py <falcon_indicators_export.csv>
+Usage:  python3 scripts/import_crowdstrike.py <falcon_indicators_export.csv>            full export: replaces the list
+        python3 scripts/import_crowdstrike.py --append <recent_indicators.csv> [...]    adds/refreshes rows, keeps the rest
 
 The raw export is NOT committed (it carries CrowdStrike report titles and other metadata).
 Only the indicator, its tier, and a short note are kept.
@@ -51,9 +52,18 @@ def tier_for(row):
     return None, f"not ARTEX: threats '{row['Threats'] or 'none'}'"
 
 
-def main(src):
+def main(srcs, append=False):
+    cols = ["indicator", "type", "tier", "category", "source", "notes", "last_seen"]
+    out_path = os.path.join(ROOT, "sources", "crowdstrike_iocs.csv")
+    skip_path = os.path.join(ROOT, "sources", "crowdstrike_out_of_scope.csv")
     out, skipped = [], []
-    for r in csv.DictReader(open(src, encoding="utf-8-sig")):
+    if append:
+        out = list(csv.DictReader(open(out_path, encoding="utf-8")))
+        skipped = list(csv.DictReader(open(skip_path, encoding="utf-8")))
+    known = {(d["type"], d["indicator"].lower()): d for d in out}
+    rows = [r for src in srcs for r in csv.DictReader(open(src, encoding="utf-8-sig"))]
+    added = 0
+    for r in rows:
         tier, why = tier_for(r)
         typ = TYPES.get(r["Type"], "")
         ind = r["Indicator"].strip()
@@ -81,25 +91,39 @@ def main(src):
             "VAPOR PANDA" if "VAPOR PANDA" in r["Adversaries"] else "",
             f"updated {r['LastUpdated'][:10]}",
         ) if x)
-        out.append({"indicator": ind, "type": typ, "tier": tier, "category": category,
-                    "source": "CrowdStrike Falcon Intelligence", "notes": notes,
-                    "last_seen": r["LastUpdated"][:10]})
+        rec = {"indicator": ind, "type": typ, "tier": tier, "category": category,
+               "source": "CrowdStrike Falcon Intelligence", "notes": notes,
+               "last_seen": r["LastUpdated"][:10]}
+        if (typ, ind.lower()) in known:
+            known[(typ, ind.lower())].update(rec)     # refresh confidence / dates
+        else:
+            out.append(rec)
+            known[(typ, ind.lower())] = rec
+            added += 1
     out.sort(key=lambda d: (["block", "monitor"].index(d["tier"]), d["type"], d["indicator"]))
-    cols = ["indicator", "type", "tier", "category", "source", "notes", "last_seen"]
-    with open(os.path.join(ROOT, "sources", "crowdstrike_iocs.csv"), "w", newline="", encoding="utf-8") as f:
+    with open(out_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         w.writerows(out)
-    with open(os.path.join(ROOT, "sources", "crowdstrike_out_of_scope.csv"), "w", newline="", encoding="utf-8") as f:
+    seen_skip, uniq = set(), []
+    for d in skipped:
+        if (d["type"], d["indicator"]) not in seen_skip or d["type"] == "credentials":
+            seen_skip.add((d["type"], d["indicator"]))
+            uniq.append(d)
+    skipped = uniq
+    with open(skip_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["indicator", "type", "reason"])
         w.writeheader()
         w.writerows(skipped)
     from collections import Counter
-    print("kept", len(out), dict(Counter((d["tier"], d["type"]) for d in out)))
+    print("kept", len(out), dict(Counter((d["tier"], d["type"]) for d in out)), "| new this run:", added)
     print("skipped", len(skipped))
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    args = sys.argv[1:]
+    append = "--append" in args
+    files = [a for a in args if a != "--append"]
+    if not files:
         sys.exit(__doc__)
-    main(sys.argv[1])
+    main(files, append)

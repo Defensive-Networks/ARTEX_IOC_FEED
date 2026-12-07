@@ -1,0 +1,19 @@
+name: validate
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild feeds and fail on validation errors or uncommitted drift
+        run: |
+          python3 scripts/build.py
+          pip install pysigma stix2 && python3 -c "from sigma.collection import SigmaCollection as S; c=S.load_ruleset(['siem/sigma']); assert not [e for r in c.rules for e in r.errors]"
+          git diff --exit-code -I "^# generated" -- crowdstrike cloudflare zscaler cato netskope firewall dns edr siem data ':!data/iocs.json' || (echo "Feeds are stale - run scripts/build.py and commit" && exit 1)
+      - name: Dry-run the push script
+        run: |
+          CLOUDFLARE_API_TOKEN=dummy python3 scripts/push_to_cloudflare.py --dry-run waf-list --account-id x --tiers block,block_ranges
+          CLOUDFLARE_API_TOKEN=dummy python3 scripts/push_to_cloudflare.py --dry-run waf-rule --zone-id x --list-name artex_ioc_block

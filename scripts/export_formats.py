@@ -151,7 +151,10 @@ def dns(by):
           "".join(f"||{d}^\n" for d in doms))
     write(P("dns", "unbound_artex.conf"), "# ARTEX IOC - include from unbound.conf:  include: /etc/unbound/unbound_artex.conf\nserver:\n" +
           "".join(f'  local-zone: "{d}." always_nxdomain\n' for d in doms))
-    rpz = ["$TTL 300", "@ IN SOA localhost. hostmaster.localhost. (2026120101 3600 600 86400 300)", "  IN NS localhost.", ""]
+    # SOA serial follows the newest domain's date so secondaries pick up changes (YYYYMMDD01)
+    newest = max((r.get("last_seen") or "" for r in by(("domain",), ("block",))), default="") or "2026-12-01"
+    serial = newest.replace("-", "") + "01"
+    rpz = ["$TTL 300", f"@ IN SOA localhost. hostmaster.localhost. ({serial} 3600 600 86400 300)", "  IN NS localhost.", ""]
     for d in doms:
         rpz += [f"{d} CNAME .", f"*.{d} CNAME ."]
     write(P("dns", "rpz_artex.zone"), "; ARTEX IOC - DNS Response Policy Zone (BIND, Unbound, PowerDNS, Infoblox)\n" + "\n".join(rpz) + "\n")

@@ -1,5 +1,5 @@
 # ARTEX IOC feed - domains (monitor)
-# generated 2026-12-01 - 42 entries
+# data as of 2026-12-02 - 42 entries
 # Source attribution and tier meanings: see README.md
 art-tis.stark-its.de
 artex-demo.mhtsec.com

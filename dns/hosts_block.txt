@@ -1,4 +1,4 @@
-# ARTEX IOC - hosts-file format (852 domains). Source: README.md
+# ARTEX IOC - hosts-file format (870 domains). Source: README.md
 0.0.0.0 1.aao8.eu.cc
 0.0.0.0 1211.wyl1.cc.cd
 0.0.0.0 123.wyl1.cc.cd
@@ -104,6 +104,7 @@
 0.0.0.0 artex.103.85.227.151.sslip.io
 0.0.0.0 artex.110866.xyz
 0.0.0.0 artex.134817.xyz
+0.0.0.0 artex.187-53-107-150.sslip.io
 0.0.0.0 artex.283444.xyz
 0.0.0.0 artex.297408.xyz
 0.0.0.0 artex.315600.xyz
@@ -119,6 +120,8 @@
 0.0.0.0 artex.6orim.com
 0.0.0.0 artex.766544.xyz
 0.0.0.0 artex.779776.xyz
+0.0.0.0 artex.82-25-63-92.sslip.io
+0.0.0.0 artex.83.147.39.28.nip.io
 0.0.0.0 artex.884238.xyz
 0.0.0.0 artex.924722.xyz
 0.0.0.0 artex.989995.xyz
@@ -126,6 +129,8 @@
 0.0.0.0 artex.acumensoft.net
 0.0.0.0 artex.aebot.top
 0.0.0.0 artex.aeofarm.com
+0.0.0.0 artex.agentic-ir.com
+0.0.0.0 artex.agenticir.si
 0.0.0.0 artex.ahssjmhmc.com
 0.0.0.0 artex.aichibanana.tech
 0.0.0.0 artex.aihots.cc.cd
@@ -135,6 +140,7 @@
 0.0.0.0 artex.aoyinai.tv
 0.0.0.0 artex.aula.nordvela-lab.online
 0.0.0.0 artex.back404.us.ci
+0.0.0.0 artex.best
 0.0.0.0 artex.bingoworks.cloud
 0.0.0.0 artex.btorn.com
 0.0.0.0 artex.bug.team
@@ -159,6 +165,7 @@
 0.0.0.0 artex.dfhkfdhfhk.com
 0.0.0.0 artex.dimosky.online
 0.0.0.0 artex.direct.qzz.io
+0.0.0.0 artex.discord.ong
 0.0.0.0 artex.djkang.dev
 0.0.0.0 artex.dku.digital
 0.0.0.0 artex.dollars.icu
@@ -169,6 +176,7 @@
 0.0.0.0 artex.dwwork.live
 0.0.0.0 artex.dynastia.work
 0.0.0.0 artex.elysiacloud.com
+0.0.0.0 artex.empmi.ro
 0.0.0.0 artex.ethereum-rpc.org
 0.0.0.0 artex.feith.online
 0.0.0.0 artex.floorltd.com
@@ -195,6 +203,7 @@
 0.0.0.0 artex.leixin.de
 0.0.0.0 artex.levifree.ggff.net
 0.0.0.0 artex.lich.one
+0.0.0.0 artex.lima-os.de
 0.0.0.0 artex.linbei.de
 0.0.0.0 artex.linscraft.dpdns.org
 0.0.0.0 artex.llid.net
@@ -213,6 +222,7 @@
 0.0.0.0 artex.modole.date
 0.0.0.0 artex.mxnook.com
 0.0.0.0 artex.myddls.com
+0.0.0.0 artex.n4t9oe6u55cd.lol
 0.0.0.0 artex.namuori.net
 0.0.0.0 artex.navexor.top
 0.0.0.0 artex.nblord.com
@@ -244,6 +254,8 @@
 0.0.0.0 artex.shiplyx.net
 0.0.0.0 artex.simular.cloud
 0.0.0.0 artex.sirclab.com
+0.0.0.0 artex.srv1102669.hstgr.cloud
+0.0.0.0 artex.srv1744403.hstgr.cloud
 0.0.0.0 artex.sso952.xyz
 0.0.0.0 artex.stark-its.de
 0.0.0.0 artex.startailive.com
@@ -258,7 +270,9 @@
 0.0.0.0 artex.trainerscenter.org
 0.0.0.0 artex.tribunny.top
 0.0.0.0 artex.truel1.com
+0.0.0.0 artex.tsunami.gt-corp.fr
 0.0.0.0 artex.tuobaoai.com
+0.0.0.0 artex.tututu.win
 0.0.0.0 artex.txt.cards
 0.0.0.0 artex.umwl.cn
 0.0.0.0 artex.ventus.de5.net
@@ -291,6 +305,7 @@
 0.0.0.0 artex2.tokena2b.top
 0.0.0.0 artex2.z321.de
 0.0.0.0 artex8.com
+0.0.0.0 artex88.top
 0.0.0.0 artexartexartex.dida53.top
 0.0.0.0 artexartexartexartexartex.18porn.de5.net
 0.0.0.0 artexgo.com
@@ -464,6 +479,7 @@
 0.0.0.0 i1.allservers.org
 0.0.0.0 ideas.resezido.com
 0.0.0.0 imakeit.cn
+0.0.0.0 img.artex.games
 0.0.0.0 imk.louislu.tech
 0.0.0.0 inv2bullish.xyz
 0.0.0.0 ip.truel1.com
@@ -673,6 +689,7 @@
 0.0.0.0 st.web9.tech
 0.0.0.0 staging.artex.lol
 0.0.0.0 static.194.55.55.162.clients.your-server.de
+0.0.0.0 static.artex.games
 0.0.0.0 stmg.man3i.com
 0.0.0.0 stories.ziruqen.com
 0.0.0.0 storyreel.top
@@ -755,6 +772,7 @@
 0.0.0.0 www.artex.id
 0.0.0.0 www.artex.oracle-arm.ballenkk.com
 0.0.0.0 www.artex.truel1.com
+0.0.0.0 www.artex88.top
 0.0.0.0 www.artextex1.com
 0.0.0.0 www.artwork.soldec.xyz
 0.0.0.0 www.ayet.aucfans.com

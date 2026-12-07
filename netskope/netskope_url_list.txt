@@ -208,6 +208,8 @@ artex.110866.xyz
 *.artex.110866.xyz
 artex.134817.xyz
 *.artex.134817.xyz
+artex.187-53-107-150.sslip.io
+*.artex.187-53-107-150.sslip.io
 artex.283444.xyz
 *.artex.283444.xyz
 artex.297408.xyz
@@ -238,6 +240,10 @@ artex.766544.xyz
 *.artex.766544.xyz
 artex.779776.xyz
 *.artex.779776.xyz
+artex.82-25-63-92.sslip.io
+*.artex.82-25-63-92.sslip.io
+artex.83.147.39.28.nip.io
+*.artex.83.147.39.28.nip.io
 artex.884238.xyz
 *.artex.884238.xyz
 artex.924722.xyz
@@ -252,6 +258,10 @@ artex.aebot.top
 *.artex.aebot.top
 artex.aeofarm.com
 *.artex.aeofarm.com
+artex.agentic-ir.com
+*.artex.agentic-ir.com
+artex.agenticir.si
+*.artex.agenticir.si
 artex.ahssjmhmc.com
 *.artex.ahssjmhmc.com
 artex.aichibanana.tech
@@ -270,6 +280,8 @@ artex.aula.nordvela-lab.online
 *.artex.aula.nordvela-lab.online
 artex.back404.us.ci
 *.artex.back404.us.ci
+artex.best
+*.artex.best
 artex.bingoworks.cloud
 *.artex.bingoworks.cloud
 artex.btorn.com
@@ -318,6 +330,8 @@ artex.dimosky.online
 *.artex.dimosky.online
 artex.direct.qzz.io
 *.artex.direct.qzz.io
+artex.discord.ong
+*.artex.discord.ong
 artex.djkang.dev
 *.artex.djkang.dev
 artex.dku.digital
@@ -338,6 +352,8 @@ artex.dynastia.work
 *.artex.dynastia.work
 artex.elysiacloud.com
 *.artex.elysiacloud.com
+artex.empmi.ro
+*.artex.empmi.ro
 artex.ethereum-rpc.org
 *.artex.ethereum-rpc.org
 artex.feith.online
@@ -390,6 +406,8 @@ artex.levifree.ggff.net
 *.artex.levifree.ggff.net
 artex.lich.one
 *.artex.lich.one
+artex.lima-os.de
+*.artex.lima-os.de
 artex.linbei.de
 *.artex.linbei.de
 artex.linscraft.dpdns.org
@@ -426,6 +444,8 @@ artex.mxnook.com
 *.artex.mxnook.com
 artex.myddls.com
 *.artex.myddls.com
+artex.n4t9oe6u55cd.lol
+*.artex.n4t9oe6u55cd.lol
 artex.namuori.net
 *.artex.namuori.net
 artex.navexor.top
@@ -488,6 +508,10 @@ artex.simular.cloud
 *.artex.simular.cloud
 artex.sirclab.com
 *.artex.sirclab.com
+artex.srv1102669.hstgr.cloud
+*.artex.srv1102669.hstgr.cloud
+artex.srv1744403.hstgr.cloud
+*.artex.srv1744403.hstgr.cloud
 artex.sso952.xyz
 *.artex.sso952.xyz
 artex.stark-its.de
@@ -516,8 +540,12 @@ artex.tribunny.top
 *.artex.tribunny.top
 artex.truel1.com
 *.artex.truel1.com
+artex.tsunami.gt-corp.fr
+*.artex.tsunami.gt-corp.fr
 artex.tuobaoai.com
 *.artex.tuobaoai.com
+artex.tututu.win
+*.artex.tututu.win
 artex.txt.cards
 *.artex.txt.cards
 artex.umwl.cn
@@ -582,6 +610,8 @@ artex2.z321.de
 *.artex2.z321.de
 artex8.com
 *.artex8.com
+artex88.top
+*.artex88.top
 artexartexartex.dida53.top
 *.artexartexartex.dida53.top
 artexartexartexartexartex.18porn.de5.net
@@ -928,6 +958,8 @@ ideas.resezido.com
 *.ideas.resezido.com
 imakeit.cn
 *.imakeit.cn
+img.artex.games
+*.img.artex.games
 imk.louislu.tech
 *.imk.louislu.tech
 inv2bullish.xyz
@@ -1346,6 +1378,8 @@ staging.artex.lol
 *.staging.artex.lol
 static.194.55.55.162.clients.your-server.de
 *.static.194.55.55.162.clients.your-server.de
+static.artex.games
+*.static.artex.games
 stmg.man3i.com
 *.stmg.man3i.com
 stories.ziruqen.com
@@ -1510,6 +1544,8 @@ www.artex.oracle-arm.ballenkk.com
 *.www.artex.oracle-arm.ballenkk.com
 www.artex.truel1.com
 *.www.artex.truel1.com
+www.artex88.top
+*.www.artex88.top
 www.artextex1.com
 *.www.artextex1.com
 www.artwork.soldec.xyz
@@ -3155,6 +3191,7 @@ api.gamsterb.ink/guard-launcher-result
 81.168.62.240
 81.169.220.176
 82.22.31.84
+82.25.63.92
 82.25.190.221
 82.29.53.185
 82.29.53.243
@@ -3208,6 +3245,7 @@ api.gamsterb.ink/guard-launcher-result
 83.141.90.133
 83.141.90.134
 83.141.91.20
+83.147.39.28
 83.229.120.132
 83.229.121.12
 83.229.123.170
@@ -4891,6 +4929,7 @@ api.gamsterb.ink/guard-launcher-result
 186.244.245.161
 186.244.245.206
 187.53.82.16
+187.53.107.150
 187.54.52.214
 187.77.250.192
 188.166.167.157

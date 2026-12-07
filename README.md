@@ -2,7 +2,7 @@
 
 Block and detect **ARTEX**, the open-source AI "autonomous pentest" framework that criminal and state-aligned groups now use to break into companies (FBI FLASH-20261113-001). This repo turns CrowdStrike Falcon Intelligence's ARTEX indicators, every public ARTEX indicator, and our own internet scan into files you can load straight into the security tools you already have.
 
-Maintained by **Defensive Networks**. Last update: **2026-12-01**.
+Maintained by **Defensive Networks**. Last update: **2026-12-02**.
 
 ## Start here: pick your tool
 
@@ -27,7 +27,7 @@ Each folder has a README with click-by-click steps.
 
 | Tier | Meaning | What to do | Count |
 |---|---|---|---|
-| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan or named by CrowdStrike, the FBI, Microsoft, Wiz, and others | Block | 3,457 IPs, 852 domains, 15 URLs, 14 file hashes |
+| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan or named by CrowdStrike, the FBI, Microsoft, Wiz, and others | Block | 3,460 IPs, 870 domains, 15 URLs, 14 file hashes |
 | **block_ranges** | /24 network ranges packed with ARTEX consoles | Block on WAF; review before blocking outbound | 19 ranges |
 | **monitor** | Shared addresses (VPN exits, proxies, big-cloud IPs, Cloudflare WARP) and low-confidence ARTEX hostnames | Log or alert only. **Never block** | 55 IPs/ranges, 42 domains |
 | **compromised** | **Victim hosts, high risk.** Third-party servers ARTEX broke into or backdoored (we found ARTEX-pushed images, accounts, or write-probes on them). They may now be attacker-controlled | Alert on any traffic to or from them. Block if you have no business need to reach them | 477 IPs |

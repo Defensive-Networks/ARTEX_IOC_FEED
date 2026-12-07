@@ -1440,6 +1440,7 @@ indicator,tier,category
 81.168.62.240,block,artex-console
 81.169.220.176,block,artex-console
 82.22.31.84,block,artex-infrastructure
+82.25.63.92,block,artex-console
 82.25.190.221,block,artex-infrastructure
 82.29.53.185,block,attacker-vps
 82.29.53.243,block,artex-infrastructure
@@ -1493,6 +1494,7 @@ indicator,tier,category
 83.141.90.133,block,artex-infrastructure
 83.141.90.134,block,artex-infrastructure
 83.141.91.20,block,artex-infrastructure
+83.147.39.28,block,artex-console
 83.229.120.132,block,artex-infrastructure
 83.229.121.12,block,artex-infrastructure
 83.229.123.170,block,artex-console
@@ -3198,6 +3200,7 @@ indicator,tier,category
 187.15.89.186,monitor,vpn-exit
 187.15.90.217,monitor,vpn-exit
 187.53.82.16,block,artex-console
+187.53.107.150,block,artex-console
 187.54.52.214,block,artex-infrastructure
 187.77.250.192,block,attacker-vps
 188.166.167.157,block,artex-infrastructure

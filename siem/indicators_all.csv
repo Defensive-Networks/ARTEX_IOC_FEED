@@ -1453,6 +1453,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 81.168.62.240,ipv4,block,artex-console,80,2026-11-06,399486,VIRTUO - 12651980 CANADA INC.,realm 'ARTEX ' (Private Customer; United Kingdom),Shodan 2026-11-06
 81.169.220.176,ipv4,block,artex-console,80,2026-11-29,6724,STRATO Strato GmbH,realm 'ARTEX' (Strato GmbH; Germany),Shodan 2026-11-29
 82.22.31.84,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
+82.25.63.92,ipv4,block,artex-console,80,,,,IP behind CrowdStrike-listed ARTEX host artex.82-25-63-92.sslip.io,CrowdStrike Falcon Intelligence (derived)
 82.25.190.221,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,CrowdStrike Falcon Intelligence
 82.29.53.185,ipv4,block,attacker-vps,80,2026-11-26,142036,,Used with stolen cloud credentials (Hosteons) | confidence Medium; updated 2026-11-26,Wiz; CrowdStrike Falcon Intelligence
 82.29.53.243,ipv4,block,artex-infrastructure,80,2026-11-29,142036,,confidence High; updated 2026-11-29,CrowdStrike Falcon Intelligence
@@ -1507,6 +1508,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 83.141.90.133,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,CrowdStrike Falcon Intelligence
 83.141.90.134,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 83.141.91.20,ipv4,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,CrowdStrike Falcon Intelligence
+83.147.39.28,ipv4,block,artex-console,80,,,,IP behind CrowdStrike-listed ARTEX host artex.83.147.39.28.nip.io,CrowdStrike Falcon Intelligence (derived)
 83.229.120.132,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 83.229.121.12,ipv4,block,artex-infrastructure,80,2026-11-27,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,confidence Medium; updated 2026-11-27 | realm 'ARTEX Console' (L-L-IX; Hong Kong),CrowdStrike Falcon Intelligence; Shodan 2026-11-12
 83.229.123.170,ipv4,block,artex-console,80,2026-12-01,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX' (L-L-IX; Hong Kong),Shodan 2026-12-01
@@ -3219,6 +3221,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 187.15.89.186,ipv4,monitor,vpn-exit,30,,212238,,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4,FBI FLASH-20261113-001; Microsoft
 187.15.90.217,ipv4,monitor,vpn-exit,30,,212238,,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4,FBI FLASH-20261113-001; Microsoft
 187.53.82.16,ipv4,block,artex-console,80,2026-11-23,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,realm 'ARTEX - Restricted' (CTCSCI TECH LIMITED; Brazil),Shodan 2026-11-23
+187.53.107.150,ipv4,block,artex-console,80,,,,IP behind CrowdStrike-listed ARTEX host artex.187-53-107-150.sslip.io,CrowdStrike Falcon Intelligence (derived)
 187.54.52.214,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 187.77.250.192,ipv4,block,attacker-vps,80,,47583,AS-HOSTINGER Hostinger Operations UAB,Used with stolen cloud credentials (Hostinger),Wiz
 188.166.167.157,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,CrowdStrike Falcon Intelligence
@@ -3639,6 +3642,7 @@ artex.0118521.xyz,domain,block,artex-infrastructure,80,2026-11-26,,,confidence M
 artex.103.85.227.151.sslip.io,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.110866.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.134817.xyz,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
+artex.187-53-107-150.sslip.io,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.283444.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.297408.xyz,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 artex.315600.xyz,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,CrowdStrike Falcon Intelligence
@@ -3655,6 +3659,8 @@ artex.68.64.179.48.nip.io,domain,block,artex-console,80,,,,ARTEX console wildcar
 artex.6orim.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.766544.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.779776.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
+artex.82-25-63-92.sslip.io,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
+artex.83.147.39.28.nip.io,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.884238.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.924722.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.989995.xyz,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
@@ -3662,6 +3668,8 @@ artex.actions.cc.cd,domain,block,artex-infrastructure,80,2026-11-26,,,confidence
 artex.acumensoft.net,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.aebot.top,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 artex.aeofarm.com,domain,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,CrowdStrike Falcon Intelligence
+artex.agentic-ir.com,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
+artex.agenticir.si,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.ahssjmhmc.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.aichibanana.tech,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.aihots.cc.cd,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,CrowdStrike Falcon Intelligence
@@ -3674,6 +3682,7 @@ artex.apps.testsprep.online,domain,monitor,artex-low-confidence,30,2026-12-01,,,
 artex.aula.nordvela-lab.online,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.aurynova.com,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,CrowdStrike Falcon Intelligence
 artex.back404.us.ci,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
+artex.best,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.bingoworks.cloud,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.btorn.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.bug.team,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
@@ -3700,6 +3709,7 @@ artex.de5.net,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low
 artex.dfhkfdhfhk.com,domain,block,artex-infrastructure,80,2026-11-22,,,confidence Medium; updated 2026-11-22,CrowdStrike Falcon Intelligence
 artex.dimosky.online,domain,block,artex-infrastructure,80,2026-11-16,,,confidence Medium; updated 2026-11-16,CrowdStrike Falcon Intelligence
 artex.direct.qzz.io,domain,block,artex-infrastructure,80,2026-11-20,,,confidence Medium; updated 2026-11-20,CrowdStrike Falcon Intelligence
+artex.discord.ong,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.djkang.dev,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.dku.digital,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.dollars.icu,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
@@ -3711,6 +3721,7 @@ artex.dwwork.live,domain,block,artex-infrastructure,80,2026-11-24,,,confidence M
 artex.dynastia.work,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.edu082313fmk.site,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,CrowdStrike Falcon Intelligence
 artex.elysiacloud.com,domain,block,artex-console,80,,,,ARTEX console FQDN on 23.134.124.241 (X-Artex-Config header),Shodan 2026-11-29
+artex.empmi.ro,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.ethereum-rpc.org,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 artex.feith.online,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.floorltd.com,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
@@ -3723,7 +3734,7 @@ artex.hongpengai.cloud,domain,block,artex-infrastructure,80,2026-11-26,,,confide
 artex.hooniu.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.huakk.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.hubzzs.com,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,CrowdStrike Falcon Intelligence
-artex.hvequestrian.com,domain,block,artex-console,80,,,,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only,Shodan 2026-11-29
+artex.hvequestrian.com,domain,block,artex-console,80,2026-12-02,,,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only | confidence Medium; updated 2026-12-02,Shodan 2026-11-29; CrowdStrike Falcon Intelligence
 artex.ics.de5.net,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,CrowdStrike Falcon Intelligence
 artex.id,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.ilustro.co,domain,monitor,artex-low-confidence,30,2026-12-01,,,confidence Low; updated 2026-12-01,CrowdStrike Falcon Intelligence
@@ -3741,6 +3752,7 @@ artex.leixin.de,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Med
 artex.levifree.ggff.net,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.lexarcai.com,domain,monitor,artex-low-confidence,30,2026-11-11,,,confidence Low; updated 2026-11-11,CrowdStrike Falcon Intelligence
 artex.lich.one,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
+artex.lima-os.de,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.linbei.de,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 artex.linscraft.dpdns.org,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 artex.llid.net,domain,block,artex-infrastructure,80,2026-11-17,,,confidence Medium; updated 2026-11-17,CrowdStrike Falcon Intelligence
@@ -3759,6 +3771,7 @@ artex.misakamikoto.xyz,domain,block,artex-infrastructure,80,2026-11-26,,,confide
 artex.modole.date,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.mxnook.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.myddls.com,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
+artex.n4t9oe6u55cd.lol,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.namuori.net,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex.navexor.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.nblord.com,domain,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,CrowdStrike Falcon Intelligence
@@ -3793,6 +3806,8 @@ artex.security.kurtisasia.com,domain,block,artex-infrastructure,80,2026-11-26,,,
 artex.shiplyx.net,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.simular.cloud,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 artex.sirclab.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
+artex.srv1102669.hstgr.cloud,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
+artex.srv1744403.hstgr.cloud,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.sso952.xyz,domain,block,artex-infrastructure,80,2026-11-17,,,confidence Medium; updated 2026-11-17,CrowdStrike Falcon Intelligence
 artex.stark-its.de,domain,block,artex-console,80,,,,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only,Shodan 2026-11-28
 artex.startailive.com,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
@@ -3809,7 +3824,9 @@ artex.tosks.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Med
 artex.trainerscenter.org,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.tribunny.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.truel1.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
+artex.tsunami.gt-corp.fr,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.tuobaoai.com,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
+artex.tututu.win,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artex.txt.cards,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.umwl.cn,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artex.ventus.de5.net,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,CrowdStrike Falcon Intelligence
@@ -3844,6 +3861,7 @@ artex2.bytecorestore.com,domain,block,artex-infrastructure,80,2026-11-24,,,confi
 artex2.tokena2b.top,domain,block,artex-infrastructure,80,2026-11-17,,,confidence Medium; updated 2026-11-17,CrowdStrike Falcon Intelligence
 artex2.z321.de,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artex8.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
+artex88.top,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 artexartexartex.dida53.top,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 artexartexartexartexartex.18porn.de5.net,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 artexgo.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
@@ -4051,6 +4069,7 @@ i.td,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; update
 i1.allservers.org,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 ideas.resezido.com,domain,block,artex-infrastructure,80,2026-11-22,,,confidence Medium; updated 2026-11-22,CrowdStrike Falcon Intelligence
 imakeit.cn,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,CrowdStrike Falcon Intelligence
+img.artex.games,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 imk.louislu.tech,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 inv2bullish.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
 ip.truel1.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
@@ -4269,6 +4288,7 @@ st.topsygf.cn,domain,block,artex-infrastructure,80,2026-11-19,,,confidence Mediu
 st.web9.tech,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 staging.artex.lol,domain,block,artex-host,80,,,,Past-incident ARTEX operator domain (T3),MMD
 static.194.55.55.162.clients.your-server.de,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
+static.artex.games,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 stmg.man3i.com,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
 stories.ziruqen.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 storyreel.top,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,CrowdStrike Falcon Intelligence
@@ -4354,6 +4374,7 @@ www.artesanias1.vip,domain,block,artex-infrastructure,80,2026-11-25,,,confidence
 www.artex.id,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,CrowdStrike Falcon Intelligence
 www.artex.oracle-arm.ballenkk.com,domain,block,artex-infrastructure,80,2026-11-17,,,confidence Medium; updated 2026-11-17,CrowdStrike Falcon Intelligence
 www.artex.truel1.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
+www.artex88.top,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,CrowdStrike Falcon Intelligence
 www.artexgo.com,domain,monitor,artex-low-confidence,30,2026-12-01,,,confidence Low; updated 2026-12-01,CrowdStrike Falcon Intelligence
 www.artextex1.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence
 www.artwork.soldec.xyz,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,CrowdStrike Falcon Intelligence

@@ -1,4 +1,6 @@
 value,description
+168.110.13.57,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence]
+168.110.28.179,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence]
 168.110.43.29,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence]
 168.110.211.241,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence]
 168.138.176.205,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence]
@@ -173,6 +175,7 @@ value,description
 186.244.245.161,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence]
 186.244.245.206,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence]
 187.53.82.16,ARTEX console - realm 'ARTEX - Restricted' (CTCSCI TECH LIMITED; Brazil) [Shodan 2026-11-23]
+187.53.107.150,ARTEX console - IP behind CrowdStrike-listed ARTEX host artex.187-53-107-150.sslip.io [CrowdStrike Falcon Intelligence (derived)]
 187.54.52.214,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence]
 187.77.250.192,ARTEX attacker-vps - Used with stolen cloud credentials (Hostinger) [Wiz]
 188.166.167.157,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence]
