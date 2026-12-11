@@ -78,6 +78,8 @@ def guarded(net):
 def main():
     intel = read_csv(P("sources", "intel_iocs.csv"))
     shodan = read_csv(P("sources", "shodan_observations.csv"))
+    if os.path.exists(P("sources", "shodan_observations_updates.csv")):   # later Shodan pulls, same columns
+        shodan += read_csv(P("sources", "shodan_observations_updates.csv"))
     excl = read_csv(P("sources", "exclusions.csv"))
     excluded = {e["indicator"].strip().lower() for e in excl}
 

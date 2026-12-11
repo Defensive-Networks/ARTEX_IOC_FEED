@@ -1,5 +1,5 @@
 # ARTEX IOC feed - IPs (monitor)
-# data as of 2026-12-07 - 55 entries
+# data as of 2026-12-11 - 56 entries
 # Source attribution and tier meanings: see README.md
 8.208.101.210
 8.222.148.117
@@ -17,6 +17,7 @@
 47.84.82.39
 52.128.238.126
 58.243.42.153
+61.37.18.36
 82.64.4.131
 85.189.41.53
 95.169.20.166

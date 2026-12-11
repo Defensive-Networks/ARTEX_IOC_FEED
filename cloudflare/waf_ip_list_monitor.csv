@@ -14,6 +14,7 @@
 47.84.82.39,ARTEX cloud-shared - Stolen credentials (Alibaba Cloud - reassignment likely) [Wiz]
 52.128.238.126,ARTEX historical - Historical - verify against current telemetry [Barracuda via dev.to]
 58.243.42.153,ARTEX isp-dynamic - Stolen credentials (China Unicom - dynamic ISP address) [Wiz]
+61.37.18.36,ARTEX console - X-Artex-Auth header on ISP address (not a hosting provider) (LG DACOM Corporation; South Korea) [Shodan 2026-12-07]
 82.64.4.131,ARTEX console - realm 'ARTEX Private' (broadband/residential address - monitor only) (Free SAS; France) [Shodan 2026-11-29]
 85.189.41.53,ARTEX console - realm 'ARTEX Admin' (broadband/residential address - monitor only) (LucidaCloud Limited; United Kingdom) [Shodan 2026-12-01]
 95.169.20.166,ARTEX scanner - WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious [WorkOS via StepSecurity]

@@ -1,5 +1,6 @@
 indicator,tier,category,description
 1.12.231.91/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+1.12.251.7/32,block,artex-console,realm 'ARTEX' Console (Tencent Cloud; China)
 1.14.96.177/32,block,artex-console,X-Artex-Auth (Tencent cloud computing (Beijing))
 1.14.104.208/32,block,artex-c2,confidence Medium; also CobaltStrike; kill chain C2; updated 2026-12-01
 1.14.193.53/32,block,artex-c2,confidence Medium; also Bottles; VShell; kill chain C2; updated 2026-11-26
@@ -59,6 +60,7 @@ indicator,tier,category,description
 8.131.74.87/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 8.133.160.110/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 8.134.35.168/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+8.134.166.209/32,block,artex-console,realm 'ARTEX' (Aliyun Computing; China)
 8.134.193.134/32,block,artex-console,realm 'ARTEX Restricted Access' (Aliyun Computing Co.LTD; China)
 8.135.3.123/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 8.135.30.162/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -90,7 +92,9 @@ indicator,tier,category,description
 13.140.211.216/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 13.140.218.42/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 13.214.193.21/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+14.102.238.105/32,block,artex-console,X-Artex-Auth header (Hosteons Pte. Ltd.; Germany)
 15.204.123.61/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+16.216.65.136/32,block,artex-console,X-Artex-Auth header (Internet Utilities NA; United States)
 18.166.240.152/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 20.89.228.217/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 20.127.97.15/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -106,11 +110,13 @@ indicator,tier,category,description
 23.94.184.13/32,block,artex-console,realm 'ARTEX' (HostPapa; United States)
 23.95.115.147/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 23.95.170.215/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+23.106.44.190/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.23.106.44.190.sslip.io
 23.134.124.241/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24 | X-Artex-Config (Elysia Cloud; United States)
 23.140.244.52/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 23.140.244.176/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 23.148.212.124/32,block,artex-infrastructure,confidence Medium; updated 2026-11-18
 23.148.212.154/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+23.153.36.168/32,block,artex-console,realm 'ARTEX' (Uscloud Inc; United States)
 23.158.220.98/32,monitor,proxy,Proxy (South Korea finance campaign) - alert do not auto-block
 23.224.79.106/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 23.224.79.107/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -118,6 +124,7 @@ indicator,tier,category,description
 23.224.79.109/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 23.224.79.110/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 23.225.198.146/32,block,artex-console,X-Artex-Auth (CloudRadium L.L.C; United States)
+23.225.199.213/32,block,artex-console,realm 'ARTEX' (CloudRadium L.L.C; United States)
 23.238.118.113/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 23.248.203.0/24,block_ranges,artex-console-range,C3 RedLuff/Yancy operator (AS138415)
 23.248.203.122/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -157,6 +164,7 @@ indicator,tier,category,description
 31.57.65.15/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 31.57.65.16/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 31.58.216.211/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+31.70.151.166/32,block,artex-console,realm 'ARTEX' (IONOS SE; United Kingdom)
 31.76.10.80/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.31-76-10-80.sslip.io
 31.76.87.155/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 31.77.229.35/32,block,artex-host,ARTEX server (Storm-3358)
@@ -169,6 +177,7 @@ indicator,tier,category,description
 34.66.232.211/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 34.72.22.110/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 34.87.137.119/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
+34.97.163.9/32,block,artex-console,X-Artex-Auth header (Google LLC; Japan)
 34.128.122.8/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 34.150.25.92/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 34.160.200.132/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -184,6 +193,7 @@ indicator,tier,category,description
 36.138.222.181/32,block,artex-console,realm 'ARTEX' (China Mobile Communications Grou)
 36.139.194.68/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 36.140.27.98/32,block,artex-console,realm 'ARTEX' (China Mobile Communications Grou)
+36.140.27.149/32,block,artex-console,realm 'ARTEX' (China Mobile Communications Group; China)
 37.27.106.176/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 37.27.146.253/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 37.77.150.119/32,block,attacker-vps,Used with stolen cloud credentials (Proton66)
@@ -908,6 +918,8 @@ indicator,tier,category,description
 38.45.125.77/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 38.45.125.78/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 38.47.115.86/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+38.54.23.212/32,block,artex-console,X-Artex-Auth header (Kaopu Cloud HK Limited; Hong Kong)
+38.54.50.17/32,block,artex-console,realm 'ARTEX' (Kaopu Cloud HK Limited; Japan)
 38.54.56.35/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 38.54.85.138/32,block,artex-console,X-Artex-Auth (Kaopu Cloud HK Limited; Hong Kong)
 38.55.121.22/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -926,6 +938,7 @@ indicator,tier,category,description
 38.55.252.181/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 38.58.58.247/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 38.60.157.55/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+38.60.157.200/32,block,artex-console,realm 'ARTEX' (Kaopu Cloud HK Limited; Thailand)
 38.60.171.80/32,block,artex-console,realm 'ARTEX' (Kaopu Cloud HK Limited; Indonesia)
 38.60.171.222/32,block,attacker-vps,Used with stolen cloud credentials (LIGHT NODE) | realm 'ARTEX Proxy Access (user: artex)' (Kaopu Cloud HK Limited; Indonesia)
 38.60.194.170/32,block,artex-console,X-Artex-Auth (Kaopu Cloud HK Limited; Malaysia)
@@ -954,6 +967,7 @@ indicator,tier,category,description
 38.76.203.103/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
 38.76.206.61/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 38.76.206.179/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+38.76.213.59/32,block,artex-console,X-Artex-Auth header (Cogent Communications; India)
 38.76.213.81/32,block,artex-console,realm 'ARTEX' (Cogent Communications; LLC)
 38.76.214.13/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 38.76.215.87/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -1019,6 +1033,7 @@ indicator,tier,category,description
 43.108.85.90/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 43.129.177.35/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 43.130.234.196/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+43.133.8.114/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; Japan)
 43.133.26.137/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 43.133.47.87/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 43.133.74.157/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -1026,6 +1041,7 @@ indicator,tier,category,description
 43.133.82.28/32,block,artex-infrastructure,confidence Medium; updated 2026-11-18
 43.133.176.18/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 43.133.180.116/32,block,artex-console,realm 'ARTEX' (Tencent Building; Kejizhongyi Av)
+43.133.226.107/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; South Korea)
 43.133.248.153/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 43.134.7.22/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 43.134.42.247/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -1037,7 +1053,7 @@ indicator,tier,category,description
 43.135.162.149/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 43.138.30.137/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 43.138.147.253/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
-43.139.29.63/32,block,artex-infrastructure,confidence Medium; also VShell; updated 2026-11-26
+43.139.29.63/32,block,artex-infrastructure,confidence Medium; also VShell; updated 2026-11-26 | X-Artex-Auth header + ARTEX console title (Tencent Cloud; China)
 43.139.157.131/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 43.139.167.165/32,block,artex-infrastructure,confidence Medium; updated 2026-11-14
 43.139.176.155/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -1081,6 +1097,7 @@ indicator,tier,category,description
 43.165.128.43/32,block,artex-console,realm 'ARTEX' (Tencent Building; Kejizhongyi Av)
 43.165.133.152/32,block,artex-infrastructure,confidence Medium; updated 2026-11-11
 43.165.167.156/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+43.165.180.227/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; Japan)
 43.165.185.42/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 43.166.239.166/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 43.167.22.112/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -1116,6 +1133,7 @@ indicator,tier,category,description
 43.255.159.82/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 43.255.159.138/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 43.255.159.143/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+44.212.229.197/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.44-212-229-197.sslip.io
 44.255.22.88/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 45.8.112.68/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 45.11.57.79/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -1143,6 +1161,7 @@ indicator,tier,category,description
 45.77.24.71/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 45.77.40.17/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 45.77.252.168/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+45.78.65.30/32,block,artex-console,Server: artex (Cluster Logic Inc; United States)
 45.79.139.120/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 45.82.122.32/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 45.83.85.0/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1171,9 +1190,11 @@ indicator,tier,category,description
 45.156.87.185/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 45.158.22.40/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 45.178.181.89/32,block,artex-infrastructure,confidence Medium; also Hexstrike-AI; updated 2026-11-26
+45.179.88.240/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.45-179-88-240.sslip.io
 45.192.99.236/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 45.192.105.56/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 45.192.107.74/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
+45.192.225.139/32,block,artex-console,realm 'ARTEX' (Antbox Networks Limited; Hong Kong)
 45.194.16.45/32,block,artex-c2,confidence Medium; also MiniPythonConnectBackShell; kill chain C2; updated 2026-11-23
 45.194.16.126/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 45.194.16.146/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -1193,6 +1214,7 @@ indicator,tier,category,description
 45.197.4.138/32,block,artex-console,X-Artex-Proxy (Zillion Network Inc.; United States)
 45.199.130.20/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 45.199.130.22/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+45.199.130.96/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.45.199.130.96.sslip.io
 45.199.130.114/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 45.199.130.232/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 45.199.130.245/32,block,attacker-vps,Stolen credentials + wide probing/spraying (Zillion Network)
@@ -1215,6 +1237,7 @@ indicator,tier,category,description
 45.207.228.79/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 45.207.231.19/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 45.207.231.22/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+46.4.113.253/32,block,artex-console,realm 'ARTEX' (Hetzner Online GmbH; Germany)
 46.19.136.212/32,block,artex-console,realm 'ARTEX Operator Reports'; Server ArtexDash/1.0 Python/3.12.3 (Private Layer INC; Switzerland)
 46.101.19.179/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 46.183.27.170/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -1240,6 +1263,7 @@ indicator,tier,category,description
 47.84.228.237/32,block,artex-console,realm 'ARTEX' (Alibaba Cloud LLC; Singapore)
 47.85.205.57/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 47.86.41.118/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+47.90.203.35/32,block,artex-console,X-Artex-Auth header (Alibaba Cloud LLC; United States)
 47.92.113.185/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 47.93.19.128/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 47.93.209.77/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -1265,6 +1289,7 @@ indicator,tier,category,description
 47.122.120.188/32,block,artex-c2,confidence Medium; also CobaltStrike; VShell; Bottles; kill chain C2; updated 2026-11-26
 47.236.38.40/32,block,artex-console,realm 'ARTEX Gateway' (Alibaba Cloud LLC; Singapore)
 47.236.70.111/32,block,artex-infrastructure,confidence Medium; updated 2026-11-30
+47.236.131.25/32,block,artex-console,realm 'ARTEX' (Alibaba Cloud LLC; Singapore)
 47.237.6.12/32,block,artex-console,realm 'ARTEX Gateway' (Alibaba Cloud LLC; Singapore)
 47.237.9.254/32,block,artex-console,realm 'ARTEX' (Alibaba Cloud LLC; Singapore)
 47.238.250.21/32,block,artex-infrastructure,confidence Medium; updated 2026-11-30
@@ -1280,6 +1305,7 @@ indicator,tier,category,description
 47.253.69.182/32,block,artex-infrastructure,confidence Medium; updated 2026-11-11
 47.253.244.90/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 47.254.1.33/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+47.254.26.145/32,block,artex-console,realm 'ARTEX' (Alibaba Cloud LLC; United States)
 47.254.74.31/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 47.254.78.110/32,block,artex-console,realm 'ARTEX' (Alibaba Cloud LLC; United States)
 47.254.125.123/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -1301,6 +1327,7 @@ indicator,tier,category,description
 51.68.100.122/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 51.77.57.19/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 51.79.89.20/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+51.79.147.92/32,block,artex-console,realm 'ARTEX' (OVH Singapore; Singapore)
 51.81.92.176/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 51.81.211.97/32,block,artex-infrastructure,confidence Medium; updated 2026-11-23
 51.89.40.120/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -1319,6 +1346,7 @@ indicator,tier,category,description
 52.231.26.138/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 52.253.119.229/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 54.39.104.225/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+54.64.87.30/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.54.64.87.30.sslip.io
 54.157.246.25/32,block,artex-console,realm 'ARTEX' (Amazon Technologies Inc.; United States)
 54.158.218.157/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 54.169.128.248/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -1330,6 +1358,7 @@ indicator,tier,category,description
 59.152.125.118/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 60.204.173.235/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 60.204.246.193/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+61.37.18.36/32,monitor,artex-console,X-Artex-Auth header on ISP address (not a hosting provider) (LG DACOM Corporation; South Korea)
 62.50.145.5/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 62.50.145.173/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 62.83.68.223/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1352,6 +1381,7 @@ indicator,tier,category,description
 64.23.160.10/32,block,artex-console,redirect to artex.64-23-160-10.sslip.io (DigitalOcean; LLC)
 64.31.33.58/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 64.44.61.121/32,block,artex-c2,confidence Medium; also VShell; Bottles; kill chain C2; updated 2026-12-01
+64.44.143.2/32,block,artex-console,realm 'ARTEX' (Nexeon Technologies; United States)
 64.44.157.233/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 64.44.158.4/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 64.44.177.120/32,block,artex-infrastructure,confidence Medium; updated 2026-11-12
@@ -1361,6 +1391,7 @@ indicator,tier,category,description
 64.83.11.129/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 64.83.13.247/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 64.83.14.94/32,block,artex-infrastructure,confidence Medium; updated 2026-11-12
+64.83.19.47/32,block,artex-console,realm 'ARTEX' (NetLab Global; United States)
 64.83.19.164/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 64.83.19.217/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 64.83.21.165/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
@@ -1388,6 +1419,7 @@ indicator,tier,category,description
 64.176.62.38/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 64.176.62.117/32,block,artex-console,X-Artex-Auth (The Constant Company; LLC)
 64.176.63.157/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+64.176.215.94/32,block,artex-console,realm 'ARTEX' (The Constant Company; United States)
 64.177.42.200/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 64.177.59.135/32,block,artex-console,realm 'ARTEX private access'; redirect to artex-64-177-59-135.sslip.io (The Constant Company; LLC)
 64.188.17.213/32,block,artex-infrastructure,confidence Medium; updated 2026-11-19
@@ -1420,7 +1452,11 @@ indicator,tier,category,description
 68.64.179.180/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 68.68.250.114/32,block,artex-host,ARTEX operator host
 68.164.4.152/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+68.164.5.89/32,block,artex-console,realm 'ARTEX' (Internet Utilities NA; United States)
+68.164.5.119/32,block,artex-console,realm 'ARTEX' (Internet Utilities NA; United States)
 68.166.169.20/32,block,attacker-vps,Used with stolen cloud credentials (FDCservers)
+68.183.117.152/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.68.183.117.152.sslip.io
+69.8.140.143/32,block,artex-console,X-Artex-Auth header (ByteVirt LLC; United States)
 69.12.78.58/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 69.12.91.69/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 69.48.229.196/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1443,8 +1479,11 @@ indicator,tier,category,description
 77.113.160.39/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 77.216.136.134/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.77.216.136.134.nip.io
 78.17.93.232/32,block,artex-console,realm 'ARTEX Access Restricted' (Rica Web Services; Ireland)
+78.111.102.115/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.78.111.102.115.sslip.io
+78.157.214.70/32,block,artex-console,X-Artex-Token header (NGU003; United Kingdom)
 78.232.58.49/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 79.143.186.94/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+80.78.24.102/32,block,artex-console,realm 'ARTEX' (Materialism s.r.l.; Sweden)
 80.90.189.238/32,block,artex-console,redirect to artex-ex.axiomica.io (lease for Timeweb; Russian Federation)
 80.190.79.155/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 80.225.233.2/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1467,6 +1506,7 @@ indicator,tier,category,description
 82.47.0.117/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 82.47.143.217/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 82.64.4.131/32,monitor,artex-console,realm 'ARTEX Private' (broadband/residential address - monitor only) (Free SAS; France)
+82.148.233.158/32,block,artex-console,realm 'ARTEX' (NetCrafters OU; United Kingdom)
 82.148.239.221/32,block,artex-console,realm 'tre-artex test' (NetCrafters OU; United Kingdom)
 82.148.251.186/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 82.156.18.189/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1478,13 +1518,15 @@ indicator,tier,category,description
 82.156.213.218/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 82.156.236.187/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 82.157.62.86/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+82.157.140.33/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; China)
 82.158.88.233/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 82.158.89.168/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 82.158.89.192/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+82.158.89.214/32,block,artex-console,realm 'ARTEX' (Skyvoro Inc; Spain)
 82.158.89.221/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 82.158.89.227/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 82.158.91.19/32,block,artex-infrastructure,confidence Medium; also Strix; updated 2026-11-25
-82.158.91.92/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+82.158.91.92/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26 | X-Artex-Auth header (Skyvoro Inc; Spain)
 82.158.91.165/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 82.158.192.0/24,block_ranges,artex-console-range,18 live 'ARTEX Gateway' consoles in one /24 (Trunk Networks AS43180)
 82.158.192.21/32,block,artex-console,realm 'ARTEX Gateway' (Trunk Networks LTD; Spain)
@@ -1564,6 +1606,7 @@ indicator,tier,category,description
 91.98.106.33/32,block,artex-console,realm 'ARTEX' (Hetzner Online GmbH; United Arab Emirates)
 91.98.146.154/32,block,artex-console,realm 'ARTEX' (INFRA-AW; United Arab Emirates)
 91.110.232.7/32,block,artex-image-registry,registry hosts ARTEX builds: ruoji6/artex autumn27/scopesentry the0n3/rce-labs (Globaldata Investments INC; United Kingdom)
+91.124.130.10/32,block,artex-operator-service,SMTP banner 'artex-catcher' (ARTEX callback mail catcher) + ARTEX console title (Virtarix (FZC); United States)
 91.211.202.161/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 91.219.62.84/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 91.224.92.84/32,block,artex-infrastructure,confidence High; updated 2026-11-29
@@ -1571,6 +1614,7 @@ indicator,tier,category,description
 91.224.92.103/32,block,artex-infrastructure,confidence High; updated 2026-11-26
 91.229.78.35/32,block,artex-console,realm 'ARTEX' (Zemlyaniy Dmitro Leonidovich; Ukraine)
 92.63.180.17/32,block,artex-console,realm 'ARTEX Restricted' (Swift Server Tech Limited; Thailand)
+92.63.180.97/32,block,artex-console,realm 'ARTEX' (Swift Server Tech Limited; Thailand)
 92.255.57.2/32,block,artex-infrastructure,confidence Medium; updated 2026-11-22
 92.255.57.3/32,block,artex-infrastructure,confidence Medium; updated 2026-11-22
 92.255.57.4/32,block,artex-infrastructure,confidence Medium; updated 2026-11-22
@@ -1805,6 +1849,7 @@ indicator,tier,category,description
 92.255.57.252/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 92.255.57.253/32,block,artex-infrastructure,confidence Medium; updated 2026-11-23
 92.255.57.254/32,block,artex-infrastructure,confidence Medium; updated 2026-11-23
+93.127.160.246/32,block,artex-operator-service,SMTP banner 'artex-mx' (operator mail server) (Virtarix (FZC); Germany)
 93.152.214.96/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 93.152.214.134/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 93.152.214.168/32,block,artex-console,realm 'ARTEX Admin' (MillenialHost Limited; United States)
@@ -1818,6 +1863,7 @@ indicator,tier,category,description
 94.103.173.210/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 94.154.32.171/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 94.183.234.112/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+94.198.190.22/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.94-198-190-22.sslip.io
 95.85.237.156/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 95.85.238.206/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 95.111.247.22/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.95-111-247-22.sslip.io
@@ -1825,6 +1871,7 @@ indicator,tier,category,description
 95.179.236.255/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 96.9.228.52/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 96.44.159.220/32,block,artex-console,realm 'ARTEX' (HostPapa; United States)
+96.44.159.225/32,block,artex-console,realm 'ARTEX' (HostPapa; United States)
 96.44.168.70/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 96.126.130.39/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 96.126.176.37/32,block,artex-console,X-Artex-Auth (Internet Utilities NA LLC; United States)
@@ -1846,6 +1893,7 @@ indicator,tier,category,description
 101.36.109.248/32,block,artex-console,realm 'ARTEX' (UCLOUD INFORMATION TECHNOLOGY (H); Hong Kong)
 101.37.71.175/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 101.42.4.91/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
+101.42.7.254/32,block,artex-console,X-Artex-Auth header (Tencent Cloud; China)
 101.42.15.53/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 101.43.41.16/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 101.43.61.123/32,block,artex-console,realm 'ARTEX-TEST' (Tencent Cloud Computing (Beijing))
@@ -1913,7 +1961,7 @@ indicator,tier,category,description
 103.48.132.28/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 103.48.132.29/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 103.48.132.30/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
-103.75.118.140/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+103.75.118.140/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26 | realm 'ARTEX' + ARTEX console title (Oneprovider.com; Japan)
 103.79.78.6/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 103.85.224.113/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 103.85.227.151/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1941,6 +1989,7 @@ indicator,tier,category,description
 103.139.48.218/32,block,artex-infrastructure,confidence Medium; updated 2026-11-19
 103.141.225.232/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 103.142.140.158/32,monitor,scanner,Campaign 2 (deepfake KYC bypass)
+103.149.183.183/32,block,artex-console,X-Artex-Auth header (Dalian Yichuan Industrial; Hong Kong)
 103.151.40.79/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 103.171.34.143/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 103.171.34.251/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1952,7 +2001,9 @@ indicator,tier,category,description
 103.194.104.236/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 103.194.104.237/32,block,artex-infrastructure,confidence High; updated 2026-11-29
 103.212.187.190/32,block,artex-c2,confidence Medium; also VShell; Bottles; kill chain C2; updated 2026-11-28
+103.212.187.220/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.103.212.187.220.sslip.io
 103.213.248.181/32,block,artex-console,realm 'ARTEX Gateway' (host page) (QY (JAPAN) LTD; Japan)
+103.213.248.232/32,block,artex-console,realm 'ARTEX' (QY (JAPAN) LTD; Japan)
 103.214.172.39/32,block,artex-console,realm 'ARTEX' (Hong Kong YunLiFang Co.; Limited)
 103.214.175.226/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 103.230.14.10/32,block,artex-console,X-Artex-Auth (135-0061 Tokyo; Koto; 6 Chome 2; Japan)
@@ -1964,6 +2015,7 @@ indicator,tier,category,description
 103.236.72.168/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 103.236.80.53/32,block,artex-console,redirect to artex-cn.otoken.pro (Sichuan Xiaoteyun Technology Co.)
 103.236.94.240/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
+103.240.196.77/32,block,artex-console,realm 'ARTEX' (VH Global Limited; Singapore)
 103.240.198.181/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 103.242.2.204/32,block,artex-operator-service,ESMTP artex-rcpt-relay 1.0.0; Server artex-fixture/1 Python/3.10.12 (Rainbow network limited; Hong Kong)
 103.242.3.46/32,block,artex-console,X-Artex-Marker (Rainbow network limited; Hong Kong)
@@ -1978,7 +2030,9 @@ indicator,tier,category,description
 104.168.91.152/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 104.168.105.221/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 104.168.112.237/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+104.168.114.160/32,block,artex-image-registry,Docker registry hosting ARTEX builds: ruoji6/artex ruoji6/artex-gateway ruoji6/artex-sandbox (HostPapa; United States)
 104.192.80.25/32,block,artex-console,realm 'artex' (Dignitas Technology Inc; United States)
+104.194.11.192/32,block,artex-console,realm 'ARTEX' (ReliableSite.Net LLC; United States)
 104.194.150.21/32,block,attacker-vps,ARTEX node observed by Wiz
 104.207.150.173/32,block,artex-host,ARTEX operator host (Vultr) | confidence Medium; updated 2026-12-01
 104.208.119.253/32,block,artex-infrastructure,confidence Medium; updated 2026-11-18
@@ -1996,6 +2050,7 @@ indicator,tier,category,description
 104.250.149.212/32,block,artex-host,ARTEX MX rebrand host
 104.250.149.213/32,block,artex-host,ARTEX MX rebrand host
 104.251.181.197/32,block,artex-console,realm 'ARTEX alertas' (SKN Subnet Telecom Ltd; United States)
+106.12.79.32/32,block,artex-console,realm 'ARTEX' (Beijing Baidu Netcom; China)
 106.12.146.147/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 106.13.7.173/32,block,artex-infrastructure,confidence Medium; updated 2026-11-23
 106.13.28.176/32,block,artex-console,X-Artex-Auth (Beijing Baidu Netcom Science and)
@@ -2013,6 +2068,8 @@ indicator,tier,category,description
 106.55.23.149/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 106.55.34.199/32,block,artex-c2,confidence High; also CobaltStrike; kill chain C2; updated 2026-12-01
 106.55.60.151/32,block,artex-c2,confidence Medium; also ReverseShell; kill chain C2; updated 2026-11-25
+106.55.249.127/32,block,artex-console,X-Artex-Auth header (Tencent Cloud; China)
+106.75.249.26/32,block,artex-console,X-Artex-Auth header (Shanghai UCloud; China)
 107.149.88.73/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 107.149.90.0/24,block_ranges,artex-console-range,C2 certificate-bound PEG cluster (AS54600)
 107.149.90.16/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -2061,12 +2118,14 @@ indicator,tier,category,description
 108.165.23.61/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 108.165.147.226/32,block,artex-infrastructure,confidence High; also VShell; updated 2026-11-25
 108.165.177.205/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+108.171.195.163/32,block,artex-console,X-Artex-Auth header (WebNX; Inc.; United States)
 108.175.214.174/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 108.186.112.75/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 108.186.180.214/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 108.186.221.98/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 108.186.222.188/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 108.186.246.124/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
+108.187.0.17/32,block,artex-console,realm 'ARTEX' (SpeedVM Network Group; United States)
 108.187.14.219/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 108.187.14.224/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 108.187.14.249/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
@@ -2085,6 +2144,7 @@ indicator,tier,category,description
 111.68.4.13/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 111.68.15.53/32,block,artex-console,Server ARTEX-FileServer (Netsec; Hong Kong)
 111.92.240.123/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+111.92.242.133/32,block,artex-console,X-Artex-Auth header (Vapeline Technology; Hong Kong)
 111.170.148.177/32,block,artex-c2,confidence Medium; also CobaltStrike; Bottles; kill chain C2; updated 2026-11-29
 111.223.247.165/32,block,attacker-vps,Used with stolen cloud credentials (BGP Network)
 111.223.247.202/32,block,attacker-vps,Stolen credentials + wide probing/spraying (BGP Network)
@@ -2111,9 +2171,11 @@ indicator,tier,category,description
 114.66.23.31/32,block,artex-infrastructure,confidence High; updated 2026-11-29
 114.66.23.95/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 114.66.41.129/32,block,artex-console,X-Artex-Auth (Beijing Yunlin Network Technolog; China)
+114.66.62.232/32,block,artex-console,X-Artex-Auth header (Beijing Yunlin Network; China)
 114.132.173.37/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 114.132.204.165/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 114.132.225.190/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+114.132.246.97/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; China)
 114.134.184.247/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 114.134.185.125/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 115.28.131.73/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
@@ -2123,6 +2185,7 @@ indicator,tier,category,description
 115.159.72.181/32,block,artex-infrastructure,confidence High; updated 2026-11-28
 115.159.75.203/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 115.159.212.22/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+115.159.220.145/32,block,artex-console,X-Artex-Auth header (Tencent Cloud; China)
 115.159.224.221/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 115.191.40.71/32,block,artex-infrastructure,confidence Medium; updated 2026-11-13
 116.62.212.85/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -2167,6 +2230,7 @@ indicator,tier,category,description
 118.195.185.230/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 118.195.213.87/32,block,artex-infrastructure,confidence Medium; updated 2026-11-23
 119.27.185.234/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
+119.28.156.215/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; South Korea)
 119.28.158.83/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 119.42.146.174/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 119.45.10.40/32,block,artex-c2,confidence Medium; also Bottles; VShell; kill chain C2; updated 2026-11-30
@@ -2192,6 +2256,7 @@ indicator,tier,category,description
 121.127.34.153/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 121.127.254.25/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 121.167.120.44/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+122.10.17.67/32,block,artex-console,Server: artex (HongKong Service; Hong Kong)
 122.10.52.27/32,block,artex-c2,confidence Medium; also Bottles; VShell; kill chain C2; updated 2026-12-01
 122.10.68.213/32,block,artex-c2,confidence High; also ChangemeRAT; kill chain C2; updated 2026-11-28
 122.10.68.238/32,block,artex-infrastructure,confidence High; updated 2026-11-29
@@ -2267,6 +2332,7 @@ indicator,tier,category,description
 124.243.189.69/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29 | realm 'ARTEX Gateway' (Huawei-Cloud-SG; Singapore)
 125.103.213.41/32,monitor,scanner,Campaign 2 (deepfake KYC bypass)
 125.208.16.68/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
+128.1.38.122/32,block,artex-console,realm 'ARTEX' (UCLOUD; Singapore)
 128.242.115.131/32,monitor,scanner,Campaign 1 (AI API key theft)
 129.80.215.35/32,monitor,cloud-shared,Stolen credentials (Oracle Cloud - reassignment likely)
 129.121.62.230/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -2276,6 +2342,7 @@ indicator,tier,category,description
 129.153.102.196/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 129.204.18.247/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 129.204.49.146/32,block,artex-infrastructure,confidence Medium; updated 2026-11-12
+129.204.149.220/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; China)
 129.211.9.229/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 129.212.176.39/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 129.225.118.96/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
@@ -2291,6 +2358,8 @@ indicator,tier,category,description
 130.94.24.38/32,block,artex-console,realm 'ARTEX' (LIGHT NODE LIMITED; United States)
 130.94.29.151/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 130.94.29.226/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+130.94.30.171/32,block,artex-console,realm 'ARTEX' (LIGHT NODE LIMITED; United States)
+130.94.31.61/32,block,artex-console,realm 'ARTEX' (LIGHT NODE LIMITED; United States)
 130.94.31.86/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 130.94.32.239/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 130.94.34.185/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -2298,6 +2367,7 @@ indicator,tier,category,description
 130.94.42.120/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 130.94.47.28/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 130.94.65.159/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+130.94.67.72/32,block,artex-console,realm 'ARTEX' (LIGHT NODE LIMITED; United States)
 130.94.67.207/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 130.94.94.47/32,block,artex-console,realm 'ARTEX' (LIGHT NODE LIMITED; United States)
 130.94.95.24/32,block,artex-console,realm 'ARTEX' (LIGHT NODE LIMITED; United States)
@@ -2307,6 +2377,8 @@ indicator,tier,category,description
 130.94.108.151/32,block,attacker-vps,Stolen credentials + wide probing/spraying (LIGHT NODE) | confidence Medium; updated 2026-11-26
 130.94.109.218/32,block,attacker-vps,Used with stolen cloud credentials (LIGHT NODE)
 130.94.112.225/32,block,artex-console,realm 'ARTEX' (LIGHT NODE LIMITED; United States)
+130.94.125.44/32,block,artex-console,X-Artex-Auth header (LIGHT NODE LIMITED; United States)
+130.210.49.111/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.130.210.49.111.sslip.io
 131.186.24.57/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 132.243.238.34/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 134.122.134.69/32,block,artex-console,X-Artex-Auth (CTG Server Ltd.; Hong Kong)
@@ -2319,6 +2391,7 @@ indicator,tier,category,description
 134.122.154.82/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 134.122.154.156/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 134.122.154.166/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+134.122.155.170/32,block,artex-console,realm 'ARTEX' (CTG Server Ltd.; Hong Kong)
 134.122.163.240/32,block,attacker-vps,Used with stolen cloud credentials (CTG Server)
 134.122.169.14/32,block,artex-console,Server artex-oob/1.0 Python/3.6.8 (CTG Server Ltd.; Hong Kong)
 134.122.169.32/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -2345,6 +2418,7 @@ indicator,tier,category,description
 134.185.84.55/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 134.185.85.12/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 134.222.209.136/32,block,attacker-vps,Used with stolen cloud credentials (EGIHosting)
+135.148.225.249/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.135-148-225-249.sslip.io
 136.0.213.45/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 136.65.10.92/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 136.80.143.213/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -2359,11 +2433,14 @@ indicator,tier,category,description
 137.220.145.62/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 137.220.152.69/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 137.220.152.70/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+137.220.181.148/32,block,artex-console,realm 'ARTEX' (CTG Server Ltd.; Japan)
 137.220.181.189/32,block,artex-console,realm 'ARTEX' (CTG Server Ltd.; Japan)
 137.220.202.200/32,block,attacker-vps,Used with stolen cloud credentials (CTG Server)
 137.220.205.17/32,block,artex-console,X-Artex-Auth (CTG Server Ltd.; Hong Kong)
 137.220.205.114/32,block,artex-console,X-Artex-Auth (CTG Server Ltd.; Hong Kong)
 137.220.221.190/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+137.220.225.57/32,block,artex-console,X-Artex-Auth header (CTG Server Ltd.; Japan)
+137.220.225.63/32,block,artex-console,X-Artex-Auth header (CTG Server Ltd.; Japan)
 138.2.16.55/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 138.2.70.5/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 138.2.76.63/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
@@ -2380,6 +2457,7 @@ indicator,tier,category,description
 139.84.171.46/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 139.84.205.76/32,block,artex-infrastructure,confidence Medium; updated 2026-11-21
 139.84.215.68/32,block,artex-infrastructure,confidence Medium; updated 2026-11-30
+139.99.47.220/32,block,artex-console,realm 'ARTEX' (OVH Singapore; Singapore)
 139.159.243.20/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 139.162.40.118/32,block,artex-console,realm 'ARTEX' (Linode; LLC)
 139.162.40.209/32,block,artex-console,X-Artex-Auth (Linode; LLC)
@@ -2409,11 +2487,13 @@ indicator,tier,category,description
 141.147.178.203/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 141.147.184.39/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 141.227.133.9/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+142.11.208.249/32,block,artex-console,X-Artex-Auth header (HostPapa; United States)
 142.11.225.6/32,block,artex-console,realm 'ARTEX' (HostPapa; United States)
 142.86.89.21/32,monitor,cloud-shared,Stolen credentials (Tencent Cloud - reassignment likely)
 142.86.98.194/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 142.91.98.114/32,block,artex-infrastructure,confidence Medium; updated 2026-11-16
 142.91.108.198/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+142.93.201.68/32,block,artex-console,realm 'ARTEX' (DigitalOcean; LLC; United States)
 142.248.83.240/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 142.248.139.61/32,block,artex-infrastructure,confidence High; updated 2026-11-29
 143.92.37.131/32,block,attacker-vps,Used with stolen cloud credentials (CTG Server)
@@ -2421,9 +2501,11 @@ indicator,tier,category,description
 143.109.37.51/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 143.198.190.82/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.143.198.190.82.sslip.io
 143.198.196.143/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+143.246.202.185/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.143-246-202-185.sslip.io
 144.31.4.135/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 144.31.7.211/32,block,artex-console,realm 'ARTEX Console' (H2NEXUS CLOUD SERVICES FZCO; United States)
 144.34.153.31/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+144.79.173.152/32,block,artex-console,realm 'ARTEX' (Vietnam Internet Network; Australia)
 144.91.71.163/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 144.91.82.49/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 144.91.91.205/32,block,artex-infrastructure,confidence Medium; updated 2026-11-18
@@ -2476,12 +2558,14 @@ indicator,tier,category,description
 149.118.53.105/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 149.118.55.99/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 149.202.64.73/32,block,artex-console,realm 'ARTEX' (OVH SAS; France)
+149.245.192.109/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.149.245.192.109.sslip.io
 149.255.35.138/32,block,attacker-vps,Used with stolen cloud credentials (Hivelocity)
 150.5.140.203/32,block,artex-console,realm 'ARTEX Restricted' (BYTEPLUS; Hong Kong)
 150.109.255.158/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 150.136.38.110/32,monitor,cloud-shared,Campaign 1 (AI API key theft) - Oracle Cloud
 150.158.46.75/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 150.158.102.111/32,block,artex-c2,confidence Medium; also CobaltStrike; Bottles; VShell; kill chain C2; updated 2026-11-27
+150.158.140.31/32,block,artex-console,realm 'ARTEX' (Tencent Cloud; China)
 151.80.192.71/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 151.241.99.88/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 151.243.236.226/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -2641,6 +2725,7 @@ indicator,tier,category,description
 154.64.249.129/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 154.64.252.77/32,monitor,scanner,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
 154.81.37.136/32,block,payload-host,Serves server.ps1
+154.81.136.124/32,block,artex-console,X-Artex-Auth header (Zillion Network Inc.; United States)
 154.86.0.28/32,block,attacker-vps,Used with stolen cloud credentials (LightLayer)
 154.88.65.153/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 154.88.65.192/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -2676,6 +2761,7 @@ indicator,tier,category,description
 154.219.118.196/32,block,artex-console,X-Artex-Auth (cognetcloud INC; Hong Kong)
 154.219.125.87/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 154.219.125.94/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+154.219.126.111/32,block,artex-console,X-Artex-Auth header (Zenixcloud; United States)
 154.222.19.73/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 154.222.21.92/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 154.222.21.116/32,block,artex-infrastructure,confidence Medium; updated 2026-11-21
@@ -3009,8 +3095,10 @@ indicator,tier,category,description
 162.251.248.190/32,block,attacker-vps,Used with stolen cloud credentials
 163.7.4.61/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 163.7.14.164/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
+163.52.128.74/32,block,artex-console,realm 'ARTEX' (Web Horizon Technologies; Australia)
 163.52.135.48/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 163.128.141.86/32,block,artex-infrastructure,confidence Medium; updated 2026-11-22
+164.92.126.56/32,block,artex-console,redirect to artex.164-92-126-56.sslip.io (DigitalOcean; LLC; United States)
 164.152.166.75/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 164.152.167.161/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 165.154.227.78/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -3025,6 +3113,7 @@ indicator,tier,category,description
 166.0.25.106/32,block,payload-host,Serves filemanager.asp
 166.0.27.228/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 166.1.61.46/32,block,artex-infrastructure,confidence Medium; updated 2026-11-20
+166.88.7.215/32,block,artex-console,realm 'ARTEX' (Evoxt.com; Malaysia)
 166.88.26.167/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 166.88.26.173/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 166.88.26.192/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
@@ -3044,11 +3133,13 @@ indicator,tier,category,description
 167.254.242.38/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 168.93.199.71/32,block,artex-console,realm 'ARTEX Access' (Internet Utilities NA LLC; United States)
 168.93.199.89/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
+168.93.199.130/32,block,artex-console,X-Artex-Auth header (Internet Utilities NA; United States)
 168.93.199.186/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 168.93.199.230/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 168.110.13.57/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 168.110.28.179/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 168.110.43.29/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+168.110.206.41/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.168-110-206-41.sslip.io
 168.110.211.241/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 168.138.176.205/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 168.143.104.44/32,monitor,cloud-shared,Stolen credentials (NTT)
@@ -3056,6 +3147,7 @@ indicator,tier,category,description
 169.58.54.71/32,block,artex-infrastructure,confidence Medium; updated 2026-11-12
 169.58.75.249/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 169.58.115.94/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+169.58.238.15/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.169.58.238.15.nip.io
 169.58.251.123/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 170.9.6.105/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 170.9.8.186/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -3080,10 +3172,13 @@ indicator,tier,category,description
 172.86.82.178/32,block,attacker-vps,Used with stolen cloud credentials (RouterHosting)
 172.86.82.179/32,block,attacker-vps,Used with stolen cloud credentials (RouterHosting)
 172.93.194.36/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+172.93.221.115/32,block,artex-console,realm 'ARTEX' (365 Group LLC; Japan)
 172.104.102.4/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 172.105.80.221/32,block,artex-infrastructure,confidence High; updated 2026-11-28
 172.203.32.240/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+172.235.61.145/32,block,artex-console,X-Artex-Auth header (Linode; United States)
 172.239.66.137/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+172.239.96.65/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.172-239-96-65.sslip.io
 172.245.168.163/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 172.245.168.200/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 172.245.210.37/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -3091,7 +3186,9 @@ indicator,tier,category,description
 173.0.3.0/24,block_ranges,artex-console-range,QuickMeg fleet (shared SSH host keys)
 173.208.165.253/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 173.212.213.105/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+173.212.225.215/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.173.212.225.215.sslip.io
 173.212.233.86/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+173.214.161.109/32,block,artex-console,realm 'ARTEX' (Interserver; Inc; United States)
 173.231.196.34/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 173.249.7.82/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 173.249.200.192/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -3120,6 +3217,7 @@ indicator,tier,category,description
 178.105.25.211/32,block,artex-console,realm 'ARTEX' (INFRA-AW; United Kingdom)
 178.107.169.25/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 178.107.169.51/32,block,artex-infrastructure,confidence High; updated 2026-11-28
+178.236.255.214/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.178-236-255-214.nip.io
 179.43.138.204/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 179.199.199.61/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 180.178.33.162/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -3145,7 +3243,11 @@ indicator,tier,category,description
 180.178.58.158/32,block,artex-infrastructure,confidence Medium; updated 2026-11-22 | X-Artex-Auth (NETSEC; United States)
 180.184.58.117/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 181.41.194.136/32,block,payload-host,Open directory (:8081) - HTA droppers / batch loaders / wpad.dat / MITM root CA key
+182.16.14.114/32,block,artex-console,realm 'ARTEX' (Netsec Limited; Hong Kong)
 182.16.14.115/32,block,artex-console,realm 'ARTEX Restricted' (Netsec Limited; Hong Kong)
+182.16.14.116/32,block,artex-console,realm 'ARTEX' (Netsec Limited; Hong Kong)
+182.16.14.117/32,block,artex-console,realm 'ARTEX' (Netsec Limited; Hong Kong)
+182.16.14.118/32,block,artex-console,realm 'ARTEX' (Netsec Limited; Hong Kong)
 182.16.61.90/32,block,artex-infrastructure,confidence High; updated 2026-12-01
 182.16.61.91/32,block,artex-infrastructure,confidence High; updated 2026-11-28
 182.16.61.92/32,block,artex-infrastructure,confidence High; updated 2026-12-01
@@ -3157,12 +3259,21 @@ indicator,tier,category,description
 182.16.69.133/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 182.16.69.134/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 182.16.76.5/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+182.16.98.82/32,block,artex-console,X-Artex-Auth header (Netsec Limited; Hong Kong)
+182.16.98.83/32,block,artex-console,X-Artex-Auth header on 8787 (Netsec Limited; Hong Kong)
+182.16.98.85/32,block,artex-console,X-Artex-Auth header (Netsec Limited; Hong Kong)
+182.16.98.87/32,block,artex-console,X-Artex-Auth header (Netsec Limited; Hong Kong)
 182.16.98.88/32,block,artex-console,X-Artex-Auth (Netsec Limited; Hong Kong)
+182.16.98.89/32,block,artex-console,X-Artex-Auth header (Netsec Limited; Hong Kong)
 182.16.98.91/32,block,artex-console,X-Artex-Auth (Netsec Limited; Hong Kong)
+182.16.98.92/32,block,artex-console,X-Artex-Auth header (Netsec Limited; Hong Kong)
+182.16.98.93/32,block,artex-console,X-Artex-Auth header (Netsec Limited; Hong Kong)
+182.16.98.94/32,block,artex-console,X-Artex-Auth header (Netsec Limited; Hong Kong)
 182.92.80.241/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 182.92.185.200/32,block,artex-console,realm 'ARTEX access' (Aliyun Computing Co.; LTD)
 182.136.87.179/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 182.160.55.67/32,block,artex-console,realm 'ARTEX Gateway' (Huawei Cloud Indonesia POP; Indonesia)
+182.160.55.156/32,block,artex-console,realm 'ARTEX' (Huawei Cloud Indonesia; Indonesia)
 182.214.108.179/32,block,artex-infrastructure,confidence High; updated 2026-12-01
 182.255.44.70/32,block,artex-infrastructure,confidence High; updated 2026-11-29
 182.255.81.62/32,block,artex-infrastructure,confidence Medium; updated 2026-11-18
@@ -3179,6 +3290,7 @@ indicator,tier,category,description
 185.94.230.131/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 185.106.93.76/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 185.119.19.187/32,block,artex-infrastructure,confidence High; updated 2026-11-26
+185.130.227.10/32,block,artex-console,realm 'ARTEX' (HOSTKEY B.V.; Netherlands)
 185.139.214.156/32,block,artex-infrastructure,confidence Medium; updated 2026-11-23
 185.141.24.74/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
 185.143.228.53/32,block,artex-console,realm 'ARTEX Console' (Virtarix (FZC); United States)
@@ -3231,8 +3343,11 @@ indicator,tier,category,description
 187.53.82.16/32,block,artex-console,realm 'ARTEX - Restricted' (CTCSCI TECH LIMITED; Brazil)
 187.53.107.150/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.187-53-107-150.sslip.io
 187.54.52.214/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+187.77.114.229/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.187-77-114-229.sslip.io
 187.77.250.192/32,block,attacker-vps,Used with stolen cloud credentials (Hostinger)
+188.166.78.114/32,block,artex-operator-service,exposed host info nodename artex-worker-3 (ARTEX worker node) (DigitalOcean; LLC; Netherlands)
 188.166.167.157/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+188.190.13.217/32,block,artex-console,realm 'ARTEX' (EDIS GmbH; Moldova)
 188.214.129.32/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 188.239.20.241/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 189.1.226.189/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -3268,6 +3383,7 @@ indicator,tier,category,description
 192.3.180.150/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 192.3.250.135/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 192.25.102.243/32,block,artex-console,realm 'ARTEX' (Internet Utilities NA LLC; United States)
+192.25.102.244/32,block,artex-console,realm 'ARTEX' (Internet Utilities NA; United States)
 192.74.254.37/32,block,artex-operator-service,ARTEX-C2 listener up (PEG TECH INC; United States)
 192.124.189.214/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 192.140.181.134/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3298,6 +3414,7 @@ indicator,tier,category,description
 192.238.244.213/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 192.238.245.64/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 192.238.245.116/32,block,artex-host,ARTEX (8787) + Sub2API (8080) + New API LLM proxy (80) - SpeedVM AS138995
+192.238.245.122/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.192-238-245-122.nip.io
 192.238.246.157/32,block,artex-host,ARTEX operator host
 192.238.253.25/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 192.238.253.30/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -3320,6 +3437,7 @@ indicator,tier,category,description
 192.255.175.231/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 192.255.178.137/32,block,artex-infrastructure,confidence Medium; updated 2026-11-11
 192.255.193.60/32,block,artex-infrastructure,confidence Medium; updated 2026-11-21
+192.255.228.94/32,block,artex-console,X-Artex-Auth header (RackNerd LLC; United States)
 192.255.246.220/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 192.255.249.243/32,block,artex-infrastructure,confidence Medium; updated 2026-11-23
 193.25.217.8/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3333,6 +3451,7 @@ indicator,tier,category,description
 193.160.32.138/32,block,artex-c2,confidence Medium; also CobaltStrike; VShell; Bottles; kill chain C2; updated 2026-11-28
 193.233.136.70/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 194.14.217.65/32,block,artex-console,realm 'ARTEX Restricted' (EDIS GmbH; Romania)
+194.34.254.31/32,block,artex-console,X-Artex-Auth header (MillenialHost Limited; Hong Kong)
 194.35.226.128/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 194.59.30.231/32,block,attacker-vps,Used with stolen cloud credentials
 194.163.170.136/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3352,9 +3471,11 @@ indicator,tier,category,description
 195.177.94.59/32,block,artex-console,realm 'ARTEX' (Pitline Ltd; France)
 195.178.110.193/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 195.178.110.200/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+198.12.72.89/32,block,artex-console,X-Artex-Auth header (RackNerd LLC; United States)
 198.12.108.215/32,block,artex-infrastructure,confidence Medium; updated 2026-11-21
 198.23.169.152/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 198.44.51.43/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+198.44.116.184/32,block,artex-console,X-Artex-Auth header (HostPapa; United States)
 198.44.181.140/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 198.44.182.145/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 198.46.149.104/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -3389,6 +3510,7 @@ indicator,tier,category,description
 200.222.234.88/32,block,artex-console,realm 'ARTEX' (HONG KONG COMMUNICATIONS INTERNA; Brazil)
 202.60.232.22/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 202.61.84.142/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+202.61.157.160/32,block,artex-console,X-Artex-Auth header (CTG Server Ltd.; Japan)
 202.61.160.144/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 202.61.160.178/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 202.61.160.179/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3424,6 +3546,7 @@ indicator,tier,category,description
 204.44.67.148/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 204.44.74.44/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 204.77.130.34/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
+204.115.202.23/32,block,artex-console,X-Artex-Auth header (AROSSCLOUD INC.; United States)
 204.194.48.4/32,block,artex-infrastructure,confidence Medium; updated 2026-11-21
 204.194.48.88/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
 204.194.48.250/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3441,6 +3564,7 @@ indicator,tier,category,description
 206.119.178.109/32,block,artex-console,X-Artex-Auth (Cogent Communications; LLC)
 206.187.193.83/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 206.187.196.174/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+206.187.198.98/32,block,artex-console,IP behind CrowdStrike-listed ARTEX host artex.206.187.198.98.sslip.io
 206.187.201.19/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 206.187.202.25/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 206.187.213.145/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -3453,6 +3577,7 @@ indicator,tier,category,description
 206.187.222.253/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 206.189.227.150/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 206.237.3.252/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+206.238.123.236/32,block,artex-console,realm 'ARTEX' (Cogent Communications; Singapore)
 206.245.153.143/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 207.5.195.93/32,block,attacker-vps,ARTEX operator infrastructure
 207.56.11.102/32,block,artex-console,realm 'ARTEX Restricted' (NTT America; Inc.)
@@ -3480,9 +3605,14 @@ indicator,tier,category,description
 209.50.245.23/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 209.50.245.242/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 209.74.85.120/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
+209.90.225.35/32,block,artex-console,X-Artex-Auth header (Wowrack.com; United States)
+209.90.225.36/32,block,artex-console,X-Artex-Auth header (Wowrack.com; United States)
+209.90.225.37/32,block,artex-console,X-Artex-Auth header (Wowrack.com; United States)
 209.99.188.105/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 209.99.189.122/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 209.99.191.42/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+209.99.191.170/32,block,artex-console,realm 'ARTEX' (SKN Subnet & Telecom; United States)
+209.127.114.107/32,block,artex-console,realm 'ARTEX' (B2 Net Solutions Inc.; United States)
 209.146.113.11/32,block,artex-infrastructure,confidence Medium; updated 2026-11-12
 209.209.85.38/32,monitor,proxy,Proxy (South Korea finance campaign) - alert do not auto-block
 210.16.166.153/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -3490,6 +3620,7 @@ indicator,tier,category,description
 210.16.177.135/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 210.56.49.222/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 210.126.232.110/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+211.101.234.168/32,block,artex-console,realm 'ARTEX' (China Internet Network; China)
 211.154.22.69/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
 212.17.238.218/32,block,artex-console,realm 'ARTEX' (YUNYOO LTD; Germany)
 212.17.239.155/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -3501,9 +3632,12 @@ indicator,tier,category,description
 212.227.88.32/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 212.232.23.73/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 213.35.127.65/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+213.111.155.174/32,block,artex-console,realm 'ARTEX' (Sollutium-NL; Ukraine)
 213.136.79.115/32,block,artex-c2,confidence Medium; also ReverseShell; kill chain C2; updated 2026-11-26
+213.170.133.68/32,block,artex-console,X-Artex-Auth header (Greencloud LLC; Netherlands)
 213.218.160.56/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 216.23.81.132/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+216.23.121.228/32,block,artex-console,X-Artex-Auth header (ZOUTER LIMITED; United States)
 216.23.122.187/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 216.36.83.251/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 216.108.231.57/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
@@ -3514,6 +3648,7 @@ indicator,tier,category,description
 216.236.33.88/32,block,artex-console,realm 'ARTEX' (Eons Data Communications Limited; United States)
 216.236.33.89/32,block,artex-console,realm 'ARTEX' (Eons Data Communications Limited; United States)
 216.236.63.229/32,block,artex-infrastructure,confidence Medium; updated 2026-11-19
+216.250.252.200/32,block,artex-console,realm 'ARTEX' (Majestic Hosting Solutions; United States)
 216.250.255.9/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 217.60.194.113/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 217.60.196.160/32,block,artex-console,realm 'ARTEX' (Gold IP L.L.C-FZ administers the)
