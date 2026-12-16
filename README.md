@@ -2,7 +2,7 @@
 
 Block and detect **ARTEX**, the open-source AI "autonomous pentest" framework that criminal and state-aligned groups now use to break into companies (FBI FLASH-20261113-001). This repo turns CrowdStrike Falcon Intelligence's ARTEX indicators, every public ARTEX indicator, and our own internet scan into files you can load straight into the security tools you already have.
 
-Maintained by **Defensive Networks**. Last update: **2026-12-15**.
+Maintained by **Defensive Networks**. Last update: **2026-12-16**.
 
 ## Start here: pick your tool
 
@@ -27,9 +27,9 @@ Each folder has a README with click-by-click steps.
 
 | Tier | Meaning | What to do | Count |
 |---|---|---|---|
-| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan or named by CrowdStrike, the FBI, Microsoft, Wiz, and others | Block | 3,725 IPs, 1,001 domains, 15 URLs, 14 file hashes |
+| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan or named by CrowdStrike, the FBI, Microsoft, Wiz, and others | Block | 3,742 IPs, 944 domains, 15 URLs, 14 file hashes |
 | **block_ranges** | /24 network ranges packed with ARTEX consoles | Block on WAF; review before blocking outbound | 19 ranges |
-| **monitor** | Shared addresses (VPN exits, proxies, big-cloud IPs, Cloudflare WARP) and low-confidence ARTEX hostnames | Log or alert only. **Never block** | 56 IPs/ranges, 122 domains |
+| **monitor** | Shared addresses (VPN exits, proxies, big-cloud IPs, Cloudflare WARP) and low-confidence ARTEX hostnames | Log or alert only. **Never block** | 56 IPs/ranges, 198 domains |
 | **compromised** | **Victim hosts, high risk.** Third-party servers ARTEX broke into or backdoored (we found ARTEX-pushed images, accounts, or write-probes on them). They may now be attacker-controlled | Alert on any traffic to or from them. Block if you have no business need to reach them | 527 IPs |
 
 Beyond IPs, domains, and hashes, the repo also covers ARTEX tool user-agents, webshell headers, probe URLs, TLS (JA4) fingerprints, backdoored Docker images, and the files and accounts ARTEX leaves behind. Those are in the WAF rules, SIEM queries, Sigma rules, and [`hunting/`](hunting/README.md).
@@ -89,6 +89,10 @@ Add `--dry-run` to preview. Optional rules need `--include-optional` plus `--ent
 ```bash
 python3 scripts/build.py   # regenerates every folder from sources/ and fails on any bad or unsafe indicator
 ```
+
+### Automatic updates
+
+`.github/workflows/sync-sources.yml` runs every 6 hours. It pulls ARTEX indicators from the CrowdStrike Falcon Intelligence API (`scripts/crowdstrike_api.py`) and new ARTEX hosts from the Shodan API (`scripts/shodan_api.py`), rebuilds and validates every feed, and opens one pull request for a maintainer to review and merge. Shodan hosts are only added on clear ARTEX evidence; anything else is listed in the pull request for review. It needs the repo secrets `FALCON_CLIENT_ID`, `FALCON_CLIENT_SECRET` (API client with Indicators (Falcon Intelligence): Read) and `SHODAN_API_KEY`.
 
 The build refuses to put Cloudflare or Imperva edge addresses, private addresses, or anything in `sources/exclusions.csv` into a block list.
 

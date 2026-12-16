@@ -270,3 +270,6 @@ qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,Harper Johns 
 103.121.92.101,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-103-121-92-101.nip.io
 134.65.233.29,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-bf4ibe-a0be56-134-65-233-29.sslip.io
 84.32.83.10,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.84-32-83-10.sslip.io
+69.48.203.140,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host scopesentry.69-48-203-140.sslip.io
+47.84.140.27,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-8800.47.84.140.27.sslip.io
+34.23.235.24,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.34-23-235-24.sslip.io

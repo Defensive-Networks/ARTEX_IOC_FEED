@@ -1,0 +1,80 @@
+name: sync-sources
+# Every 6 hours: pull ARTEX indicators from the CrowdStrike Falcon Intelligence API and new ARTEX hosts
+# from Shodan, rebuild every feed, validate, and open (or update) one pull request for review.
+#
+# Repo secrets (Settings > Secrets and variables > Actions):
+#   FALCON_CLIENT_ID, FALCON_CLIENT_SECRET   API client with "Indicators (Falcon Intelligence): Read"
+#   SHODAN_API_KEY                           from https://account.shodan.io
+# Optional repo variable FALCON_BASE_URL for clouds other than US-1 (e.g. https://api.us-2.crowdstrike.com).
+# A source whose secret is missing is skipped.
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-sources
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull CrowdStrike Falcon Intelligence
+        id: crowdstrike
+        continue-on-error: true
+        env:
+          FALCON_CLIENT_ID: ${{ secrets.FALCON_CLIENT_ID }}
+          FALCON_CLIENT_SECRET: ${{ secrets.FALCON_CLIENT_SECRET }}
+          FALCON_BASE_URL: ${{ vars.FALCON_BASE_URL }}
+        run: python3 scripts/crowdstrike_api.py --out "$RUNNER_TEMP/crowdstrike.csv" --import --stats "$RUNNER_TEMP/crowdstrike.json"
+
+      - name: Check Shodan for new ARTEX hosts
+        id: shodan
+        continue-on-error: true
+        env:
+          SHODAN_API_KEY: ${{ secrets.SHODAN_API_KEY }}
+        run: python3 scripts/shodan_api.py --stats "$RUNNER_TEMP/shodan.json"
+
+      - name: Rebuild and validate
+        run: |
+          python3 scripts/build.py
+          pip install -q pysigma stix2
+          python3 -c "from sigma.collection import SigmaCollection as S; c=S.load_ruleset(['siem/sigma']); assert not [e for r in c.rules for e in r.errors]"
+          python3 -c "import json,stix2; stix2.parse(json.load(open('siem/stix2_bundle.json')), allow_custom=True)"
+
+      - name: Summarize changes
+        id: report
+        run: >
+          python3 scripts/sync_report.py
+          --crowdstrike "$RUNNER_TEMP/crowdstrike.json" --shodan "$RUNNER_TEMP/shodan.json"
+          --outcomes "crowdstrike=${{ steps.crowdstrike.outcome }},shodan=${{ steps.shodan.outcome }}"
+          --body "$RUNNER_TEMP/pr.md"
+
+      - name: Open or update the pull request
+        if: steps.report.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/source-sync
+          delete-branch: true
+          title: "Automated CrowdStrike + Shodan sync"
+          body-path: ${{ runner.temp }}/pr.md
+          commit-message: "Automated CrowdStrike + Shodan sync"
+          committer: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+
+      - name: Fail the run if a source failed
+        if: steps.crowdstrike.outcome == 'failure' || steps.shodan.outcome == 'failure'
+        run: |
+          echo "::error::A source pull failed (crowdstrike=${{ steps.crowdstrike.outcome }}, shodan=${{ steps.shodan.outcome }}). See its step log."
+          exit 1

@@ -282,7 +282,7 @@ def cmd_gateway(a):
         list_ids[ltype] = []
         for n, feed in enumerate(feeds, 1):
             items = load_gateway_items(feed, a.source)
-            name = base if len(feeds) == 1 else f"{base} part {n}"
+            name = f"{base} part {n}" if "_part" in feed else base   # list names follow the file names
             keep.add(name)
             print(f"[gateway] {ltype:6} {len(items):4} items -> list '{name}'")
             if a.dry_run:

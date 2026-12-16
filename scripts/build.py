@@ -225,7 +225,9 @@ def main():
             if re.fullmatch(re.escape(base) + r"(_part\d+)?\.csv", old):
                 os.remove(P("cloudflare", old))
         parts = [rows[i:i + GW_MAX] for i in range(0, len(rows), GW_MAX)] or [[]]
-        names = [f"{base}.csv"] if len(parts) == 1 else [f"{base}_part{n}.csv" for n in range(1, len(parts) + 1)]
+        # domain and IP lists always use _partN names, so files don't get renamed when a list crosses 1,000
+        names = ([f"{base}.csv"] if ltype == "URL" and len(parts) == 1
+                 else [f"{base}_part{n}.csv" for n in range(1, len(parts) + 1)])
         for name, chunk in zip(names, parts):
             gw(P("cloudflare", name), chunk)
         manifest[ltype] = ["cloudflare/" + n for n in names]

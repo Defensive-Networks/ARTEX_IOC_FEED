@@ -2969,6 +2969,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--6585a8dc-c56a-56f9-9a10-d77721f85103",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 23.153.36.188",
+  "description": "ARTEX console - realm 'ARTEX' (port 8790) (Uscloud Inc; United States) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '23.153.36.188']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--240eb2f0-2060-5a2d-8e1d-9371f3bfc5d2",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -4349,6 +4372,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--7bb13da0-394f-5b34-8aa8-3fc0e7834e71",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 34.23.235.24",
+  "description": "ARTEX console - IP behind CrowdStrike-listed ARTEX host artex.34-23-235-24.sslip.io [CrowdStrike Falcon Intelligence (derived)]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '34.23.235.24']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--9d1672cb-cde7-526c-81f0-d80059a2b0d9",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -4474,6 +4520,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '34.97.0.185']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--5c95b8a9-e6cd-5f4e-a950-0a9656bc6f25",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 34.97.34.100",
+  "description": "ARTEX console - X-Artex-Auth header (Google LLC; Japan) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '34.97.34.100']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -4757,6 +4826,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--2486af9d-d3df-5017-bed9-9c03c86a0cc6",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 36.134.185.96",
+  "description": "ARTEX console - realm 'ARTEX' (China Mobile Communications Group; China) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '36.134.185.96']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -27050,6 +27142,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--5efc5b27-0dd8-555f-b888-6b7945e72e50",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 45.58.168.206",
+  "description": "ARTEX console - X-Artex-Auth header (Sharktech; Netherlands) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '45.58.168.206']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--6800fc0b-102e-5057-b458-e7d86eec9062",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -27826,6 +27941,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--437d118e-e90d-548d-9355-0d654607caff",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 45.134.9.248",
+  "description": "ARTEX console - X-Artex-Auth header (Latitude (former Maxihost); Mexico) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '45.134.9.248']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -29728,6 +29866,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '47.84.127.146']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--71ddc40f-af20-5eda-9fe7-91cc1c195142",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 47.84.140.27",
+  "description": "ARTEX console - IP behind CrowdStrike-listed ARTEX host artex-8800.47.84.140.27.sslip.io [CrowdStrike Falcon Intelligence (derived)]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '47.84.140.27']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -34450,6 +34611,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--9f42f7d7-9f70-548e-926e-705e80d76335",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 69.48.203.140",
+  "description": "ARTEX console - IP behind CrowdStrike-listed ARTEX host scopesentry.69-48-203-140.sslip.io [CrowdStrike Falcon Intelligence (derived)]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '69.48.203.140']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -44668,6 +44852,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--4f76d786-aa33-5566-8552-a587e036fd39",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 101.42.234.103",
+  "description": "ARTEX console - X-Artex-Auth header (Tencent Cloud Computing (Beijing); China) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '101.42.234.103']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--2869997b-dba4-54eb-b0cf-039451deb70f",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -45490,6 +45697,52 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--0334d988-4b40-5832-9f3e-289f86c17fbe",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 103.46.184.54",
+  "description": "ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '103.46.184.54']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--0b671568-41a8-5791-8d7f-5da06e00d3cb",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 103.46.184.57",
+  "description": "ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '103.46.184.57']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -47146,6 +47399,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--a000d124-b652-510b-b465-4256822dfdf0",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 103.194.185.19",
+  "description": "ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '103.194.185.19']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -55892,6 +56168,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--f62290ef-7289-5a4c-a299-c9dca6139e0e",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 130.94.35.79",
+  "description": "ARTEX console - realm 'ARTEX-God' (ARTEX console variant) (NTT America; Inc.; United States) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '130.94.35.79']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--66a4d905-b340-5343-9f48-ab67a76f9c18",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -58846,6 +59145,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '142.0.137.89']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--ae16eccf-8fa0-5c48-b859-791482a9a3bb",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 142.0.137.92",
+  "description": "ARTEX console - X-Artex-Auth header (PEG TECH INC; United States) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '142.0.137.92']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -75304,6 +75626,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--968cf6e6-fc0e-5321-a666-d1ba803cd0cf",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 172.247.250.118",
+  "description": "ARTEX console - realm 'ARTEX' (CloudRadium L.L.C; United States) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '172.247.250.118']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--4f08da42-d8ed-508b-946d-75742989ae21",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -80686,6 +81031,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--70e98d66-d737-51c8-9e0a-e32b29d0cf34",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 192.236.171.119",
+  "description": "ARTEX console - X-Artex-Auth header (RackNerd LLC; United States) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '192.236.171.119']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--314bc11f-1b72-5c67-ae34-ef40aa9f91ad",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -83555,6 +83923,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--046592e1-26ef-50c3-a160-827fa07c7aff",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 202.79.169.191",
+  "description": "ARTEX console - realm 'ARTEX' (CTG Server Ltd.; Hong Kong) [Shodan 2026-12-16]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '202.79.169.191']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -89585,11 +89976,33 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex-8800.38.55.215.6.sslip.io",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artex-8800.38.55.215.6.sslip.io']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--69d3d1f3-d53c-523c-85f1-f8390fcac143",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex-8800.47.84.140.27.sslip.io",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex-8800.47.84.140.27.sslip.io']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -89694,19 +90107,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex-cn.zhangxuemin.work",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex-cn.zhangxuemin.work",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex-cn.zhangxuemin.work']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -89827,7 +90240,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex-hub.web.app",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -89888,6 +90301,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--abc3737a-b59d-5f29-a9aa-4bdad6086d44",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex-mac-47-84-140-27.sslip.io",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex-mac-47-84-140-27.sslip.io']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--bf26f42b-caa3-5a16-afac-d7dcf447a82b",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -89920,6 +90355,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artex-mirage.harshagv.me']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--8b27244c-b506-5f91-af27-13505b3f697c",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex-official-website.pages.dev",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex-official-website.pages.dev']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -90042,6 +90499,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--9739f61c-286e-5047-b886-5ae0678860bb",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex-vechtstromen.swissknifesecurity.nl",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex-vechtstromen.swissknifesecurity.nl']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--eb851212-ab12-5337-9c22-8725b4360b0c",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -90090,19 +90569,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.001577.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.001577.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.001577.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -90112,19 +90591,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.0118521.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.0118521.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.0118521.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -90201,7 +90680,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.107-182-130-46.sslip.io",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -90288,19 +90767,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.134817.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.134817.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.134817.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -90443,7 +90922,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.168.138.183.178.sslip.io",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -90707,7 +91186,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.20191031.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -90882,12 +91361,34 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.315600.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.315600.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.315600.xyz']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--c1725440-c1e7-5f43-8e6c-b2b3498010bb",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.34-23-235-24.sslip.io",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
-  "pattern": "[domain-name:value = 'artex.315600.xyz']",
+  "pattern": "[domain-name:value = 'artex.34-23-235-24.sslip.io']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -90905,7 +91406,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.39.107.71.238.sslip.io",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -91080,19 +91581,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.5117888.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.5117888.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.5117888.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91102,19 +91603,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.534321.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.534321.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.534321.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91168,19 +91669,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.567779.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.567779.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.567779.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91366,19 +91867,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.766544.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.766544.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.766544.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91410,19 +91911,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.779776.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.779776.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.779776.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91521,7 +92022,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.85-215-52-212.sslip.io",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -91653,7 +92154,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.95-85-238-46.sslip.io",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -91674,19 +92175,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.989995.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.989995.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.989995.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91784,19 +92285,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.aeofarm.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.aeofarm.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.aeofarm.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91873,7 +92374,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.ai369.tech",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -91894,19 +92395,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.aichibanana.tech",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.aichibanana.tech",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.aichibanana.tech']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -91916,19 +92417,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.aihots.cc.cd",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.aihots.cc.cd",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.aihots.cc.cd']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92044,6 +92545,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--7c14ab74-1895-549c-bf37-af05e71a5e92",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.altcyber.com.br",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.altcyber.com.br']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--72e2028c-2c4f-59e7-8505-6e569ba373bd",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -92110,6 +92633,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--31ac9ac2-8b7e-5584-b64c-67c2cbc7e043",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.ansy-dev.my.id",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.ansy-dev.my.id']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--ba9be8e1-0e06-5026-b548-3ec1ccb1ecbb",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -92136,19 +92681,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.aokihotaru.gay",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.aokihotaru.gay",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.aokihotaru.gay']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92158,19 +92703,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.aoyinai.tv",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.aoyinai.tv",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.aoyinai.tv']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92378,19 +92923,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.back404.us.ci",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.back404.us.ci",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.back404.us.ci']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92401,7 +92946,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.baiyuanyun.cn",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -92423,7 +92968,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.baldrailers.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -92660,6 +93205,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--ddd8ed6d-7b89-5cb5-b6fa-08ec5f7a3aa7",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.budgetpick.online",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.budgetpick.online']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--81a68864-c86a-52f9-afa9-cb8d2f226a2a",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -92708,19 +93275,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.bygame.online",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.bygame.online",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.bygame.online']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92752,19 +93319,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.bytcloud.org",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.bytcloud.org",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.bytcloud.org']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92774,19 +93341,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.bytegrep.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.bytegrep.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.bytegrep.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92797,7 +93364,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.byteloop.tech",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -92819,7 +93386,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.cesconi.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -92906,19 +93473,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.chipha.de",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.chipha.de",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.chipha.de']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93016,19 +93583,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.cloud.kubernetes.qiuqiutoken.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.cloud.kubernetes.qiuqiutoken.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.cloud.kubernetes.qiuqiutoken.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93038,19 +93605,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.cloud.kubernetes.qiuqiutoken.net",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.cloud.kubernetes.qiuqiutoken.net",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.cloud.kubernetes.qiuqiutoken.net']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93148,19 +93715,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.connet-z.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.connet-z.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.connet-z.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93236,19 +93803,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.dabuguoni.me",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.dabuguoni.me",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.dabuguoni.me']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93324,19 +93891,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.daydream.click",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.daydream.click",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.daydream.click']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93408,6 +93975,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--9c37cddc-c80e-51de-8b6b-40454d8e3df7",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.devopsec.online",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.devopsec.online']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--6a20f543-250b-5815-8768-a67332e510fe",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -93457,7 +94046,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.dideban.click",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -93610,19 +94199,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.donc.top",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.donc.top",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.donc.top']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93632,19 +94221,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.doufuhua.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.doufuhua.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.doufuhua.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -93853,7 +94442,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.exora-group.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -94095,7 +94684,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.gregoriushastya.my.id",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -94244,16 +94833,16 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--9a177961-32ab-5677-bf80-ff28de171719",
+  "id": "indicator--9ec267bb-0801-5b6c-90d7-e79d0b7fc4b5",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.hongpengai.cloud",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX infrastructure: artex.hk4w.lat",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
-  "pattern": "[domain-name:value = 'artex.hongpengai.cloud']",
+  "pattern": "[domain-name:value = 'artex.hk4w.lat']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -94261,6 +94850,28 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--9a177961-32ab-5677-bf80-ff28de171719",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.hongpengai.cloud",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.hongpengai.cloud']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94336,19 +94947,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.hubzzs.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.hubzzs.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.hubzzs.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94468,19 +95079,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.intentware.cn",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.intentware.cn",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.intentware.cn']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94490,19 +95101,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.iozz.cc",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.iozz.cc",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.iozz.cc']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94622,19 +95233,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.kuluogames.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.kuluogames.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.kuluogames.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94754,19 +95365,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.leapwiseai.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.leapwiseai.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.leapwiseai.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94798,19 +95409,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.leixin.de",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-09 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.leixin.de",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.leixin.de']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94952,19 +95563,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.linscraft.dpdns.org",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.linscraft.dpdns.org",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.linscraft.dpdns.org']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94974,19 +95585,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.llid.net",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.llid.net",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.llid.net']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -94996,19 +95607,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.llove.cc",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.llove.cc",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.llove.cc']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95106,19 +95717,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.lostmemory.cn",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.lostmemory.cn",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.lostmemory.cn']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95172,19 +95783,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.luminousthicket.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.luminousthicket.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.luminousthicket.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95371,7 +95982,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.maycon.cloud",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -95524,19 +96135,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.misakamikoto.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.misakamikoto.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.misakamikoto.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95546,19 +96157,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.modole.date",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.modole.date",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.modole.date']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95586,12 +96197,34 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--83b20b10-5096-5333-aa1a-b0505aed1e67",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.muhammadali.space",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.muhammadali.space']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--7a71a343-58e2-56d2-ab53-3299c8d8619d",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.murtazau.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -95634,19 +96267,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.myddls.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.myddls.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.myddls.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95700,19 +96333,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.navexor.top",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.navexor.top",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.navexor.top']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95722,19 +96355,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.nblord.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.nblord.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.nblord.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95855,7 +96488,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.nossobonde.com.br",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -95898,19 +96531,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.nstsec.de5.net",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.nstsec.de5.net",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.nstsec.de5.net']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96030,19 +96663,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.oinkie.top",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.oinkie.top",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.oinkie.top']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96074,19 +96707,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.okcode.ai",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.okcode.ai",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.okcode.ai']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96096,19 +96729,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.oldpig91.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.oldpig91.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.oldpig91.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96119,7 +96752,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.omeg4mon.my.id",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -96404,19 +97037,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.plusuu.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.plusuu.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.plusuu.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96448,19 +97081,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.pre.suosihulian.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.pre.suosihulian.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.pre.suosihulian.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96536,19 +97169,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.pzcmtech.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.pzcmtech.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.pzcmtech.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96624,19 +97257,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.redeem-ai.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.redeem-ai.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.redeem-ai.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -96669,7 +97302,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.retexbh.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -96713,7 +97346,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.sale",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -96769,6 +97402,28 @@
    "artex",
    "monitor",
    "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--2793ddeb-f5d0-5f7c-bad4-79444bd56615",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.sbs",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.sbs']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
   ]
  },
  {
@@ -96866,19 +97521,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.security.kurtisasia.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.security.kurtisasia.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.security.kurtisasia.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -97038,12 +97693,34 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--124258b9-524c-58c7-b136-3b5eece6978a",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.sitefox.eu.org",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.sitefox.eu.org']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--ab77bd63-8732-5a7c-965e-917b3e8704bd",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.softlabs-dev.cloud",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -97130,19 +97807,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.sso952.xyz",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.sso952.xyz",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.sso952.xyz']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -97240,19 +97917,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.stuhelper.org",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.stuhelper.org",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.stuhelper.org']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -97395,7 +98072,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.talkuza.pro",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -97478,6 +98155,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--b29b8ac3-8cd4-5f1a-aae8-7c335dd1cbf3",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.testee.vip",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.testee.vip']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--eee26d2f-1c9e-5878-a2ea-4562aedfa95a",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -97504,19 +98203,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.tikthao.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.tikthao.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.tikthao.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -97571,7 +98270,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX host: artex.tokena2b.top",
-  "description": "ARTEX host - Past-incident ARTEX operator domain (T3) - block FQDN only | confidence Medium; updated 2026-12-15 [MMD; CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX host - Past-incident ARTEX operator domain (T3) - block FQDN only | confidence Low; updated 2026-12-16 [MMD; CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -97636,19 +98335,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.tosks.top",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.tosks.top",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.tosks.top']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -97790,19 +98489,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.tuobaoai.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.tuobaoai.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.tuobaoai.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -97813,7 +98512,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.tusker.net.au",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -97900,12 +98599,56 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.umwl.cn",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.umwl.cn",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.umwl.cn']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--2710dfbe-c684-546c-9022-8ddf9dfe7033",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.upnex.tr",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
-  "pattern": "[domain-name:value = 'artex.umwl.cn']",
+  "pattern": "[domain-name:value = 'artex.upnex.tr']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--cd9cb462-fcb4-57dd-bfa9-6f0bac7531d0",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.us.cc",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.us.cc']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -97945,7 +98688,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.velkaro.app.br",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -98116,12 +98859,34 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--5c961fb4-3eb6-50c3-9ab3-3b6bde721880",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.webshell.top",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.webshell.top']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--c5f3e3ef-50b8-5d46-92ba-f33c30d63dda",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.websiteole.duckdns.org",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -98142,19 +98907,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.wenjiang.dpdns.org",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.wenjiang.dpdns.org",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.wenjiang.dpdns.org']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98192,6 +98957,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artex.wwwsolwww.ccwu.cc']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--a31b5e6d-d3c4-5081-b86a-7583d7cd698e",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.xgzn88888.top",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.xgzn88888.top']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -98252,19 +99039,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.xingshux.cn",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.xingshux.cn",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.xingshux.cn']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98296,19 +99083,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.xjteam.cn",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.xjteam.cn",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.xjteam.cn']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98362,19 +99149,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.xmxcode.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.xmxcode.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.xmxcode.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98384,19 +99171,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.xn--ug8h.eu.org",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.xn--ug8h.eu.org",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.xn--ug8h.eu.org']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98494,19 +99281,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.xyt.lol",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.xyt.lol",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.xyt.lol']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98538,19 +99325,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.yduas.cc",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.yduas.cc",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.yduas.cc']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98582,19 +99369,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.yeqiu.cc",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.yeqiu.cc",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.yeqiu.cc']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98670,19 +99457,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.zhangxuemin.work",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.zhangxuemin.work",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.zhangxuemin.work']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98692,19 +99479,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.zhib998.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex.zhib998.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.zhib998.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98781,7 +99568,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: artex.zoovasoup.dev",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],
@@ -98824,19 +99611,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex1.6oxx.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex1.6oxx.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex1.6oxx.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98846,19 +99633,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex1.aokihotaru.gay",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex1.aokihotaru.gay",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex1.aokihotaru.gay']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98890,19 +99677,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex2.tokena2b.top",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex2.tokena2b.top",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex2.tokena2b.top']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98934,19 +99721,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex2.z321.de",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artex2.z321.de",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex2.z321.de']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -99000,19 +99787,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artexartexartex.dida53.top",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: artexartexartex.dida53.top",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artexartexartex.dida53.top']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -99160,6 +99947,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artexpublicidad.com.ar']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--1d5ab039-4008-545d-af85-69baea9ead4b",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artexsecurity.ai",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artexsecurity.ai']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -105864,19 +106673,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: og-artex.ogweb.org",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "name": "ARTEX low-confidence: og-artex.ogweb.org",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'og-artex.ogweb.org']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -110529,7 +111338,7 @@
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
   "name": "ARTEX infrastructure: www.artex.wcmprojects.nl",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence]",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence]",
   "indicator_types": [
    "malicious-activity"
   ],

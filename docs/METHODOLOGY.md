@@ -46,6 +46,14 @@ Where Shodan and the reporting agree, the stronger tier wins. For example, 180.1
 
 The build guards below apply to these indicators too. 523 of the CrowdStrike IPs fall inside our `block_ranges` /24s, and 45 were already in the feed.
 
+## Automated sync (from 2026-12-15)
+
+Every 6 hours a GitHub Actions workflow repeats the CrowdStrike and Shodan steps through their APIs:
+
+- **CrowdStrike:** `scripts/crowdstrike_api.py` fetches every ARTEX-tagged indicator plus every indicator matching "artex" (the same search as the Falcon UI) and feeds them to `import_crowdstrike.py` with the tiering above. Because the pull is complete, an indicator CrowdStrike no longer rates as ARTEX is removed; the import refuses to remove more than 5% at once. IPs embedded in block-tier `sslip.io`/`nip.io` hostnames are added to `sources/intel_iocs.csv`.
+- **Shodan:** `scripts/shodan_api.py` lists every IP matching `artex` (facet counts, no query credits), looks up the ones not triaged before, and adds only hosts with clear evidence: ARTEX console headers, realm, title or product tag (block); ARTEX mail, worker, OAST or listener services (block); registries or services carrying ARTEX write-probes (compromised); defenders and Imperva edges (excluded). Everything else is left out and listed in the pull request for review.
+- Nothing is published until a maintainer merges the pull request.
+
 ## Enrichment
 
 - **/24 and ASN:** every IP's /24 was looked up in RIPEstat (`network-info`) on 2026-12-01 to get the announced BGP prefix and origin ASN, with AS names from `as-overview` where they resolved. CrowdStrike-only IPs in /24s we hadn't seen before don't have ASN data yet (blank `asn` in `data/iocs.csv`). 91.92.240.238 and 178.16.54.0/24 (FBI-listed Storm-3358 servers) were **not announced in BGP** at lookup time.
