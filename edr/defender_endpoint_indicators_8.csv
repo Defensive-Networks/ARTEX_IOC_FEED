@@ -1,4 +1,116 @@
 IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+IpAddress,194.246.41.248,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,194.247.187.239,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence High; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.72.188.127,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.72.191.40,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.72.191.110,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.72.191.242,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.123.217.196,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.128.248.38,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - confidence High; also Bottles; VShell; kill chain C2; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.177.94.59,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Pitline Ltd; France) [Shodan 2026-11-20],,,,,True
+IpAddress,195.178.110.193,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,195.178.110.200,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.12.72.89,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (RackNerd LLC; United States) [Shodan 2026-12-07],,,,,True
+IpAddress,198.12.108.215,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-21 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.23.169.152,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.44.51.43,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.44.116.184,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (HostPapa; United States) [Shodan 2026-12-07],,,,,True
+IpAddress,198.44.181.140,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.44.182.145,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.46.149.104,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.46.182.189,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.46.189.198,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.46.213.168,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - Server: artex header (port 20010) (RackNerd LLC; United States) [Shodan 2026-12-15],,,,,True
+IpAddress,198.98.56.35,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-18 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.135.49.18,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Majestic Hosting Solutions; LLC) [Shodan 2026-12-01],,,,,True
+IpAddress,198.200.54.240,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.200.59.85,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.200.59.86,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.200.59.87,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.200.59.88,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.200.59.89,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,198.251.91.10,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.7.140.65,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.19.77.84,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Used with stolen cloud credentials / exposed-secrets SP sign-ins (3K33) [Wiz; MMD],,,,,True
+IpAddress,199.19.95.66,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - WISP C2 node (Storm-3358) [FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab],,,,,True
+IpAddress,199.19.95.67,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - WISP C2 node (Storm-3358) [FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab],,,,,True
+IpAddress,199.19.95.68,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - WISP C2 node (Storm-3358) [FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar; HackForLab],,,,,True
+IpAddress,199.47.242.104,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence High; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.47.242.208,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.102.217.192,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.102.218.43,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.102.218.177,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.102.218.190,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.102.218.236,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.102.219.74,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.115.194.130,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-30 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,199.217.99.68,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,200.222.234.12,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (HONG KONG COMMUNICATIONS INTERNA; Brazil) [Shodan 2026-11-30],,,,,True
+IpAddress,200.222.234.59,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (HONG KONG COMMUNICATIONS INTERNA; Brazil) [Shodan 2026-12-01],,,,,True
+IpAddress,200.222.234.88,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (HONG KONG COMMUNICATIONS INTERNA; Brazil) [Shodan 2026-11-30],,,,,True
+IpAddress,202.60.232.22,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.84.142,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.157.160,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (CTG Server Ltd.; Japan) [Shodan 2026-12-11],,,,,True
+IpAddress,202.61.160.144,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.160.178,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.160.179,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.160.182,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.160.184,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.160.186,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.160.188,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.61.203.251,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.166.50,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.166.193,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.168.14,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.168.26,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.168.50,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.168.66,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.168.99,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.79.169.226,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (CTG Server Ltd.; Hong Kong) [Shodan 2026-12-15],,,,,True
+IpAddress,202.79.169.229,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (CTG Server Ltd.; Hong Kong) [Shodan 2026-12-15],,,,,True
+IpAddress,202.155.136.61,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,202.182.122.155,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth (TYO_VULTR_CUST; Japan) [Shodan 2026-12-01],,,,,True
+IpAddress,202.182.125.110,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,203.88.112.17,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,203.88.118.192,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (5G NETWORK OPERATIONS PTY LTD; Australia) [Shodan 2026-11-14],,,,,True
+IpAddress,203.88.123.214,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,203.88.124.69,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (5G NETWORK OPERATIONS PTY LTD; Australia) [Shodan 2026-12-01],,,,,True
+IpAddress,203.91.77.211,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,203.91.93.189,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,203.160.55.29,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-20 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,203.195.243.103,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - confidence Medium; also VShell; Bottles; kill chain C2; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.0.57.13,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Restricted' (NTT America; Inc.) [Shodan 2026-12-01],,,,,True
+IpAddress,204.10.194.209,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.44.66.81,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.44.66.130,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.44.67.148,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.44.74.44,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.57.36.65,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (NTT America; Inc.; United States) [Shodan 2026-12-15],,,,,True
+IpAddress,204.77.130.34,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.115.200.60,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (port 80) (AROSSCLOUD INC.; United States) [Shodan 2026-12-15],,,,,True
+IpAddress,204.115.202.23,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (AROSSCLOUD INC.; United States) [Shodan 2026-12-11],,,,,True
+IpAddress,204.194.48.4,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-21 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.194.48.88,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.194.48.250,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.194.49.129,2027-03-01T00:00:00.0Z,Block,High,ARTEX payload-host,ARTEX payload-host - Serves log.dll and qwdajhsd.asp on :8080 [HackForLab],,,,,True
+IpAddress,204.194.49.181,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - Server ARTEX-Replay-Portal/2.0 Python/3.14.4 (Decision Focus Incorporated; United States) [Shodan 2026-11-21],,,,,True
+IpAddress,204.194.50.37,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Restricted Access' (Decision Focus Incorporated; United States) [Shodan 2026-11-06],,,,,True
+IpAddress,204.194.50.136,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth (Decision Focus Incorporated; United States) [Shodan 2026-12-01],,,,,True
+IpAddress,204.194.51.11,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.194.51.187,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,204.194.52.49,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Decision Focus Incorporated; United States) [Shodan 2026-12-15],,,,,True
+IpAddress,204.194.54.78,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'Restricted Area - ARTEX' (Decision Focus Incorporated; United States) [Shodan 2026-11-07],,,,,True
+IpAddress,205.234.170.95,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,205.234.170.172,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,206.119.160.138,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 | X-Artex-Cache (Cogent Communications; LLC) [CrowdStrike Falcon Intelligence; Shodan 2026-12-01],,,,,True
+IpAddress,206.119.178.109,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth (Cogent Communications; LLC) [Shodan 2026-12-01],,,,,True
+IpAddress,206.187.193.83,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,206.187.196.174,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,206.187.198.98,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind CrowdStrike-listed ARTEX host artex.206.187.198.98.sslip.io [CrowdStrike Falcon Intelligence (derived)],,,,,True
+IpAddress,206.187.201.19,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,206.187.202.25,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,206.187.205.73,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Skyvoro Inc; United States) [Shodan 2026-12-15],,,,,True
+IpAddress,206.187.213.145,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,206.187.215.142,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,206.187.215.173,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,206.187.215.210,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
@@ -7,7 +119,9 @@ IpAddress,206.187.222.94,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,
 IpAddress,206.187.222.96,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,206.187.222.253,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,206.189.227.150,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,206.206.123.133,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (IPXO LLC; United States) [Shodan 2026-12-15],,,,,True
 IpAddress,206.237.3.252,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,206.237.127.165,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Cogent Communications; LLC; Japan) [Shodan 2026-12-15],,,,,True
 IpAddress,206.238.123.236,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Cogent Communications; Singapore) [Shodan 2026-12-07],,,,,True
 IpAddress,206.245.153.143,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,207.5.195.93,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - ARTEX operator infrastructure [Eye Security via MMD],,,,,True
@@ -26,12 +140,15 @@ IpAddress,207.89.18.35,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,AR
 IpAddress,207.148.75.75,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,207.148.109.44,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,207.148.115.197,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,207.148.119.241,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (SGP_VULTR_CUST; Singapore) [Shodan 2026-12-15],,,,,True
 IpAddress,207.180.29.208,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,207.244.246.189,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,208.87.201.95,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,208.92.93.68,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth (zbusa LLC; United States) [Shodan 2026-12-01],,,,,True
 IpAddress,208.92.93.69,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth (zbusa LLC; United States) [Shodan 2026-12-01],,,,,True
 IpAddress,208.98.41.18,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,208.115.96.82,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Wowrack.com; United States) [Shodan 2026-12-15],,,,,True
+IpAddress,209.17.118.74,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (365 Group LLC; Singapore) [Shodan 2026-12-15],,,,,True
 IpAddress,209.38.44.23,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,209.50.245.23,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,209.50.245.242,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
@@ -39,6 +156,7 @@ IpAddress,209.74.85.120,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,A
 IpAddress,209.90.225.35,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Wowrack.com; United States) [Shodan 2026-12-11],,,,,True
 IpAddress,209.90.225.36,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Wowrack.com; United States) [Shodan 2026-12-07],,,,,True
 IpAddress,209.90.225.37,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Wowrack.com; United States) [Shodan 2026-12-11],,,,,True
+IpAddress,209.90.225.38,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Wowrack.com; United States) [Shodan 2026-12-15],,,,,True
 IpAddress,209.99.188.105,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,209.99.189.122,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,209.99.191.42,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
@@ -62,9 +180,12 @@ IpAddress,212.227.88.32,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,A
 IpAddress,212.232.23.73,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,213.35.127.65,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,213.111.155.174,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Sollutium-NL; Ukraine) [Shodan 2026-12-11],,,,,True
+IpAddress,213.111.155.213,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Sollutium-NL SOLLUTIUM EU Sp; Ukraine) [Shodan 2026-12-15],,,,,True
+IpAddress,213.111.157.225,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (port 80) (Trunk Networks LTD; Ukraine) [Shodan 2026-12-15],,,,,True
 IpAddress,213.136.79.115,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - confidence Medium; also ReverseShell; kill chain C2; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,213.170.133.68,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Greencloud LLC; Netherlands) [Shodan 2026-12-07],,,,,True
 IpAddress,213.218.160.56,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,213.218.161.8,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header + realm 'ARTEX' (port 443) (FlokiNET ehf; Germany) [Shodan 2026-12-15],,,,,True
 IpAddress,216.23.81.132,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,216.23.121.228,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (ZOUTER LIMITED; United States) [Shodan 2026-12-11],,,,,True
 IpAddress,216.23.122.187,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
@@ -86,6 +207,7 @@ IpAddress,217.76.62.12,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,AR
 IpAddress,217.142.243.156,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,217.216.146.24,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,217.216.146.27,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,217.216.173.78,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Company 64d34583ZbruRS1r; Spain) [Shodan 2026-12-15],,,,,True
 IpAddress,217.217.97.20,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,217.217.97.137,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,217.217.97.215,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
@@ -196,28 +318,42 @@ DomainName,art.wzyyc.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure -
 DomainName,art4x.988866.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artesanias1.vip,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-048.8-160-161-25.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex-103-121-92-101.nip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex-13-140-250-179.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-64-177-59-135.sslip.io,,Block,High,ARTEX console,ARTEX console - ARTEX console wildcard-DNS name for 64.177.59.135 [Shodan 2026-11-30],,,,,True
+DomainName,artex-8800.38.55.215.6.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-audit.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-b9v.pages.dev,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex-bf4ibe-a0be56-134-65-233-29.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-cn.otoken.pro,,Block,High,ARTEX console,ARTEX console - ARTEX console FQDN (103.236.80.53 redirects here) | confidence Medium; updated 2026-11-24 [Shodan 2026-11-30; CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-cn.zhangxuemin.work,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex-crypto.shiplyx.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-ex.axiomica.io,,Block,High,ARTEX console,ARTEX console - ARTEX console FQDN (80.90.189.238 redirects here) [Shodan 2026-11-28],,,,,True
 DomainName,artex-global.audit.evmlib.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex-hub.web.app,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-iot.n1n3bird.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-lab.itsmillan.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-mirage.harshagv.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex-panel.taildb79ba.ts.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-preview.carpetbazar.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-target.bobdemo.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex-test-panel.duckdns.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex-vps.tail818b92.ts.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.001577.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.0118521.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.0ldschool.nl,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.103.212.187.220.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.103.85.227.151.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.107-182-130-46.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.124.198.131.80.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.130.210.49.111.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.134817.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.135-148-225-249.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.143-246-202-185.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.143.198.190.82.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.149.245.192.109.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.16.178.75.42.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.168-110-206-41.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.168.138.183.178.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.169.58.238.15.nip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.172-239-96-65.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.173.212.225.215.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
@@ -229,273 +365,137 @@ DomainName,artex.190-102-41-233.nip.io,,Block,High,ARTEX infrastructure,ARTEX in
 DomainName,artex.192-238-245-122.nip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.192-238-245-122.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.1yidc.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.20191031.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.206.187.198.98.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.209422.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.23.106.44.190.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.283444.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.297408.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.308011.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.31-76-10-80.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.315600.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.39.107.71.238.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.3ig.space,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.43.153.139.49.nip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.44-212-229-197.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.45-179-88-240.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-09 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.45.199.130.96.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.45.32.236.108.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.5117888.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.534321.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.54.64.87.30.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-09 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.549969.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.567779.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.568131.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.62-171-141-206.sslip.io,,Block,High,ARTEX console,ARTEX console - ARTEX console wildcard-DNS name for 62.171.141.206 [Shodan 2026-12-01],,,,,True
 DomainName,artex.64-23-160-10.sslip.io,,Block,High,ARTEX console,ARTEX console - ARTEX console wildcard-DNS name for 64.23.160.10 [Shodan 2026-11-24],,,,,True
+DomainName,artex.660202.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.68-164-4-152.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.68.183.117.152.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.68.64.179.48.nip.io,,Block,High,ARTEX console,ARTEX console - ARTEX console wildcard-DNS name for 68.64.179.48 [Shodan 2026-12-01],,,,,True
+DomainName,artex.766544.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.77.216.136.134.nip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.779776.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.78.111.102.115.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.82-25-63-92.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.83.147.39.28.nip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.84-32-83-10.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.85-215-52-212.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.87-83-207-53.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.884238.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.924722.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.94-198-190-22.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.95-111-247-22.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.95-85-238-46.sslip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.989995.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.acumensoft.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.aeofarm.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.agentic-ir.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.agenticir.si,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.ai369.tech,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.aichibanana.tech,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.aihots.cc.cd,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.airoe.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.airora.cz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.aiyacaps.dev,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.ami.exchange,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.anj.ccwu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.antifox.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.aokihotaru.gay,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.aoyinai.tv,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.apiworks.rog.kr,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.apps.minivps.cloud,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.aqwl.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.ary.my.id,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.astraheberg.fr,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.audit.evmlib.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.back404.us.ci,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.baiyuanyun.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.baldrailers.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.belajarlinux.id,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.best,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.bingoworks.cloud,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.bitrix24.site,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.bkmg.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.blackreapers.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.bolaxax.cloud,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.brickeve.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.btx.net.br,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.bug.team,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.bupang.site,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.bygame.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.bymn.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.bytcloud.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.bytegrep.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.byteloop.tech,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.cesconi.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.cgfy.my.id,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.changqiqi.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.chichis.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.chipha.de,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.ciellolabs.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.clim-servicehub.site,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.clipfloww.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.cloud.kubernetes.qiuqiutoken.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.cloud.kubernetes.qiuqiutoken.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.clouddomain.dpdns.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.connectei.com.br,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.connet-z.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.cwbackoffice.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.dabuguoni.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.daelene.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.daqg.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.darklens.report,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.daydream.click,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.dddbg.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.dewiner.ir,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.dideban.click,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.dimosky.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-16 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.direct.qzz.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-20 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.discord.ong,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.donc.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.doufuhua.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.dvedev.ru,,Block,High,ARTEX console,ARTEX console - ARTEX console FQDN on 185.190.53.243 [Shodan 2026-11-30],,,,,True
 DomainName,artex.dwwork.live,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.dynastia.work,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.egwsolucoes.com.br,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.elysiacloud.com,,Block,High,ARTEX console,ARTEX console - ARTEX console FQDN on 23.134.124.241 (X-Artex-Config header) [Shodan 2026-11-29],,,,,True
 DomainName,artex.empmi.ro,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.exora-group.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.flippi.co,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.fuxinggz.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.glcheng.fun,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.gossamergrae.shop,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.gouv.tbc-ipge.ci,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.gregoriushastya.my.id,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-15 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.gunzi.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.henryonai.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.herecylab.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.hongpengai.cloud,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.hooniu.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.hrydarie.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.huakk.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.hubzzs.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.hvequestrian.com,,Block,High,ARTEX console,ARTEX console - ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only | confidence Medium; updated 2026-12-04 [Shodan 2026-11-29; CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.ics.de5.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
 DomainName,artex.iivo.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.kaikaixinxinhahaha.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.krishanharwani.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.kupaia.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.lantabure.web.id,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.leixin.de,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-09 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.leonc.asia,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.lima-os.de,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.llid.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.lm3114.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.logic-leap.ai,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.lol,,Block,High,ARTEX host,ARTEX host - Past-incident ARTEX operator domain (T3) [MMD],,,,,True
-DomainName,artex.luanjiahao.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.lzywl.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.mahdi.im,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.maichong.sbs,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.maneki.duckdns.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.matadepera.eu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.metabusinessad.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-09 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.midastg.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.mtandaolabs.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.mxnook.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.n4t9oe6u55cd.lol,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.news123.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.nobuandtelnyx.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.nodirbek.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.noog2infra.site,,Block,High,ARTEX host,ARTEX host - Past-incident ARTEX operator domain (T3) - block FQDN only [MMD],,,,,True
-DomainName,artex.noraneko.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.notoriun.com.br,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.nu11.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.oa1.trudax.tech,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.objchen.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.oinkie.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.ok7777.eu.cc,,Block,High,ARTEX host,ARTEX host - Past-incident ARTEX operator domain (T3) - block FQDN only (eu.cc is a shared suffix) | confidence Medium; updated 2026-11-23 [MMD; CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.otoken.pro,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-30 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.patchtool.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.pcycoz.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.pehlivancore.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.pemp.ir,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.pkxi.ai,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.plentyy.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.proadvert.store,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.propertyflow.co.ke,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.protonsec.com.br,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.qms-eu.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.samurai.nu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.sdapi.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.securi.web.id,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.security.kurtisasia.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.shenlin.black,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.sigraman.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.soldoutafrica.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.srv1102669.hstgr.cloud,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-03 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.srv1744403.hstgr.cloud,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.stark-its.de,,Block,High,ARTEX console,ARTEX console - ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only [Shodan 2026-11-28],,,,,True
-DomainName,artex.startailive.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.supportportal.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.talkuza.pro,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.testapps.ro,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.tk2s.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.todaytell.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.tokena2b.top,,Block,High,ARTEX host,ARTEX host - Past-incident ARTEX operator domain (T3) - block FQDN only | confidence Low; updated 2026-12-02 [MMD; CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.topwarden.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.trendoviz.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-09 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.tribunny.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.tsunami.gt-corp.fr,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.tutua16888.uk,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-06 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.tututu.win,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.txt.cards,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.us.ci,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.ventus.de5.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.w0x7ce.eu,,Block,High,ARTEX console,ARTEX console - ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header) [Shodan 2026-11-16],,,,,True
-DomainName,artex.wang12580.shop,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.web.aircode.eu.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.wwwmint.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.wwwsolwww.ccwu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-05 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.xiami.pw,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.xktool.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.ydbfla.my,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.yunls.lol,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.zhizhuxia.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex.zyl123.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex2.tokena2b.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex2.tokukago.jp,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artex88.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-02 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artexcore1.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artexintel.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artexko.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artexpublicidad.com.ar,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artextex1.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,articles.pejera.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,articles.ziruqen.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artixfunded.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-30 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,artwork.soldec.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,arx.feiyangapi.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,arx.fzsys.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,as.690077.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,at.aiok.club,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-11 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,at.bwzz.de,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,at.djkeji.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,at.onlinespace.website,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,at.utu.cc.cd,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,atec.tail22262.ts.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,atrex.infogmail.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,atssv.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,attex.k1tsch.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,atx.xxxv.eu.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,auth.ddjsn.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,ax.hundun.ink,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,b.88googlepay.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-18 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,b.jiqinet.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,b.sffcst.vip,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,baarai.rethink.charity,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,babyyouknow.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-18 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bb.jiqinet.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-18 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bb.o4.rs,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,beichen.life,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bhnan.cfd,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bisamereun.bond,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,black.venlacy.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,blackwater.gatex.knkyx.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bluebell.id,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bluewallets.at,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bnnan.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bobresearchlabs.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bostonscientfic.zidakelln.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,bot.tiksns.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,buildwithsei.xyz,,Block,High,ARTEX lure,ARTEX lure - Recruitment-lure domain [HackForLab],,,,,True
-DomainName,buildwithsonic.xyz,,Block,High,ARTEX lure,ARTEX lure - Recruitment-lure domain [HackForLab],,,,,True
-DomainName,c.af,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,c.jiqinet.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-18 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,c1vnc.gr33n.v6.rocks,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,c2x.clickepro.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,call.pdnx.fr,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,candy8.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cannonhack.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,card.hebaodan.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,centoos.com,,Block,High,ARTEX console,ARTEX console - CentOS typosquat resolving to three ARTEX consoles (134.122.134.69/.70/.78) [Shodan 2026-11-30],,,,,True
-DomainName,cenu-telegram.com.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,ces1.byabfh.zhaisir.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,chat.louislu.tech,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,chinauncom.help,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,chronikatoday.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cjr.wrongaaa.gay,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cleaner.mywhite.site,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,clickfilt.nanbanchat.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,clil.zeabur.app,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cloud.sinytra.de,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cloudflareget.help,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,colapi.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,collabora.pdnx.fr,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,comic.64kg.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,community.pejera.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,community.resezido.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,company.pejera.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,connect.pejera.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,console.189.24.72.210.nip.io,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-19 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,console.internaldirective.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,control.xariton.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,coures.64kg.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-18 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cpa.yydsapi.uno,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,crawler.64kg.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,crawlerbc.64kg.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,crn3.nodecity.city,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cs.byabfh.zhaisir.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cs.xiaol.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,csgoooooodz.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cue-wb.tail1676bb.ts.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cysec.abrdns.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,cyysec.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,d.jiqinet.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,d1m8vbwqk6z7lxvvbjhiflju.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dabbs.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-20 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,daelene.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,datalatinanews.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dchyxhh.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dcinjcdcdbuscjnmk.servershopmall.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,ddjsn.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,deeph.tbit.xin,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dev.n3xuscloud.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dhjggr.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,diaomao.megaibt.club,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dify.19671966.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,direct.xcai.pro,,Block,High,ARTEX llm-reseller,ARTEX llm-reseller - LLM API reseller endpoint [HackForLab],,,,,True
-DomainName,discover.pejera.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dl.pdnx.fr,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-DomainName,dl2.betahost.net,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+DomainName,artex.intentware.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-14 [CrowdStrike Falcon Intelligence],,,,,True

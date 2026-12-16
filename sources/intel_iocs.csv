@@ -256,3 +256,17 @@ qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,Harper Johns 
 68.183.117.152,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.68.183.117.152.sslip.io
 78.111.102.115,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.78.111.102.115.sslip.io
 94.198.190.22,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.94-198-190-22.sslip.io
+103.30.194.32,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host penunjang-artex-ih0gho-44c355-103-30-194-32.sslip.io
+85.215.52.212,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.85-215-52-212.sslip.io
+168.138.183.178,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.168.138.183.178.sslip.io
+38.55.215.6,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-8800.38.55.215.6.sslip.io
+45.32.236.108,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.45.32.236.108.sslip.io
+13.140.250.179,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-13-140-250-179.sslip.io
+39.107.71.238,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.39.107.71.238.sslip.io
+95.85.238.46,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.95-85-238-46.sslip.io
+107.182.130.46,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.107-182-130-46.sslip.io
+16.178.75.42,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.16.178.75.42.sslip.io
+124.198.131.80,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.124.198.131.80.sslip.io
+103.121.92.101,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-103-121-92-101.nip.io
+134.65.233.29,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-bf4ibe-a0be56-134-65-233-29.sslip.io
+84.32.83.10,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.84-32-83-10.sslip.io

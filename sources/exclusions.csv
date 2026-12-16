@@ -37,3 +37,5 @@ api.db-ip.com,domain,Legitimate IP-geolocation API used for victim lookup - hunt
 20.71.9.118,ipv4,Enterprise gateway (Azure) returning X-ARTEX-Platform-Control non-target defense header - defender not attacker
 45.223.64.201,ipv4,Imperva CDN edge - keyword collision (redirect) - not ARTEX
 190.151.144.183,ipv4,ISP SNMP device with location string ARTEX-ZARATE - keyword collision
+43.160.243.136,ipv4,"Tencent Cloud Windows host whose RDP/NetBIOS name is ARTEX - hostname collision, no ARTEX service"
+34.47.235.179,ipv4,"Web app (Google Cloud) showing a record ID containing 'artex' - keyword in app data, no ARTEX service"

@@ -34,14 +34,14 @@ Rules 4 to 7 are optional and need Enterprise and/or Bot Management. The bot-sco
 ## 3. Block employees from reaching ARTEX (Cloudflare Zero Trust / Gateway)
 
 1. Open **Zero Trust > Reusable components > Lists > Upload CSV**.
-2. Upload each file as its own list. Zero Trust lists hold 1,000 entries on Free and Standard plans, so the IP list comes in parts:
-   - `gateway_domains_block.csv`, type **Domains**, name `ARTEX domains`
+2. Upload each file as its own list. Zero Trust lists hold 1,000 entries on Free and Standard plans, so the domain and IP lists come in parts:
+   - `gateway_domains_block_part1.csv` and `_part2.csv`, type **Domains**, names `ARTEX domains 1` and `ARTEX domains 2`
    - `gateway_ips_block_part1.csv` to `_part4.csv`, type **IP addresses**, names `ARTEX IPs 1` to `ARTEX IPs 4`
    - `gateway_urls_block.csv`, type **URLs**, name `ARTEX URLs`
-3. Open **Traffic policies > DNS policies > Add a policy**. Selector **Domain**, operator **in list**, value `ARTEX domains`, action **Block**.
+3. Open **Traffic policies > DNS policies > Add a policy**. Selector **Domain**, operator **in list**, value `ARTEX domains 1`. Add an **Or** condition for `ARTEX domains 2`. Action **Block**.
 4. Open **Traffic policies > Network policies > Add a policy**. Selector **Destination IP**, operator **in list**, value `ARTEX IPs 1`. Add an **Or** condition for each other IP part. Action **Block**.
 
-`gateway_manifest.json` lists the current part files. The push script below handles the parts and policies for you.
+`gateway_manifest.json` lists the current part files. The number of parts grows as the feed grows, so check it after each update. The push script below handles the parts and policies for you.
 
 ## Keep it updated automatically (optional)
 
