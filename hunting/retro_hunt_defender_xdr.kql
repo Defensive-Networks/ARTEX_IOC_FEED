@@ -1,0 +1,32 @@
+// ARTEX retro-hunt - Microsoft Defender XDR Advanced Hunting (30-day maximum). Every tier, pulled live from the feed.
+// Run one numbered query at a time.
+// data as of 2026-12-18
+let ArtexIOC = externaldata(indicator:string, type:string, tier:string, category:string, hunt_action:string, confidence:string,
+    evidence:string, ports:string, last_seen:string, slash24:string, asn:string, as_name:string, source_class:string)
+    [@"https://raw.githubusercontent.com/Defensive-Networks/ARTEX_IOC_FEED/main/hunting/hunt_all_indicators.csv"] with (format="csv", ignoreFirstRecord=true);
+let IPs = ArtexIOC | where type in ("ipv4", "ipv6") | project indicator, tier, category, hunt_action;
+let Ranges = ArtexIOC | where type == "cidr" | project range=indicator, tier, hunt_action;
+let Domains = ArtexIOC | where type == "domain" | project indicator, tier, category, hunt_action;
+let ArtexName = @"(^|\.)artex[a-z0-9-]*\.|(\d{1,3}[.-]){3}\d{1,3}\.(sslip|nip)\.io$";
+let Net = union isfuzzy=true
+    (DeviceNetworkEvents | where Timestamp > ago(30d) | project Timestamp, Table="DeviceNetworkEvents", Who=DeviceName, SrcIP=LocalIP, DstIP=RemoteIP),
+    (AADSignInEventsBeta | where Timestamp > ago(30d) | project Timestamp, Table="AADSignInEventsBeta", Who=AccountUpn, SrcIP=IPAddress, DstIP=""),
+    (CloudAppEvents | where Timestamp > ago(30d) | project Timestamp, Table="CloudAppEvents", Who=AccountDisplayName, SrcIP=IPAddress, DstIP="")
+    | mv-expand IP = pack_array(SrcIP, DstIP) to typeof(string)
+    | where isnotempty(IP) | extend Direction = iff(IP == SrcIP, "from IOC", "to IOC");
+// 1. Exact IP hits, every tier
+Net | join kind=inner (IPs) on $left.IP == $right.indicator
+| summarize FirstSeen=min(Timestamp), LastSeen=max(Timestamp), Events=count(), Who=make_set(Who, 25), Tables=make_set(Table), Direction=make_set(Direction)
+    by IP, tier, category, hunt_action
+| order by tier asc, LastSeen desc;
+// 2. Hits inside ARTEX-dense /24 ranges
+Net | extend range = strcat(extract(@"^(\d+\.\d+\.\d+)\.\d+$", 1, IP), ".0/24")
+| join kind=inner (Ranges) on range
+| summarize FirstSeen=min(Timestamp), LastSeen=max(Timestamp), Events=count(), Who=make_set(Who, 25) by IP, range, tier, hunt_action;
+// 3. Listed domains, and 4. ARTEX-style hostnames not in the feed yet
+DeviceNetworkEvents | where Timestamp > ago(30d) and isnotempty(RemoteUrl)
+| extend Host = tolower(extract(@"^(?:[a-z]+://)?([^/:]+)", 1, RemoteUrl))
+| join kind=leftouter (Domains) on $left.Host == $right.indicator
+| where isnotempty(tier) or Host matches regex ArtexName
+| summarize FirstSeen=min(Timestamp), LastSeen=max(Timestamp), Events=count(), Who=make_set(DeviceName, 25),
+    Processes=make_set(InitiatingProcessFileName, 10) by Host, tier=coalesce(tier, "not in feed - review"), hunt_action;

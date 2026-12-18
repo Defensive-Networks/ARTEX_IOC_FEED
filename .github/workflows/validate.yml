@@ -12,7 +12,7 @@ jobs:
         run: |
           python3 scripts/build.py
           pip install pysigma stix2 && python3 -c "from sigma.collection import SigmaCollection as S; c=S.load_ruleset(['siem/sigma']); assert not [e for r in c.rules for e in r.errors]"
-          git diff --exit-code -I "^# generated" -- crowdstrike cloudflare zscaler cato netskope firewall dns edr siem data ':!data/iocs.json' || (echo "Feeds are stale - run scripts/build.py and commit" && exit 1)
+          git diff --exit-code -I "^# generated" -- crowdstrike cloudflare zscaler cato netskope firewall dns edr siem hunting data ':!data/iocs.json' || (echo "Feeds are stale - run scripts/build.py and commit" && exit 1)
       - name: Dry-run the push script
         run: |
           CLOUDFLARE_API_TOKEN=dummy python3 scripts/push_to_cloudflare.py --dry-run waf-list --account-id x --tiers block,block_ranges

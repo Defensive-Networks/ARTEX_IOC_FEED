@@ -59,4 +59,4 @@ Add the images and digests in `../edr/container_images.csv` to your image assess
 
 ## 4. Falcon Intelligence subscribers
 
-Search **Intelligence > Actors / Indicators** for ARTEX and the actors that use it: VAPOR PANDA, Storm-0940, and Storm-3358. CrowdStrike-published indicators update there automatically. This repo includes a snapshot of the Falcon Intelligence ARTEX indicators (2026-12-02), plus Shodan-confirmed consoles and other vendors' indicators on top.
+Search **Intelligence > Actors / Indicators** for ARTEX and the actors that use it: VAPOR PANDA, Storm-0940, and Storm-3358. Indicators published there update automatically and complement this feed.

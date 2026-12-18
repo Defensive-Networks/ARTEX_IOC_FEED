@@ -2,9 +2,9 @@
 """
 Build every feed in this repo from the curated sources.
 
-  sources/intel_iocs.csv          published threat-intel IOCs (FBI, Microsoft, CrowdStrike, Wiz, ...)
-  sources/shodan_observations.csv every Shodan "artex" host, classified (block / monitor / compromised / exclude)
-  sources/shodan_domains.csv      domains seen on ARTEX consoles in Shodan (hostnames, redirects, cert CNs)
+  sources/intel_iocs.csv          published threat-intel IOCs (FBI, Microsoft, Wiz, ...)
+  sources/scan_observations.csv   every internet-scan "artex" host, classified (block / monitor / compromised / exclude)
+  sources/scan_domains.csv        domains seen on ARTEX consoles in scan data (hostnames, redirects, cert CNs)
   sources/exclusions.csv          indicators deliberately kept out of block feeds (false positives)
 
 Run:  python3 scripts/build.py          (exits non-zero if any validation fails)
@@ -77,9 +77,9 @@ def guarded(net):
 
 def main():
     intel = read_csv(P("sources", "intel_iocs.csv"))
-    shodan = read_csv(P("sources", "shodan_observations.csv"))
-    if os.path.exists(P("sources", "shodan_observations_updates.csv")):   # later Shodan pulls, same columns
-        shodan += read_csv(P("sources", "shodan_observations_updates.csv"))
+    scan = read_csv(P("sources", "scan_observations.csv"))
+    if os.path.exists(P("sources", "scan_observations_updates.csv")):   # later scan re-checks, same columns
+        scan += read_csv(P("sources", "scan_observations_updates.csv"))
     excl = read_csv(P("sources", "exclusions.csv"))
     excluded = {e["indicator"].strip().lower() for e in excl}
 
@@ -103,21 +103,21 @@ def main():
         iocs[key] = {"indicator": ind, "type": typ, "tier": tier, "category": category,
                      "source": source, "notes": notes, "ports": port, "last_seen": last_seen}
 
-    for r in intel + read_csv(P("sources", "shodan_domains.csv")):
+    for r in intel + read_csv(P("sources", "scan_domains.csv")):
         add(r["indicator"].strip(), r["type"], r["tier"], r["category"], r["source"], r["notes"])
 
-    # CrowdStrike Falcon Intelligence export (scripts/import_crowdstrike.py)
-    for r in read_csv(P("sources", "crowdstrike_iocs.csv")):
+    # partner threat-intelligence indicators
+    for r in read_csv(P("sources", "partner_intel_iocs.csv")):
         if r["indicator"].strip().lower() in excluded:
-            print(f"note: CrowdStrike indicator {r['indicator']} is in exclusions.csv - skipped")
+            print(f"note: partner indicator {r['indicator']} is in exclusions.csv - skipped")
             continue
         add(r["indicator"].strip(), r["type"], r["tier"], r["category"], r["source"], r["notes"],
             last_seen=r["last_seen"])
 
-    for r in shodan:
+    for r in scan:
         if r["tier"] in ("", "exclude"):
             continue
-        add(r["ip"], "ipv4", r["tier"], r["class"], "Shodan " + r["date"],
+        add(r["ip"], "ipv4", r["tier"], r["class"], "Internet scan " + r["date"],
             f"{r['evidence']} ({'; '.join(x for x in (r['org'], r['country']) if x)})".replace(" ()", ""), r["port"], r["date"])
 
     # ------------------------------------------------------------ validation
@@ -259,10 +259,10 @@ def main():
         stats[r["tier"]][r["type"]] += 1
     write(P("data", "iocs.json"), json.dumps({"generated": today, "stats": stats,
                                               "indicators": [{c: r[c] for c in cols} for r in allrows]}, indent=1))
-    sh_all = sorted({r["ip"] for r in shodan if r["tier"] in ("block", "monitor", "compromised")},
+    sh_all = sorted({r["ip"] for r in scan if r["tier"] in ("block", "monitor", "compromised")},
                     key=lambda x: int(ipaddress.ip_address(x)))
-    write(P("firewall", "ip_shodan_all_artex_related.txt"),
-          head("every Shodan 'artex' IP except false positives (block + monitor + compromised victims) - OPT-IN",
+    write(P("firewall", "ip_all_artex_related.txt"),
+          head("every internet-scan 'artex' IP except false positives (block + monitor + compromised victims) - OPT-IN",
                len(sh_all)) + "".join(x + "\n" for x in sh_all))
     # /24 and ASN roll-ups of block-tier IPs
     by24, byasn = {}, {}

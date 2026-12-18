@@ -45,7 +45,7 @@ The number of parts changes as lists cross 1,000 entries, so check `gateway_mani
 
 ## Keep it updated automatically (optional)
 
-`../scripts/push_to_cloudflare.py` does all of the above through the API and replaces list contents on each run. Its options are documented at the top of the script and in the main README. `../examples/github-actions-sync.yml` runs it on a schedule.
+`../scripts/push_to_cloudflare.py` does all of the above through the API and replaces list contents on each run. Its options are documented at the top of the script and in the main README. `github-actions-sync.yml` runs it on a schedule.
 
 ## Before you turn on Block
 

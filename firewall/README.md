@@ -10,7 +10,7 @@
 | `urls_block.txt` | Payload and C2 URLs (for web filtering) |
 | `ip_monitor.txt` | Shared or VPN IPs. **Log only, don't block** |
 | `ip_compromised_victims.txt` | **Compromised victim hosts, high risk.** Servers ARTEX broke into that may now be attacker-controlled. Alert on any connection. Block if you have no business need to reach them |
-| `ip_shodan_all_artex_related.txt` | Everything Shodan matched except false positives (block + monitor + compromised). Reference only. It includes `monitor` addresses, so don't block it as a whole |
+| `ip_all_artex_related.txt` | Every ARTEX-related IP from our scan triage except false positives (block + monitor + compromised). Reference only. It includes `monitor` addresses, so don't block it as a whole |
 | `checkpoint_ioc_feed.csv` | Check Point IOC import format |
 | `windows_firewall_block.ps1`, `linux_ipset_block.sh`, `nftables_artex.nft` | Host-firewall scripts for servers |
 

@@ -7,6 +7,7 @@ Generate product-specific import files from data/iocs.csv (run automatically by 
   edr/       CrowdStrike Falcon, Microsoft Defender for Endpoint, generic EDR CSV, container images
   siem/      STIX 2.1, Microsoft Sentinel (JSON + CSV), Splunk lookups, CrowdStrike NG-SIEM lookups,
              KQL / SPL / CQL hunting queries, Sigma rules
+  hunting/   expert hunt pack: all tiers with hunt actions, retro-hunt queries, pivots, domain patterns, victim artifacts
   cloudflare/waf_rules.md  copy-paste version of waf_rules.json
 """
 import csv
@@ -637,8 +638,279 @@ def main():
     edr(by)
     siem(rows, by)
     cloudflare_md()
-    print("export_formats: crowdstrike/ zscaler/ cato/ netskope/ firewall/ dns/ edr/ siem/ cloudflare/waf_rules.md written")
+    hunting(rows)
+    print("export_formats: crowdstrike/ zscaler/ cato/ netskope/ firewall/ dns/ edr/ siem/ hunting/ cloudflare/waf_rules.md written")
 
 
 if __name__ == "__main__":
     main()
+
+
+# ----------------------------------------------------------------------------- hunting (expert pack)
+RAW = "https://raw.githubusercontent.com/Defensive-Networks/ARTEX_IOC_FEED/main/"
+HUNT_COLS = ["indicator", "type", "tier", "category", "hunt_action", "confidence", "evidence", "ports",
+             "last_seen", "slash24", "asn", "as_name", "source_class"]
+ACTION = {
+    "block": "ARTEX-operated infrastructure. Any connection is contact with an attacker: find the internal host, time window and data volume",
+    "block_ranges": "Range packed with ARTEX consoles. Resolve the exact IP; treat as block-tier if it is listed, otherwise investigate",
+    "monitor": "Shared or low-confidence. Never act on it alone; correlate with ARTEX user-agents, JA4, probe paths or a block-tier hit",
+    "compromised": "Victim server an ARTEX operator reached. Inbound from it is attack traffic; outbound to it needs investigation (staging or C2)",
+}
+PLATFORMS = ("sslip.io", "nip.io", "ts.net", "pages.dev", "duckdns.org", "zeabur.app", "hstgr.cloud", "dpdns.org",
+             "web.app", "eu.org", "us.ci", "eu.cc", "de5.net", "ccwu.cc", "cc.cd", "workers.dev", "vercel.app")
+EMBED = re.compile(r"(\d{1,3})[.-](\d{1,3})[.-](\d{1,3})[.-](\d{1,3})\.(?:sslip|nip)\.io$", re.I)
+ARTIFACT = re.compile(r"\b(artex-(?:exploit|probe|push(?!ed)|verify|write|rce|poc|node|trap|pwn|scopecheck|watch|ro|test)[a-z0-9-]*|artex-i\d+[a-z0-9-]*|backdoor-persist|i\d{4,}probe)", re.I)
+
+
+def artifact_norm(a):
+    segs = []
+    for seg in a.lower().rstrip("-").split("-"):
+        seg = re.sub(r"^i\d{3,}(probe)?$", r"i<id>\1", seg)
+        seg = re.sub(r"^(?=.*\d)[0-9a-f]{3,}[a-z]?$", "<id>", seg)
+        segs.append(seg)
+    return "-".join(segs)
+
+
+def source_class(s):
+    s = s.lower()
+    return "partner intel" if s.startswith("partner") else "internet scan" if s.startswith("internet scan") else "public reporting"
+
+
+def confidence(r):
+    m = re.search(r"confidence (\w+)", r["notes"])
+    if m and m.group(1).lower() != "n/a":
+        return m.group(1).lower()
+    return {"block": "high", "block_ranges": "medium", "monitor": "low", "compromised": "high"}.get(r["tier"], "")
+
+
+def zone(d):
+    for p in PLATFORMS:
+        if d == p or d.endswith("." + p):
+            return p
+    parts = d.split(".")
+    return ".".join(parts[-3:]) if len(parts) > 2 and len(parts[-2]) <= 3 else ".".join(parts[-2:])
+
+
+def hunting(rows):
+    order = {"block": 0, "block_ranges": 1, "compromised": 2, "monitor": 3}
+    rows = sorted(rows, key=lambda r: (order.get(r["tier"], 9), r["type"], r["indicator"]))
+    asof = max(r["last_seen"] for r in rows if r["last_seen"])
+    out = [[r["indicator"], r["type"], r["tier"], r["category"], ACTION.get(r["tier"], ""), confidence(r),
+            clean(r["notes"], 300), r["ports"], r["last_seen"], r["slash24"], r["asn"], r["as_name"],
+            source_class(r["source"])] for r in rows]
+    write_csv(P("hunting", "hunt_all_indicators.csv"), HUNT_COLS, out)
+
+    # recently active: last_seen within 7 days of the newest date in the feed
+    import datetime as dt
+    cut = (dt.date.fromisoformat(asof) - dt.timedelta(days=7)).isoformat()
+    recent = sorted((o for o in out if o[8] >= cut), key=lambda o: (o[8], -order.get(o[2], 9)), reverse=True)
+    write_csv(P("hunting", "recent_activity.csv"), HUNT_COLS, recent)
+
+    # infrastructure pivots: where ARTEX lives, by ASN and by /24
+    from collections import Counter, defaultdict
+    ranges = {r["indicator"] for r in rows if r["type"] == "cidr" and r["tier"] == "block_ranges"}
+    piv = defaultdict(lambda: Counter())
+    meta = {}
+    for r in rows:
+        if r["type"] != "ipv4":
+            continue
+        for level, key, name in (("slash24", r["slash24"], r["as_name"]), ("asn", r["asn"], r["as_name"])):
+            if not key:
+                continue
+            piv[(level, key)][r["tier"]] += 1
+            piv[(level, key)]["console"] += r["category"] == "artex-console"
+            m = meta.setdefault((level, key), {"name": name, "last": ""})
+            m["last"] = max(m["last"], r["last_seen"])
+    prow = []
+    for (level, key), c in piv.items():
+        flag = ("already a block range" if level == "slash24" and key in ranges else
+                "dense: 5+ ARTEX consoles" if level == "slash24" and c["console"] >= 5 else "")
+        prow.append([level, key, meta[(level, key)]["name"], c["block"], c["monitor"], c["compromised"],
+                     c["console"], meta[(level, key)]["last"], flag])
+    prow.sort(key=lambda x: (x[0] != "asn", -(x[3] + x[5]), x[1]))
+    write_csv(P("hunting", "infrastructure_pivots.csv"),
+              ["level", "key", "as_name", "block_ips", "monitor_ips", "compromised_ips", "artex_consoles", "last_seen", "flag"], prow)
+
+    # domain patterns: which platforms and naming styles operators use
+    doms = [r for r in rows if r["type"] == "domain" and r["tier"] in ("block", "monitor")]
+    zc = Counter(zone(r["indicator"]) for r in doms)
+    ztop = sorted(zc.items(), key=lambda kv: (-kv[1], kv[0]))[:40]
+    drows = []
+    styles = [("first label is artex", r"^artex\.", lambda d: d.startswith("artex.")),
+              ("starts with artex-", r"^artex-", lambda d: d.startswith("artex-")),
+              ("artex label deeper in the name", r"[.-]artex[a-z0-9]*[.-]", lambda d: not d.startswith("artex") and re.search(r"(^|[.-])artex[a-z0-9]*[.-]", d)),
+              ("IP embedded via sslip.io / nip.io", r"(\d{1,3}[.-]){3}\d{1,3}\.(sslip|nip)\.io$", lambda d: EMBED.search(d))]
+    for name, rx, fn in styles:
+        hits = [r["indicator"] for r in doms if fn(r["indicator"])]
+        drows.append(["naming", name, rx, len(hits), hits[0] if hits else "",
+                      "Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed"])
+    for z, n in ztop:
+        ex = next(r["indicator"] for r in doms if zone(r["indicator"]) == z)
+        shared = z in PLATFORMS
+        drows.append(["parent zone", z, r"(^|\.)artex[a-z0-9-]*\..*" + re.escape(z) + "$" if shared else re.escape(z) + "$", n, ex,
+                      "Free/shared hosting platform: hunt for artex* names under it, don't block the platform" if shared
+                      else "Operator-registered zone: check other subdomains in passive DNS"])
+    write_csv(P("hunting", "domain_patterns.csv"), ["kind", "pattern", "regex", "domains_in_feed", "example", "hunt_note"], drows)
+
+    # victim artifacts: what ARTEX leaves on servers it reaches
+    vic = [r for r in rows if r["tier"] == "compromised"]
+    write_csv(P("hunting", "victim_artifacts.csv"), ["ip", "ports", "last_seen", "evidence", "asn", "as_name"],
+              [[r["indicator"], r["ports"], r["last_seen"], clean(r["notes"], 300), r["asn"], r["as_name"]] for r in vic])
+    names = Counter()
+    for r in vic:
+        for a in {artifact_norm(m.group(1)) for m in ARTIFACT.finditer(r["notes"])}:
+            names[a] += 1
+    write_csv(P("hunting", "victim_artifact_names.csv"), ["artifact_pattern", "victim_hosts"],
+              sorted(names.items(), key=lambda kv: (-kv[1], kv[0])))
+
+    # retro-hunt queries (all tiers, pulled live from this repo or an uploaded lookup)
+    cidrs = sorted(ranges)
+    assert all(c.endswith('/24') for c in cidrs), 'retro-hunt range join assumes /24 block ranges'
+    kql_ext = f"""let ArtexIOC = externaldata(indicator:string, type:string, tier:string, category:string, hunt_action:string, confidence:string,
+    evidence:string, ports:string, last_seen:string, slash24:string, asn:string, as_name:string, source_class:string)
+    [@"{RAW}hunting/hunt_all_indicators.csv"] with (format="csv", ignoreFirstRecord=true);
+let IPs = ArtexIOC | where type in ("ipv4", "ipv6") | project indicator, tier, category, hunt_action;
+let Ranges = ArtexIOC | where type == "cidr" | project range=indicator, tier, hunt_action;
+let Domains = ArtexIOC | where type == "domain" | project indicator, tier, category, hunt_action;
+let ArtexName = @"(^|\\.)artex[a-z0-9-]*\\.|(\\d{{1,3}}[.-]){{3}}\\d{{1,3}}\\.(sslip|nip)\\.io$";"""
+    write(P("hunting", "retro_hunt_sentinel.kql"), f"""// ARTEX retro-hunt - Microsoft Sentinel (Logs). Every tier, pulled live from the feed.
+// Run one numbered query at a time. Tables you don't have are skipped (isfuzzy=true).
+// data as of {asof}
+{kql_ext}
+let lookback = 90d;
+let Net = union isfuzzy=true
+    (CommonSecurityLog | where TimeGenerated > ago(lookback) | project TimeGenerated, Table="CommonSecurityLog", Who=DeviceName, SrcIP=SourceIP, DstIP=DestinationIP),
+    (DeviceNetworkEvents | where TimeGenerated > ago(lookback) | project TimeGenerated, Table="DeviceNetworkEvents", Who=DeviceName, SrcIP=LocalIP, DstIP=RemoteIP),
+    (SigninLogs | where TimeGenerated > ago(lookback) | project TimeGenerated, Table="SigninLogs", Who=UserPrincipalName, SrcIP=IPAddress, DstIP=""),
+    (AzureActivity | where TimeGenerated > ago(lookback) | project TimeGenerated, Table="AzureActivity", Who=Caller, SrcIP=CallerIpAddress, DstIP=""),
+    (OfficeActivity | where TimeGenerated > ago(lookback) | project TimeGenerated, Table="OfficeActivity", Who=UserId, SrcIP=ClientIP, DstIP="")
+    | mv-expand IP = pack_array(SrcIP, DstIP) to typeof(string)
+    | where isnotempty(IP) | extend Direction = iff(IP == SrcIP, "from IOC", "to IOC");
+// 1. Exact IP hits, every tier
+Net | join kind=inner (IPs) on $left.IP == $right.indicator
+| summarize FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated), Events=count(), Who=make_set(Who, 25), Tables=make_set(Table), Direction=make_set(Direction)
+    by IP, tier, category, hunt_action
+| order by tier asc, LastSeen desc;
+// 2. Hits inside ARTEX-dense /24 ranges (catches consoles not yet listed one by one)
+Net | extend range = strcat(extract(@"^(\\d+\\.\\d+\\.\\d+)\\.\\d+$", 1, IP), ".0/24")
+| join kind=inner (Ranges) on range
+| summarize FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated), Events=count(), Who=make_set(Who, 25) by IP, range, tier, hunt_action
+| order by LastSeen desc;
+// 3. DNS / URL hits on listed domains
+union isfuzzy=true
+    (DnsEvents | where TimeGenerated > ago(90d) | project TimeGenerated, Who=Computer, Host=tolower(Name)),
+    (DeviceNetworkEvents | where TimeGenerated > ago(90d) and isnotempty(RemoteUrl) | project TimeGenerated, Who=DeviceName, Host=tolower(extract(@"^(?:[a-z]+://)?([^/:]+)", 1, RemoteUrl))),
+    (CommonSecurityLog | where TimeGenerated > ago(90d) and isnotempty(DestinationHostName) | project TimeGenerated, Who=DeviceName, Host=tolower(DestinationHostName))
+| join kind=inner (Domains) on $left.Host == $right.indicator
+| summarize FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated), Events=count(), Who=make_set(Who, 25) by Host, tier, category, hunt_action;
+// 4. ARTEX-style hostnames that are NOT in the feed yet (new operator infrastructure)
+union isfuzzy=true
+    (DnsEvents | where TimeGenerated > ago(90d) | project TimeGenerated, Who=Computer, Host=tolower(Name)),
+    (DeviceNetworkEvents | where TimeGenerated > ago(90d) and isnotempty(RemoteUrl) | project TimeGenerated, Who=DeviceName, Host=tolower(extract(@"^(?:[a-z]+://)?([^/:]+)", 1, RemoteUrl)))
+| where Host matches regex ArtexName
+| join kind=leftanti (Domains) on $left.Host == $right.indicator
+| summarize FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated), Events=count(), Who=make_set(Who, 25) by Host;
+""")
+    write(P("hunting", "retro_hunt_defender_xdr.kql"), f"""// ARTEX retro-hunt - Microsoft Defender XDR Advanced Hunting (30-day maximum). Every tier, pulled live from the feed.
+// Run one numbered query at a time.
+// data as of {asof}
+{kql_ext}
+let Net = union isfuzzy=true
+    (DeviceNetworkEvents | where Timestamp > ago(30d) | project Timestamp, Table="DeviceNetworkEvents", Who=DeviceName, SrcIP=LocalIP, DstIP=RemoteIP),
+    (AADSignInEventsBeta | where Timestamp > ago(30d) | project Timestamp, Table="AADSignInEventsBeta", Who=AccountUpn, SrcIP=IPAddress, DstIP=""),
+    (CloudAppEvents | where Timestamp > ago(30d) | project Timestamp, Table="CloudAppEvents", Who=AccountDisplayName, SrcIP=IPAddress, DstIP="")
+    | mv-expand IP = pack_array(SrcIP, DstIP) to typeof(string)
+    | where isnotempty(IP) | extend Direction = iff(IP == SrcIP, "from IOC", "to IOC");
+// 1. Exact IP hits, every tier
+Net | join kind=inner (IPs) on $left.IP == $right.indicator
+| summarize FirstSeen=min(Timestamp), LastSeen=max(Timestamp), Events=count(), Who=make_set(Who, 25), Tables=make_set(Table), Direction=make_set(Direction)
+    by IP, tier, category, hunt_action
+| order by tier asc, LastSeen desc;
+// 2. Hits inside ARTEX-dense /24 ranges
+Net | extend range = strcat(extract(@"^(\\d+\\.\\d+\\.\\d+)\\.\\d+$", 1, IP), ".0/24")
+| join kind=inner (Ranges) on range
+| summarize FirstSeen=min(Timestamp), LastSeen=max(Timestamp), Events=count(), Who=make_set(Who, 25) by IP, range, tier, hunt_action;
+// 3. Listed domains, and 4. ARTEX-style hostnames not in the feed yet
+DeviceNetworkEvents | where Timestamp > ago(30d) and isnotempty(RemoteUrl)
+| extend Host = tolower(extract(@"^(?:[a-z]+://)?([^/:]+)", 1, RemoteUrl))
+| join kind=leftouter (Domains) on $left.Host == $right.indicator
+| where isnotempty(tier) or Host matches regex ArtexName
+| summarize FirstSeen=min(Timestamp), LastSeen=max(Timestamp), Events=count(), Who=make_set(DeviceName, 25),
+    Processes=make_set(InitiatingProcessFileName, 10) by Host, tier=coalesce(tier, "not in feed - review"), hunt_action;
+""")
+    cidr_list = ", ".join(f'"{c}"' for c in cidrs)
+    write(P("hunting", "retro_hunt_ngsiem.cql"), f"""// ARTEX retro-hunt - CrowdStrike Falcon Next-Gen SIEM / LogScale. Set the time picker to 90 days.
+// First upload hunting/hunt_all_indicators.csv as a lookup file named artex_hunt_all_indicators.csv
+// (Next-Gen SIEM > Lookup files). Re-upload it after each feed update. Run one numbered query at a time.
+// data as of {asof}
+
+// 1. Network connections to or from any listed IP, every tier
+#event_simpleName=/^(NetworkConnectIP4|NetworkReceiveAcceptIP4)$/
+| match(file="artex_hunt_all_indicators.csv", field=RemoteAddressIP4, column=indicator, include=[tier, category, hunt_action], strict=true)
+| groupBy([RemoteAddressIP4, tier, category, hunt_action], function=[count(as=events), min(@timestamp, as=first_seen), max(@timestamp, as=last_seen), collect([aid, ComputerName, #event_simpleName], limit=25)])
+
+// 2. Connections into ARTEX-dense /24 ranges
+#event_simpleName=NetworkConnectIP4
+| cidr(RemoteAddressIP4, subnet=[{cidr_list}])
+| groupBy([RemoteAddressIP4], function=[count(as=events), max(@timestamp, as=last_seen), collect([aid, ComputerName], limit=25)])
+
+// 3. DNS requests for listed domains
+#event_simpleName=DnsRequest
+| DomainName := lower(DomainName)
+| match(file="artex_hunt_all_indicators.csv", field=DomainName, column=indicator, include=[tier, category, hunt_action], strict=true)
+| groupBy([DomainName, tier, hunt_action], function=[count(as=events), max(@timestamp, as=last_seen), collect([aid, ComputerName], limit=25)])
+
+// 4. ARTEX-style hostnames that are not in the feed yet
+#event_simpleName=DnsRequest
+| DomainName=/(^|\\.)artex[a-z0-9-]*\\.|(\\d{{1,3}}[.-]){{3}}\\d{{1,3}}\\.(sslip|nip)\\.io$/i
+| match(file="artex_hunt_all_indicators.csv", field=DomainName, column=indicator, include=[tier], strict=false)
+| default(field=tier, value="not in feed - review")
+| groupBy([DomainName, tier], function=[count(as=events), max(@timestamp, as=last_seen), collect([aid, ComputerName], limit=25)])
+""")
+    write(P("hunting", "retro_hunt_splunk.spl"), f"""``` ARTEX retro-hunt - Splunk (CIM data models). Every tier.
+    Setup: upload hunting/hunt_all_indicators.csv as a lookup table file, then create two lookup definitions on it:
+      artex_hunt_all_indicators  (default exact match)
+      artex_hunt_ranges          (Advanced options > Match type: CIDR(indicator))
+    Re-upload the file after each feed update. data as of {asof} ```
+
+``` 1. Traffic to or from any listed IP or ARTEX-dense range ```
+| tstats summariesonly=false count min(_time) as first_seen max(_time) as last_seen values(All_Traffic.dest_port) as ports
+    from datamodel=Network_Traffic where earliest=-90d by All_Traffic.src All_Traffic.dest
+| rename All_Traffic.* as *
+| lookup artex_hunt_all_indicators indicator as dest OUTPUT tier as dest_tier hunt_action as dest_action
+| lookup artex_hunt_all_indicators indicator as src OUTPUT tier as src_tier hunt_action as src_action
+| lookup artex_hunt_ranges indicator as dest OUTPUT indicator as dest_range
+| where isnotnull(dest_tier) OR isnotnull(src_tier) OR isnotnull(dest_range)
+| convert ctime(first_seen) ctime(last_seen)
+| sort - last_seen
+
+``` 2. DNS queries for listed domains, plus ARTEX-style names not in the feed yet ```
+| tstats summariesonly=false count max(_time) as last_seen values(DNS.src) as src from datamodel=Network_Resolution where earliest=-90d by DNS.query
+| rename DNS.query as query | eval query=lower(query)
+| lookup artex_hunt_all_indicators indicator as query OUTPUT tier hunt_action
+| where isnotnull(tier) OR match(query, "(^|[.])artex[a-z0-9-]*[.]|([0-9]{{1,3}}[.-]){{3}}[0-9]{{1,3}}[.](sslip|nip)[.]io$")
+| eval tier=coalesce(tier, "not in feed - review") | convert ctime(last_seen)
+""")
+
+    # generated block in hunting/README.md
+    tc = Counter((r["tier"], r["type"]) for r in rows)
+    n = lambda x: f"{x:,}"
+    block = [f"<!-- hunt-pack:start (generated by scripts/build.py - do not edit) -->",
+             f"**Hunt pack, data as of {asof}.** Every file below is rebuilt with each feed update.", "",
+             "| File | What it's for | Rows |", "|---|---|---|",
+             f"| `hunt_all_indicators.csv` | Every indicator in every tier with tier, hunt action, confidence, evidence, ports, /24, ASN and source class. The master list for retro-hunts | {n(len(out))} |",
+             f"| `recent_activity.csv` | Indicators seen in the 7 days up to {asof}. Hunt these first | {n(len(recent))} |",
+             f"| `retro_hunt_sentinel.kql`, `retro_hunt_defender_xdr.kql` | Retro-hunts that pull `hunt_all_indicators.csv` live: exact IPs (both directions), dense /24s, listed domains, and ARTEX-style hostnames not in the feed yet | - |",
+             f"| `retro_hunt_ngsiem.cql`, `retro_hunt_splunk.spl` | The same hunts for CrowdStrike Next-Gen SIEM and Splunk (upload the CSV as a lookup) | - |",
+             f"| `infrastructure_pivots.csv` | ARTEX hosts per ASN and per /24, with dense ranges flagged. Use it to judge new IPs in the same networks | {n(len(prow))} |",
+             f"| `domain_patterns.csv` | Naming styles and parent zones operators use, with regexes that catch hosts not yet listed | {n(len(drows))} |",
+             f"| `victim_artifacts.csv`, `victim_artifact_names.csv` | Servers ARTEX reached and the artifacts it left. Check your own services for the same names | {n(len(vic))} / {n(len(names))} |",
+             f"| `ja4_tool_fingerprints.csv`, `ja4_watchlist.csv` | TLS and HTTP client fingerprints of the tools ARTEX drives (section 7) | static |", "",
+             f"Feed totals: {n(tc[('block','ipv4')] + tc[('block','ipv6')])} block IPs, {n(tc[('block','domain')])} block domains, "
+             f"{n(tc[('block','url')])} URLs, {n(tc[('block_ranges','cidr')])} block ranges, {n(sum(v for (t, _), v in tc.items() if t == 'monitor'))} monitor, "
+             f"{n(tc[('compromised','ipv4')])} compromised victim hosts.",
+             "<!-- hunt-pack:end -->"]
+    p = P("hunting", "README.md")
+    s = open(p, encoding="utf-8").read()
+    s = re.sub(r"<!-- hunt-pack:start.*?<!-- hunt-pack:end -->", lambda m: "\n".join(block), s, flags=re.S)
+    write(p, s)

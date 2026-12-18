@@ -1,4 +1,6 @@
 indicator,tier,category
+23.153.36.0/24,block_ranges,artex-console-range
+23.225.199.0/24,block_ranges,artex-console-range
 23.248.203.0/24,block_ranges,artex-console-range
 38.11.56.0/24,block_ranges,artex-console-range
 38.11.63.0/24,block_ranges,artex-console-range
@@ -20,3 +22,7 @@ indicator,tier,category
 173.0.3.0/24,block_ranges,artex-console-range
 178.16.54.0/24,monitor,abuse-segment
 180.178.58.0/24,block_ranges,artex-console-range
+182.16.14.0/24,block_ranges,artex-console-range
+182.16.98.0/24,block_ranges,artex-console-range
+185.202.103.0/24,block_ranges,artex-console-range
+186.244.247.0/24,block_ranges,artex-console-range

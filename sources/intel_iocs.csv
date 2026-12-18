@@ -1,5 +1,5 @@
 indicator,type,tier,category,source,notes
-38.244.50.120,ipv4,block,artex-host,FBI FLASH-20261113-001; CrowdStrike; SOCRadar; HackForLab,ARTEX instance + open directory (port 18899) - South Korea finance intrusion
+38.244.50.120,ipv4,block,artex-host,FBI FLASH-20261113-001; SOCRadar; HackForLab,ARTEX instance + open directory (port 18899) - South Korea finance intrusion
 144.172.64.60,ipv4,block,attacker-vps,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab,Storm-0940 ConnectWise campaign - sign-in/Graph activity
 144.172.64.99,ipv4,block,attacker-vps,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab,Storm-0940 password-spray source
 144.172.64.128,ipv4,block,attacker-vps,FBI FLASH-20261113-001; Microsoft via MMD; HackForLab,Storm-0940 primary app-only sign-in source
@@ -119,15 +119,15 @@ indicator,type,tier,category,source,notes
 187.15.88.186,ipv4,monitor,vpn-exit,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
 187.15.90.217,ipv4,monitor,vpn-exit,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
 187.15.89.186,ipv4,monitor,vpn-exit,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
-101.53.80.20,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-205.214.59.31,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-124.155.252.63,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-154.201.79.246,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-23.248.249.90,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-23.158.220.98,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-103.248.148.84,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-203.160.133.172,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
-209.209.85.38,ipv4,monitor,proxy,FBI FLASH-20261113-001; CrowdStrike,Proxy (South Korea finance campaign) - alert do not auto-block
+101.53.80.20,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+205.214.59.31,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+124.155.252.63,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+154.201.79.246,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+23.248.249.90,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+23.158.220.98,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+103.248.148.84,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+203.160.133.172,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+209.209.85.38,ipv4,monitor,proxy,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
 23.248.226.250,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
 23.248.226.251,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
 23.248.226.252,ipv4,monitor,proxy,Zscaler via MMD,Work server / proxy - MMD T3
@@ -164,7 +164,7 @@ indicator,type,tier,category,source,notes
 52.128.238.126,ipv4,monitor,historical,Barracuda via dev.to,Historical - verify against current telemetry
 221.146.68.107,ipv4,monitor,historical,Barracuda via dev.to,Historical - verify against current telemetry (likely Korean ISP)
 2a09:bac1:7680:3d0::26b:5b,ipv6,monitor,shared-egress,Barracuda via dev.to,Cloudflare WARP IPv6 egress (2a09:bac0::/29) - NEVER hard block
-xcai.pro,domain,block,llm-reseller,FBI FLASH-20261113-001; CrowdStrike; HackForLab; MMD,LLM API reseller used by ARTEX operators - egress from your network suggests an operator inside
+xcai.pro,domain,block,llm-reseller,FBI FLASH-20261113-001; HackForLab; MMD,LLM API reseller used by ARTEX operators - egress from your network suggests an operator inside
 direct.xcai.pro,domain,block,llm-reseller,HackForLab,LLM API reseller endpoint
 fofoapi.com,domain,block,c2,HackForLab,C&C / malware activity
 lanmao666.com,domain,block,c2,HackForLab,C&C / malware activity
@@ -220,63 +220,70 @@ d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573,sha256,block,ba
 95.169.20.166,ipv4,monitor,scanner,WorkOS via StepSecurity,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
 203.190.1.60,ipv4,monitor,scanner,WorkOS via StepSecurity,WorkOS incident request source (2026-11-06) - WorkOS judged the actor non-malicious
 qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,Harper Johns gist,Hosts artex-2511db1-dirty-linux-amd64.zip - payload never retrieved - unresolved
-82.158.192.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),18 live 'ARTEX Gateway' consoles in one /24 (Trunk Networks AS43180)
-45.197.4.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),8 live X-Artex-Proxy hosts in one /24 (Zillion Network AS54801)
-180.178.58.0/24,cidr,block_ranges,artex-console-range,Shodan 2026-12-01 (density),5 consecutive ARTEX consoles .154-.158 (N963 / Netsec AS963)
-82.25.63.92,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.82-25-63-92.sslip.io
-83.147.39.28,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.83.147.39.28.nip.io
-187.53.107.150,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.187-53-107-150.sslip.io
-95.111.247.22,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.95-111-247-22.sslip.io
-190.102.41.233,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.190-102-41-233.nip.io
-8.160.161.25,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-048.8-160-161-25.sslip.io
-43.153.139.49,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.43.153.139.49.nip.io
-185.183.159.176,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.185.183.159.176.sslip.io
-87.83.207.53,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.87-83-207-53.sslip.io
-31.76.10.80,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.31-76-10-80.sslip.io
-143.198.190.82,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.143.198.190.82.sslip.io
-77.216.136.134,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.77.216.136.134.nip.io
-103.212.187.220,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.103.212.187.220.sslip.io
-130.210.49.111,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.130.210.49.111.sslip.io
-135.148.225.249,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.135-148-225-249.sslip.io
-143.246.202.185,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.143-246-202-185.sslip.io
-149.245.192.109,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.149.245.192.109.sslip.io
-168.110.206.41,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.168-110-206-41.sslip.io
-169.58.238.15,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.169.58.238.15.nip.io
-172.239.96.65,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.172-239-96-65.sslip.io
-173.212.225.215,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.173.212.225.215.sslip.io
-178.236.255.214,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.178-236-255-214.nip.io
-187.77.114.229,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.187-77-114-229.sslip.io
-192.238.245.122,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.192-238-245-122.nip.io
-206.187.198.98,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.206.187.198.98.sslip.io
-23.106.44.190,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.23.106.44.190.sslip.io
-44.212.229.197,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.44-212-229-197.sslip.io
-45.179.88.240,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.45-179-88-240.sslip.io
-45.199.130.96,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.45.199.130.96.sslip.io
-54.64.87.30,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.54.64.87.30.sslip.io
-68.183.117.152,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.68.183.117.152.sslip.io
-78.111.102.115,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.78.111.102.115.sslip.io
-94.198.190.22,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.94-198-190-22.sslip.io
-103.30.194.32,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host penunjang-artex-ih0gho-44c355-103-30-194-32.sslip.io
-85.215.52.212,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.85-215-52-212.sslip.io
-168.138.183.178,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.168.138.183.178.sslip.io
-38.55.215.6,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-8800.38.55.215.6.sslip.io
-45.32.236.108,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.45.32.236.108.sslip.io
-13.140.250.179,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-13-140-250-179.sslip.io
-39.107.71.238,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.39.107.71.238.sslip.io
-95.85.238.46,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.95-85-238-46.sslip.io
-107.182.130.46,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.107-182-130-46.sslip.io
-16.178.75.42,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.16.178.75.42.sslip.io
-124.198.131.80,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.124.198.131.80.sslip.io
-103.121.92.101,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-103-121-92-101.nip.io
-134.65.233.29,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-bf4ibe-a0be56-134-65-233-29.sslip.io
-84.32.83.10,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.84-32-83-10.sslip.io
-69.48.203.140,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host scopesentry.69-48-203-140.sslip.io
-47.84.140.27,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex-8800.47.84.140.27.sslip.io
-34.23.235.24,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.34-23-235-24.sslip.io
-132.145.68.83,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.132-145-68-83.sslip.io
-145.63.132.88,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.145.63.132.88.sslip.io
-148.230.101.27,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.148-230-101-27.sslip.io
-162.35.49.250,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.162-35-49-250.sslip.io
-179.43.183.154,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.179.43.183.154.sslip.io
-185.214.134.11,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.185.214.134.11.nip.io
-38.246.88.75,ipv4,block,artex-console,CrowdStrike Falcon Intelligence (derived),IP behind CrowdStrike-listed ARTEX host artex.38.246.88.75.sslip.io
+82.158.192.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 (density),18 live 'ARTEX Gateway' consoles in one /24 (Trunk Networks AS43180)
+45.197.4.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 (density),8 live X-Artex-Proxy hosts in one /24 (Zillion Network AS54801)
+180.178.58.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 (density),5 consecutive ARTEX consoles .154-.158 (N963 / Netsec AS963)
+82.25.63.92,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.82-25-63-92.sslip.io
+83.147.39.28,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.83.147.39.28.nip.io
+187.53.107.150,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.187-53-107-150.sslip.io
+95.111.247.22,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.95-111-247-22.sslip.io
+190.102.41.233,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.190-102-41-233.nip.io
+8.160.161.25,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex-048.8-160-161-25.sslip.io
+43.153.139.49,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.43.153.139.49.nip.io
+185.183.159.176,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.185.183.159.176.sslip.io
+87.83.207.53,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.87-83-207-53.sslip.io
+31.76.10.80,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.31-76-10-80.sslip.io
+143.198.190.82,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.143.198.190.82.sslip.io
+77.216.136.134,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.77.216.136.134.nip.io
+103.212.187.220,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.103.212.187.220.sslip.io
+130.210.49.111,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.130.210.49.111.sslip.io
+135.148.225.249,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.135-148-225-249.sslip.io
+143.246.202.185,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.143-246-202-185.sslip.io
+149.245.192.109,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.149.245.192.109.sslip.io
+168.110.206.41,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.168-110-206-41.sslip.io
+169.58.238.15,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.169.58.238.15.nip.io
+172.239.96.65,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.172-239-96-65.sslip.io
+173.212.225.215,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.173.212.225.215.sslip.io
+178.236.255.214,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.178-236-255-214.nip.io
+187.77.114.229,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.187-77-114-229.sslip.io
+192.238.245.122,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.192-238-245-122.nip.io
+206.187.198.98,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.206.187.198.98.sslip.io
+23.106.44.190,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.23.106.44.190.sslip.io
+44.212.229.197,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.44-212-229-197.sslip.io
+45.179.88.240,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.45-179-88-240.sslip.io
+45.199.130.96,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.45.199.130.96.sslip.io
+54.64.87.30,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.54.64.87.30.sslip.io
+68.183.117.152,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.68.183.117.152.sslip.io
+78.111.102.115,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.78.111.102.115.sslip.io
+94.198.190.22,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.94-198-190-22.sslip.io
+103.30.194.32,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host penunjang-artex-ih0gho-44c355-103-30-194-32.sslip.io
+85.215.52.212,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.85-215-52-212.sslip.io
+168.138.183.178,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.168.138.183.178.sslip.io
+38.55.215.6,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex-8800.38.55.215.6.sslip.io
+45.32.236.108,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.45.32.236.108.sslip.io
+13.140.250.179,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex-13-140-250-179.sslip.io
+39.107.71.238,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.39.107.71.238.sslip.io
+95.85.238.46,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.95-85-238-46.sslip.io
+107.182.130.46,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.107-182-130-46.sslip.io
+16.178.75.42,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.16.178.75.42.sslip.io
+124.198.131.80,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.124.198.131.80.sslip.io
+103.121.92.101,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex-103-121-92-101.nip.io
+134.65.233.29,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex-bf4ibe-a0be56-134-65-233-29.sslip.io
+84.32.83.10,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.84-32-83-10.sslip.io
+69.48.203.140,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host scopesentry.69-48-203-140.sslip.io
+47.84.140.27,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex-8800.47.84.140.27.sslip.io
+34.23.235.24,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.34-23-235-24.sslip.io
+132.145.68.83,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.132-145-68-83.sslip.io
+145.63.132.88,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.145.63.132.88.sslip.io
+148.230.101.27,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.148-230-101-27.sslip.io
+162.35.49.250,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.162-35-49-250.sslip.io
+179.43.183.154,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.179.43.183.154.sslip.io
+185.214.134.11,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.185.214.134.11.nip.io
+38.246.88.75,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.38.246.88.75.sslip.io
+38.76.174.244,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.38-76-174-244.sslip.io
+185.202.103.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-18 (density),"44 live ARTEX consoles in one /24 (IP Transit, Korea)"
+182.16.98.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),13 live ARTEX consoles in one /24 across re-checks (Netsec Limited)
+182.16.14.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (Netsec Limited)
+23.153.36.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (Uscloud Inc)
+23.225.199.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (CloudRadium L.L.C)
+186.244.247.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (Uscloud Inc)

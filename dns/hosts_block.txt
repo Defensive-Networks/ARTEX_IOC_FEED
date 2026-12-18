@@ -1,4 +1,4 @@
-# ARTEX IOC - hosts-file format (981 domains). Source: README.md
+# ARTEX IOC - hosts-file format (992 domains). Source: README.md
 0.0.0.0 1.aao8.eu.cc
 0.0.0.0 1211.wyl1.cc.cd
 0.0.0.0 123.wyl1.cc.cd
@@ -159,6 +159,7 @@
 0.0.0.0 artex.308011.xyz
 0.0.0.0 artex.31-76-10-80.sslip.io
 0.0.0.0 artex.34-23-235-24.sslip.io
+0.0.0.0 artex.38-76-174-244.sslip.io
 0.0.0.0 artex.38.246.88.75.sslip.io
 0.0.0.0 artex.39.107.71.238.sslip.io
 0.0.0.0 artex.3ig.space
@@ -228,6 +229,7 @@
 0.0.0.0 artex.bupang.site
 0.0.0.0 artex.bymn.cn
 0.0.0.0 artex.byteloop.tech
+0.0.0.0 artex.casa.pedrombb.me
 0.0.0.0 artex.cesconi.com
 0.0.0.0 artex.cgfy.my.id
 0.0.0.0 artex.changqiqi.online
@@ -242,6 +244,7 @@
 0.0.0.0 artex.daqg.top
 0.0.0.0 artex.darklens.report
 0.0.0.0 artex.dddbg.com
+0.0.0.0 artex.decryptable.dev
 0.0.0.0 artex.devopsec.online
 0.0.0.0 artex.dewiner.ir
 0.0.0.0 artex.dideban.click
@@ -283,6 +286,7 @@
 0.0.0.0 artex.lehighiq.com
 0.0.0.0 artex.leonc.asia
 0.0.0.0 artex.lima-os.de
+0.0.0.0 artex.llsk.top
 0.0.0.0 artex.lm3114.com
 0.0.0.0 artex.logic-leap.ai
 0.0.0.0 artex.lol
@@ -310,6 +314,7 @@
 0.0.0.0 artex.n4t9oe6u55cd.lol
 0.0.0.0 artex.news123.cc
 0.0.0.0 artex.nobuandtelnyx.net
+0.0.0.0 artex.nocode-automatisation.com
 0.0.0.0 artex.nodirbek.online
 0.0.0.0 artex.noog2infra.site
 0.0.0.0 artex.noraneko.cc
@@ -330,8 +335,10 @@
 0.0.0.0 artex.proadvert.store
 0.0.0.0 artex.propertyflow.co.ke
 0.0.0.0 artex.protonsec.com.br
+0.0.0.0 artex.proximity.sh
 0.0.0.0 artex.qms-eu.com
 0.0.0.0 artex.razure.ink
+0.0.0.0 artex.redeem-ai.com
 0.0.0.0 artex.redshield24.com
 0.0.0.0 artex.retexbh.com
 0.0.0.0 artex.sale
@@ -371,6 +378,7 @@
 0.0.0.0 artex.trendoviz.com
 0.0.0.0 artex.ts.ro
 0.0.0.0 artex.tsunami.gt-corp.fr
+0.0.0.0 artex.tuobaoai.com
 0.0.0.0 artex.tusker.net.au
 0.0.0.0 artex.tutua16888.uk
 0.0.0.0 artex.tututu.win
@@ -379,8 +387,10 @@
 0.0.0.0 artex.us.cc
 0.0.0.0 artex.us.ci
 0.0.0.0 artex.us.com
+0.0.0.0 artex.uwan.in
 0.0.0.0 artex.velkaro.app.br
 0.0.0.0 artex.ventus.de5.net
+0.0.0.0 artex.veyrix-ai.com
 0.0.0.0 artex.voicesocket.com
 0.0.0.0 artex.volklandgate.duckdns.org
 0.0.0.0 artex.w0x7ce.eu
@@ -665,6 +675,7 @@
 0.0.0.0 muse.6886.ink
 0.0.0.0 music.pdnx.fr
 0.0.0.0 mx.mailtest.daydream.click
+0.0.0.0 my-artex-web.duckdns.org
 0.0.0.0 myreviewsdo.com
 0.0.0.0 n.td
 0.0.0.0 nanbanchat.com

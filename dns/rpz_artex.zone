@@ -1,6 +1,6 @@
 ; ARTEX IOC - DNS Response Policy Zone (BIND, Unbound, PowerDNS, Infoblox)
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. (2026121701 3600 600 86400 300)
+@ IN SOA localhost. hostmaster.localhost. (2026121801 3600 600 86400 300)
   IN NS localhost.
 
 1.aao8.eu.cc CNAME .
@@ -323,6 +323,8 @@ artex.31-76-10-80.sslip.io CNAME .
 *.artex.31-76-10-80.sslip.io CNAME .
 artex.34-23-235-24.sslip.io CNAME .
 *.artex.34-23-235-24.sslip.io CNAME .
+artex.38-76-174-244.sslip.io CNAME .
+*.artex.38-76-174-244.sslip.io CNAME .
 artex.38.246.88.75.sslip.io CNAME .
 *.artex.38.246.88.75.sslip.io CNAME .
 artex.39.107.71.238.sslip.io CNAME .
@@ -461,6 +463,8 @@ artex.bymn.cn CNAME .
 *.artex.bymn.cn CNAME .
 artex.byteloop.tech CNAME .
 *.artex.byteloop.tech CNAME .
+artex.casa.pedrombb.me CNAME .
+*.artex.casa.pedrombb.me CNAME .
 artex.cesconi.com CNAME .
 *.artex.cesconi.com CNAME .
 artex.cgfy.my.id CNAME .
@@ -489,6 +493,8 @@ artex.darklens.report CNAME .
 *.artex.darklens.report CNAME .
 artex.dddbg.com CNAME .
 *.artex.dddbg.com CNAME .
+artex.decryptable.dev CNAME .
+*.artex.decryptable.dev CNAME .
 artex.devopsec.online CNAME .
 *.artex.devopsec.online CNAME .
 artex.dewiner.ir CNAME .
@@ -571,6 +577,8 @@ artex.leonc.asia CNAME .
 *.artex.leonc.asia CNAME .
 artex.lima-os.de CNAME .
 *.artex.lima-os.de CNAME .
+artex.llsk.top CNAME .
+*.artex.llsk.top CNAME .
 artex.lm3114.com CNAME .
 *.artex.lm3114.com CNAME .
 artex.logic-leap.ai CNAME .
@@ -625,6 +633,8 @@ artex.news123.cc CNAME .
 *.artex.news123.cc CNAME .
 artex.nobuandtelnyx.net CNAME .
 *.artex.nobuandtelnyx.net CNAME .
+artex.nocode-automatisation.com CNAME .
+*.artex.nocode-automatisation.com CNAME .
 artex.nodirbek.online CNAME .
 *.artex.nodirbek.online CNAME .
 artex.noog2infra.site CNAME .
@@ -665,10 +675,14 @@ artex.propertyflow.co.ke CNAME .
 *.artex.propertyflow.co.ke CNAME .
 artex.protonsec.com.br CNAME .
 *.artex.protonsec.com.br CNAME .
+artex.proximity.sh CNAME .
+*.artex.proximity.sh CNAME .
 artex.qms-eu.com CNAME .
 *.artex.qms-eu.com CNAME .
 artex.razure.ink CNAME .
 *.artex.razure.ink CNAME .
+artex.redeem-ai.com CNAME .
+*.artex.redeem-ai.com CNAME .
 artex.redshield24.com CNAME .
 *.artex.redshield24.com CNAME .
 artex.retexbh.com CNAME .
@@ -747,6 +761,8 @@ artex.ts.ro CNAME .
 *.artex.ts.ro CNAME .
 artex.tsunami.gt-corp.fr CNAME .
 *.artex.tsunami.gt-corp.fr CNAME .
+artex.tuobaoai.com CNAME .
+*.artex.tuobaoai.com CNAME .
 artex.tusker.net.au CNAME .
 *.artex.tusker.net.au CNAME .
 artex.tutua16888.uk CNAME .
@@ -763,10 +779,14 @@ artex.us.ci CNAME .
 *.artex.us.ci CNAME .
 artex.us.com CNAME .
 *.artex.us.com CNAME .
+artex.uwan.in CNAME .
+*.artex.uwan.in CNAME .
 artex.velkaro.app.br CNAME .
 *.artex.velkaro.app.br CNAME .
 artex.ventus.de5.net CNAME .
 *.artex.ventus.de5.net CNAME .
+artex.veyrix-ai.com CNAME .
+*.artex.veyrix-ai.com CNAME .
 artex.voicesocket.com CNAME .
 *.artex.voicesocket.com CNAME .
 artex.volklandgate.duckdns.org CNAME .
@@ -1335,6 +1355,8 @@ music.pdnx.fr CNAME .
 *.music.pdnx.fr CNAME .
 mx.mailtest.daydream.click CNAME .
 *.mx.mailtest.daydream.click CNAME .
+my-artex-web.duckdns.org CNAME .
+*.my-artex-web.duckdns.org CNAME .
 myreviewsdo.com CNAME .
 *.myreviewsdo.com CNAME .
 n.td CNAME .

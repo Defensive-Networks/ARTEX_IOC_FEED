@@ -1,8 +1,8 @@
 # ARTEX IOC Feed
 
-Block and detect **ARTEX**, the open-source AI "autonomous pentest" framework that criminal and state-aligned groups now use to break into companies (FBI FLASH-20261113-001). This repo turns CrowdStrike Falcon Intelligence's ARTEX indicators, every public ARTEX indicator, and our own internet scan into files you can load straight into the security tools you already have.
+Block and detect **ARTEX**, the open-source AI "autonomous pentest" framework that criminal and state-aligned groups now use to break into companies (FBI FLASH-20261113-001). This repo turns ARTEX indicators from our commercial threat-intelligence partner, every public ARTEX indicator, and our own triage of internet scan data into files you can load straight into the security tools you already have.
 
-Maintained by **Defensive Networks**. Last update: **2026-12-17**.
+Maintained by **Defensive Networks**. Last update: **2026-12-18**.
 
 ## Start here: pick your tool
 
@@ -27,10 +27,10 @@ Each folder has a README with click-by-click steps.
 
 | Tier | Meaning | What to do | Count |
 |---|---|---|---|
-| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan or named by CrowdStrike, the FBI, Microsoft, Wiz, and others | Block | 3,778 IPs, 981 domains, 15 URLs, 14 file hashes |
-| **block_ranges** | /24 network ranges packed with ARTEX consoles | Block on WAF; review before blocking outbound | 19 ranges |
-| **monitor** | Shared addresses (VPN exits, proxies, big-cloud IPs, Cloudflare WARP) and low-confidence ARTEX hostnames | Log or alert only. **Never block** | 56 IPs/ranges, 201 domains |
-| **compromised** | **Victim hosts, high risk.** Third-party servers ARTEX broke into or backdoored (we found ARTEX-pushed images, accounts, or write-probes on them). They may now be attacker-controlled | Alert on any traffic to or from them. Block if you have no business need to reach them | 528 IPs |
+| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan triage, our threat-intelligence partner, or public reporting from the FBI, Microsoft, Wiz, and others | Block | 3,842 IPs, 992 domains, 17 URLs, 14 file hashes |
+| **block_ranges** | /24 network ranges packed with ARTEX consoles | Block on WAF; review before blocking outbound | 25 ranges |
+| **monitor** | Shared addresses (VPN exits, proxies, big-cloud IPs, Cloudflare WARP) and low-confidence ARTEX hostnames | Log or alert only. **Never block** | 56 IPs/ranges, 199 domains |
+| **compromised** | **Victim hosts, high risk.** Third-party servers ARTEX broke into or backdoored (we found ARTEX-pushed images, accounts, or write-probes on them). They may now be attacker-controlled | Alert on any traffic to or from them. Block if you have no business need to reach them | 530 IPs |
 
 Beyond IPs, domains, and hashes, the repo also covers ARTEX tool user-agents, webshell headers, probe URLs, TLS (JA4) fingerprints, backdoored Docker images, and the files and accounts ARTEX leaves behind. Those are in the WAF rules, SIEM queries, Sigma rules, and [`hunting/`](hunting/README.md).
 
@@ -54,8 +54,8 @@ edr/          Microsoft Defender for Endpoint, Sophos, SentinelOne, generic EDR 
 siem/         Microsoft Sentinel + Defender XDR (KQL), Splunk, STIX 2.1, Sigma, flat CSV for other SIEMs
 firewall/     IP / domain / URL block lists, other firewall vendors, Windows + Linux scripts
 dns/          domain block lists for Windows DNS, Umbrella, Infoblox/BIND (RPZ), Unbound, Pi-hole
-hunting/      host / log / identity indicators, JA4 fingerprints, incident checklist material
-data/         full dataset: every indicator + all 851 Shodan results with /24 and ASN
+hunting/      expert hunt pack: every indicator in every tier, retro-hunt queries, infrastructure pivots, victim artifacts, JA4
+data/         full dataset: every indicator + all 851 internet-scan results from 2026-12-01 with /24 and ASN
 docs/         how the data was collected (METHODOLOGY.md) and every source (SOURCES.md)
 scripts/      build.py (regenerates everything), push_to_cloudflare.py (API automation)
 sources/      raw inputs the build uses
@@ -70,13 +70,12 @@ python3 scripts/push_to_cloudflare.py waf-rule --zone-id <ZONE_ID> --list-name a
 python3 scripts/push_to_cloudflare.py gateway  --account-id <ACCOUNT_ID> --create-policies
 ```
 
-Add `--dry-run` to preview. Optional rules need `--include-optional` plus `--enterprise` and/or `--bot-management`. `examples/github-actions-sync.yml` runs the sync on a schedule.
+Add `--dry-run` to preview. Optional rules need `--include-optional` plus `--enterprise` and/or `--bot-management`. `cloudflare/github-actions-sync.yml` runs the sync on a schedule.
 
 ## Other ARTEX feeds worth pulling
 
 | Feed | Why |
 |---|---|
-| CrowdStrike Falcon Intelligence | Actor-tagged ARTEX indicators (VAPOR PANDA and others), updated automatically in Falcon |
 | Zscaler ThreatLabz, Cato Managed Threat Intelligence, Netskope Threat Labs | Vendor-managed threat intelligence applied automatically on those platforms. Ask your account team about their ARTEX coverage |
 | offensive.agency ARTEX tracker (ONYPHE data, CC BY 4.0; cited in the [Threadlinqs report](https://threadlinqs.com/blog/artex-agentic-ai-pentest-framework/)) | Live list of exposed ARTEX consoles, about 4,000 IPs per week. The license allows redistribution with credit |
 | [MalwareMustDie MMD-072 pack](https://github.com/unixfreaxjp/malwaremustdie/tree/master/etc/artex-stix-osquery-sigma-kql-snort-suricata-yara) | Tiered IOC CSV plus STIX, Sigma, KQL, Suricata, Snort, YARA, and osquery |
@@ -89,10 +88,6 @@ Add `--dry-run` to preview. Optional rules need `--include-optional` plus `--ent
 ```bash
 python3 scripts/build.py   # regenerates every folder from sources/ and fails on any bad or unsafe indicator
 ```
-
-### Automatic updates
-
-`.github/workflows/sync-sources.yml` runs every 6 hours. It pulls ARTEX indicators from the CrowdStrike Falcon Intelligence API (`scripts/crowdstrike_api.py`) and new ARTEX hosts from the Shodan API (`scripts/shodan_api.py`), rebuilds and validates every feed, and opens one pull request for a maintainer to review and merge. Shodan hosts are only added on clear ARTEX evidence; anything else is listed in the pull request for review. It needs the repo secrets `FALCON_CLIENT_ID`, `FALCON_CLIENT_SECRET` (API client with Indicators (Falcon Intelligence): Read) and `SHODAN_API_KEY`.
 
 The build refuses to put Cloudflare or Imperva edge addresses, private addresses, or anything in `sources/exclusions.csv` into a block list.
 
@@ -111,8 +106,8 @@ Swap in the folder and file name of any other list.
 ## License
 
 - **Indicator data, lists, rules, queries, and documentation:** [CC BY-NC 4.0](LICENSE-DATA.md). Free to use to protect your own organization, including at for-profit companies. Credit "Defensive Networks ARTEX IOC Feed". Don't sell it or include it in a paid feed, product, or service without written permission.
-- **Code** (`scripts/`, `examples/`, `.github/`): [MIT](LICENSE).
-- Indicators from public reports are credited in [`docs/SOURCES.md`](docs/SOURCES.md). CrowdStrike Falcon Intelligence indicators are published with CrowdStrike's permission. The JA4 tool fingerprints were contributed by a Defensive Networks customer and are published with their permission.
+- **Code** (`scripts/`, `.github/`, `cloudflare/github-actions-sync.yml`): [MIT](LICENSE).
+- Indicators from public reports are credited in [`docs/SOURCES.md`](docs/SOURCES.md). Indicators from our commercial threat-intelligence partner are published with the partner's permission. The JA4 tool fingerprints were contributed by a Defensive Networks customer and are published with their permission.
 
 ## Disclaimer
 

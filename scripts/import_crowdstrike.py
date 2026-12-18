@@ -38,7 +38,7 @@ from build import GUARD_NETS  # noqa: E402
 
 TYPES = {"IPv4": "ipv4", "IPv6": "ipv6", "Domain": "domain", "URL": "url"}
 ARTEX_HOST = re.compile(r"(^|[.\-\d])artex[a-z0-9-]*\.", re.I)   # artex.x.y, cue-artex.x, artexplus.x, ks2artex.x
-ARTEX_PATH = re.compile(r"^https?://[^/]+/(?:[^?]*/)?artex[_-]", re.I)  # /artex_src/..., /ARTEX-Friend/..., /x/artex_y.py
+ARTEX_PATH = re.compile(r"^https?://[^/]+/(?:[^?]*/)?artex[_\-/]", re.I)  # /artex_src/..., /ARTEX-Friend/..., /ARTEX/skills/...
 EMBEDDED_IP = re.compile(r"(\d{1,3})[.-](\d{1,3})[.-](\d{1,3})[.-](\d{1,3})\.(?:sslip|nip)\.io$", re.I)
 
 

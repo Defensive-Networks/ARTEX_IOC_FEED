@@ -345,6 +345,8 @@ artex.315600.xyz,monitor,artex-low-confidence
 *.artex.315600.xyz,monitor,artex-low-confidence
 artex.34-23-235-24.sslip.io,block,artex-infrastructure
 *.artex.34-23-235-24.sslip.io,block,artex-infrastructure
+artex.38-76-174-244.sslip.io,block,artex-infrastructure
+*.artex.38-76-174-244.sslip.io,block,artex-infrastructure
 artex.38.246.88.75.sslip.io,block,artex-infrastructure
 *.artex.38.246.88.75.sslip.io,block,artex-infrastructure
 artex.39.107.71.238.sslip.io,block,artex-infrastructure
@@ -543,6 +545,8 @@ artex.bytegrep.com,monitor,artex-low-confidence
 *.artex.bytegrep.com,monitor,artex-low-confidence
 artex.byteloop.tech,block,artex-infrastructure
 *.artex.byteloop.tech,block,artex-infrastructure
+artex.casa.pedrombb.me,block,artex-infrastructure
+*.artex.casa.pedrombb.me,block,artex-infrastructure
 artex.cesconi.com,block,artex-infrastructure
 *.artex.cesconi.com,block,artex-infrastructure
 artex.cgfy.my.id,block,artex-infrastructure
@@ -595,6 +599,8 @@ artex.dddbg.com,block,artex-infrastructure
 *.artex.dddbg.com,block,artex-infrastructure
 artex.de5.net,monitor,artex-low-confidence
 *.artex.de5.net,monitor,artex-low-confidence
+artex.decryptable.dev,block,artex-infrastructure
+*.artex.decryptable.dev,block,artex-infrastructure
 artex.dev.scinops.ae,monitor,artex-low-confidence
 *.artex.dev.scinops.ae,monitor,artex-low-confidence
 artex.devopsec.online,block,artex-infrastructure
@@ -757,6 +763,8 @@ artex.llid.net,monitor,artex-low-confidence
 *.artex.llid.net,monitor,artex-low-confidence
 artex.llove.cc,monitor,artex-low-confidence
 *.artex.llove.cc,monitor,artex-low-confidence
+artex.llsk.top,block,artex-infrastructure
+*.artex.llsk.top,block,artex-infrastructure
 artex.lm3114.com,block,artex-infrastructure
 *.artex.lm3114.com,block,artex-infrastructure
 artex.logic-leap.ai,block,artex-infrastructure
@@ -837,6 +845,8 @@ artex.news123.cc,block,artex-infrastructure
 *.artex.news123.cc,block,artex-infrastructure
 artex.nobuandtelnyx.net,block,artex-infrastructure
 *.artex.nobuandtelnyx.net,block,artex-infrastructure
+artex.nocode-automatisation.com,block,artex-infrastructure
+*.artex.nocode-automatisation.com,block,artex-infrastructure
 artex.nodirbek.online,block,artex-infrastructure
 *.artex.nodirbek.online,block,artex-infrastructure
 artex.noog2infra.site,block,artex-host
@@ -905,6 +915,8 @@ artex.propertyflow.co.ke,block,artex-infrastructure
 *.artex.propertyflow.co.ke,block,artex-infrastructure
 artex.protonsec.com.br,block,artex-infrastructure
 *.artex.protonsec.com.br,block,artex-infrastructure
+artex.proximity.sh,block,artex-infrastructure
+*.artex.proximity.sh,block,artex-infrastructure
 artex.pzcmtech.com,monitor,artex-low-confidence
 *.artex.pzcmtech.com,monitor,artex-low-confidence
 artex.qms-eu.com,block,artex-infrastructure
@@ -913,8 +925,8 @@ artex.rainsfly.xyz,monitor,artex-low-confidence
 *.artex.rainsfly.xyz,monitor,artex-low-confidence
 artex.razure.ink,block,artex-infrastructure
 *.artex.razure.ink,block,artex-infrastructure
-artex.redeem-ai.com,monitor,artex-low-confidence
-*.artex.redeem-ai.com,monitor,artex-low-confidence
+artex.redeem-ai.com,block,artex-infrastructure
+*.artex.redeem-ai.com,block,artex-infrastructure
 artex.redshield24.com,block,artex-infrastructure
 *.artex.redshield24.com,block,artex-infrastructure
 artex.retexbh.com,block,artex-infrastructure
@@ -1033,8 +1045,8 @@ artex.ts.ro,block,artex-infrastructure
 *.artex.ts.ro,block,artex-infrastructure
 artex.tsunami.gt-corp.fr,block,artex-infrastructure
 *.artex.tsunami.gt-corp.fr,block,artex-infrastructure
-artex.tuobaoai.com,monitor,artex-low-confidence
-*.artex.tuobaoai.com,monitor,artex-low-confidence
+artex.tuobaoai.com,block,artex-infrastructure
+*.artex.tuobaoai.com,block,artex-infrastructure
 artex.tusker.net.au,block,artex-infrastructure
 *.artex.tusker.net.au,block,artex-infrastructure
 artex.tutua16888.uk,block,artex-infrastructure
@@ -1053,10 +1065,14 @@ artex.us.ci,block,artex-infrastructure
 *.artex.us.ci,block,artex-infrastructure
 artex.us.com,block,artex-infrastructure
 *.artex.us.com,block,artex-infrastructure
+artex.uwan.in,block,artex-infrastructure
+*.artex.uwan.in,block,artex-infrastructure
 artex.velkaro.app.br,block,artex-infrastructure
 *.artex.velkaro.app.br,block,artex-infrastructure
 artex.ventus.de5.net,block,artex-infrastructure
 *.artex.ventus.de5.net,block,artex-infrastructure
+artex.veyrix-ai.com,block,artex-infrastructure
+*.artex.veyrix-ai.com,block,artex-infrastructure
 artex.vico.hk,monitor,artex-low-confidence
 *.artex.vico.hk,monitor,artex-low-confidence
 artex.vietnoirie.fr,monitor,artex-low-confidence
@@ -1699,6 +1715,8 @@ music.pdnx.fr,block,artex-infrastructure
 *.music.pdnx.fr,block,artex-infrastructure
 mx.mailtest.daydream.click,block,artex-infrastructure
 *.mx.mailtest.daydream.click,block,artex-infrastructure
+my-artex-web.duckdns.org,block,artex-infrastructure
+*.my-artex-web.duckdns.org,block,artex-infrastructure
 myreviewsdo.com,block,artex-infrastructure
 *.myreviewsdo.com,block,artex-infrastructure
 n.td,block,artex-infrastructure

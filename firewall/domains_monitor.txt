@@ -1,5 +1,5 @@
 # ARTEX IOC feed - domains (monitor)
-# data as of 2026-12-17 - 201 entries
+# data as of 2026-12-18 - 199 entries
 # Source attribution and tier meanings: see README.md
 art-tis.stark-its.de
 artex-cn.zhangxuemin.work
@@ -125,7 +125,6 @@ artex.powerlaw.club
 artex.pre.suosihulian.com
 artex.pzcmtech.com
 artex.rainsfly.xyz
-artex.redeem-ai.com
 artex.rqdqwe.bond
 artex.sanlilove.org
 artex.sectools.asia
@@ -146,7 +145,6 @@ artex.tosks.top
 artex.trainerscenter.org
 artex.tribunny.top
 artex.truel1.com
-artex.tuobaoai.com
 artex.umwl.cn
 artex.vico.hk
 artex.vietnoirie.fr
