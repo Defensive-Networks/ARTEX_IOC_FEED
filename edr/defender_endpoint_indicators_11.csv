@@ -1,0 +1,42 @@
+IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+DomainName,artex.yeojs.dev,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex.yeqiu.cc,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex.yygkd.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-02 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex.zeabur.app,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-10 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex.zhangxuemin.work,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex.zhib998.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex.zhlh6.cn,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex1.6oxx.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex1.aokihotaru.gay,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex2.bytecorestore.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex2.tokena2b.top,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex2.z321.de,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artex8.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artexartexartex.dida53.top,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artexartexartexartexartex.18porn.de5.net,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artexgo.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,artexplus.zeabur.app,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-21 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,avkenco.com,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 170.205.38.164 [Shodan 2026-11-29],,,,,False
+DomainName,b4um.xyz,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 185.254.97.230 [Shodan 2026-11-25],,,,,False
+DomainName,cue-artex.tail1676bb.ts.net,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-21 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,dnslog.cn,,Audit,Low,ARTEX monitor callback-service,ARTEX callback-service - DNS OOB callback - legit testing service - block from servers only [MMD],,,,,False
+DomainName,ggm.my.id,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 38.54.85.138 [Shodan 2026-12-01],,,,,False
+DomainName,ks2artex.z321.de,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,mail.zhyy10.com,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 38.110.228.10 [Shodan 2026-12-01],,,,,False
+DomainName,oast.me,,Audit,Low,ARTEX monitor callback-service,ARTEX callback-service - Interactsh OOB callback - legit testing service - block from servers only [MMD],,,,,False
+DomainName,og-artex.ogweb.org,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,pantheon-i.com,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 147.124.215.108 [Shodan 2026-11-30],,,,,False
+DomainName,pen.chaos.cat,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 23.254.158.183 [Shodan 2026-11-24],,,,,False
+DomainName,qiniu.joy.henanhuanyu.xin,,Audit,Low,ARTEX monitor possible-trojanized-build,ARTEX possible-trojanized-build - Hosts artex-2511db1-dirty-linux-amd64.zip - payload never retrieved - unresolved [Harper Johns gist],,,,,False
+DomainName,relay.ptaf2020.com,,Audit,Low,ARTEX monitor operator-service,ARTEX operator-service - SMTP banner name of ARTEX rcpt-relay on 103.242.2.204 [Shodan 2026-11-30],,,,,False
+DomainName,scope.dvedev.ru,,Audit,Low,ARTEX monitor console,ARTEX console - Sibling of artex.dvedev.ru on 185.190.53.243 [Shodan 2026-11-30],,,,,False
+DomainName,spk.laws.ms,,Audit,Low,ARTEX monitor operator-service,ARTEX operator-service - Hostname on ARTEX SMTP relay 103.242.2.204 / console 103.242.3.46 [Shodan 2026-11-30],,,,,False
+DomainName,tre-artex.ru,,Audit,Low,ARTEX monitor console,ARTEX console - Apex domain on an ARTEX test console (82.148.239.221) - may be a legitimate business - monitor only [Shodan 2026-12-01],,,,,False
+DomainName,usetokens.art,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX console 149.104.27.140 (possible LLM-token reseller) [Shodan 2026-11-23],,,,,False
+DomainName,webhook.site,,Audit,Low,ARTEX monitor exfil-service,ARTEX exfil-service - Legit request-bin service used for command-output exfil - block from SERVERS only [FBI FLASH-20261113-001; HackForLab; MMD],,,,,False
+DomainName,www.artex.id,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,www.artex.truel1.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-12 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,www.artexgo.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,www.artextex1.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [CrowdStrike Falcon Intelligence],,,,,False
+DomainName,www.tre-artex.ru,,Audit,Low,ARTEX monitor console,ARTEX console - See tre-artex.ru [Shodan 2026-12-01],,,,,False
+DomainName,xey.asia,,Audit,Low,ARTEX monitor console,ARTEX console - Hostname on ARTEX-TEST console 101.43.61.123 [Shodan 2026-11-27],,,,,False

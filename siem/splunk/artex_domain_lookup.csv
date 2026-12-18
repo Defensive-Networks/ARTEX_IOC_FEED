@@ -213,6 +213,8 @@ artex-crypto.shiplyx.net,monitor,artex-low-confidence,confidence Low; updated 20
 *.artex-crypto.shiplyx.net,monitor,artex-low-confidence,confidence Low; updated 2026-12-12
 artex-demo.mhtsec.com,monitor,artex-low-confidence,confidence Low; updated 2026-11-25
 *.artex-demo.mhtsec.com,monitor,artex-low-confidence,confidence Low; updated 2026-11-25
+artex-demo.pages.dev,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex-demo.pages.dev,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex-ex.axiomica.io,block,artex-console,ARTEX console FQDN (80.90.189.238 redirects here)
 *.artex-ex.axiomica.io,block,artex-console,ARTEX console FQDN (80.90.189.238 redirects here)
 artex-global.audit.evmlib.com,block,artex-infrastructure,confidence Medium; updated 2026-12-10
@@ -225,8 +227,12 @@ artex-iot.n1n3bird.top,block,artex-infrastructure,confidence Medium; updated 202
 *.artex-iot.n1n3bird.top,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 artex-lab.itsmillan.com,block,artex-infrastructure,confidence Medium; updated 2026-12-06
 *.artex-lab.itsmillan.com,block,artex-infrastructure,confidence Medium; updated 2026-12-06
+artex-landing-2k7.pages.dev,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex-landing-2k7.pages.dev,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex-mac-47-84-140-27.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex-mac-47-84-140-27.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
+artex-mexico.org,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex-mexico.org,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex-mingf848.zeabur.app,monitor,artex-low-confidence,confidence Low; updated 2026-11-09
 *.artex-mingf848.zeabur.app,monitor,artex-low-confidence,confidence Low; updated 2026-11-09
 artex-mirage.harshagv.me,block,artex-infrastructure,confidence Medium; updated 2026-12-11
@@ -243,6 +249,8 @@ artex-target.bobdemo.top,block,artex-infrastructure,confidence Medium; updated 2
 *.artex-target.bobdemo.top,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 artex-test-panel.duckdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex-test-panel.duckdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-10
+artex-upstream.cloudnetinfo.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex-upstream.cloudnetinfo.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex-vechtstromen.swissknifesecurity.nl,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex-vechtstromen.swissknifesecurity.nl,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex-vps.tail1cdec2.ts.net,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
@@ -267,6 +275,8 @@ artex.124.198.131.80.sslip.io,block,artex-infrastructure,confidence Medium; upda
 *.artex.124.198.131.80.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 artex.130.210.49.111.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex.130.210.49.111.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
+artex.132-145-68-83.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.132-145-68-83.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.134817.xyz,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex.134817.xyz,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 artex.135-148-225-249.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-08
@@ -275,10 +285,16 @@ artex.143-246-202-185.sslip.io,block,artex-infrastructure,confidence Medium; upd
 *.artex.143-246-202-185.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 artex.143.198.190.82.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-06
 *.artex.143.198.190.82.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-06
+artex.145.63.132.88.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.145.63.132.88.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+artex.148-230-101-27.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.148-230-101-27.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.149.245.192.109.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 *.artex.149.245.192.109.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 artex.16.178.75.42.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.16.178.75.42.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
+artex.162-35-49-250.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.162-35-49-250.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.168-110-206-41.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex.168-110-206-41.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 artex.168.138.183.178.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
@@ -291,8 +307,12 @@ artex.173.212.225.215.sslip.io,block,artex-infrastructure,confidence Medium; upd
 *.artex.173.212.225.215.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 artex.178-236-255-214.nip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex.178-236-255-214.nip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
+artex.179.43.183.154.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.179.43.183.154.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.185.183.159.176.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-08
 *.artex.185.183.159.176.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-08
+artex.185.214.134.11.nip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.185.214.134.11.nip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.187-53-107-150.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-06
 *.artex.187-53-107-150.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-06
 artex.187-77-114-229.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-07
@@ -325,6 +345,8 @@ artex.315600.xyz,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex.315600.xyz,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 artex.34-23-235-24.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.34-23-235-24.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
+artex.38.246.88.75.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.38.246.88.75.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.39.107.71.238.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.39.107.71.238.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.3ig.space,block,artex-infrastructure,confidence Medium; updated 2026-12-14
@@ -357,8 +379,8 @@ artex.62-171-141-206.sslip.io,block,artex-console,ARTEX console wildcard-DNS nam
 *.artex.62-171-141-206.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 62.171.141.206
 artex.64-23-160-10.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 64.23.160.10
 *.artex.64-23-160-10.sslip.io,block,artex-console,ARTEX console wildcard-DNS name for 64.23.160.10
-artex.660202.xyz,block,artex-infrastructure,confidence Medium; updated 2026-12-14
-*.artex.660202.xyz,block,artex-infrastructure,confidence Medium; updated 2026-12-14
+artex.660202.xyz,monitor,artex-low-confidence,confidence Low; updated 2026-12-17
+*.artex.660202.xyz,monitor,artex-low-confidence,confidence Low; updated 2026-12-17
 artex.68-164-4-152.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 *.artex.68-164-4-152.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 artex.68.183.117.152.sslip.io,block,artex-infrastructure,confidence Medium; updated 2026-12-10
@@ -411,6 +433,8 @@ artex.agentic-ir.com,block,artex-infrastructure,confidence Medium; updated 2026-
 *.artex.agentic-ir.com,block,artex-infrastructure,confidence Medium; updated 2026-12-04
 artex.agenticir.si,block,artex-infrastructure,confidence Medium; updated 2026-12-06
 *.artex.agenticir.si,block,artex-infrastructure,confidence Medium; updated 2026-12-06
+artex.agkfire.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.agkfire.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.ahssjmhmc.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 *.artex.ahssjmhmc.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 artex.ai369.tech,block,artex-infrastructure,confidence Medium; updated 2026-12-16
@@ -441,6 +465,8 @@ artex.ansy-dev.my.id,block,artex-infrastructure,confidence Medium; updated 2026-
 *.artex.ansy-dev.my.id,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.antifox.top,block,artex-infrastructure,confidence Medium; updated 2026-12-06
 *.artex.antifox.top,block,artex-infrastructure,confidence Medium; updated 2026-12-06
+artex.antoinelaborderie.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.antoinelaborderie.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.aokihotaru.gay,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex.aokihotaru.gay,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 artex.aoyinai.tv,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
@@ -457,6 +483,8 @@ artex.ary.my.id,block,artex-infrastructure,confidence Medium; updated 2026-12-08
 *.artex.ary.my.id,block,artex-infrastructure,confidence Medium; updated 2026-12-08
 artex.astraheberg.fr,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 *.artex.astraheberg.fr,block,artex-infrastructure,confidence Medium; updated 2026-12-11
+artex.atpsec.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.atpsec.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.audit.evmlib.com,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 *.artex.audit.evmlib.com,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 artex.aula.nordvela-lab.online,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
@@ -465,10 +493,14 @@ artex.aurynova.com,monitor,artex-low-confidence,confidence Low; updated 2026-11-
 *.artex.aurynova.com,monitor,artex-low-confidence,confidence Low; updated 2026-11-18
 artex.back404.us.ci,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex.back404.us.ci,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
+artex.backend.top1frost.pl,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.backend.top1frost.pl,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.baiyuanyun.cn,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.baiyuanyun.cn,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.baldrailers.com,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.baldrailers.com,block,artex-infrastructure,confidence Medium; updated 2026-12-16
+artex.bbhunter.ru,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.bbhunter.ru,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.belajarlinux.id,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 *.artex.belajarlinux.id,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 artex.best,block,artex-infrastructure,confidence Medium; updated 2026-12-10
@@ -483,16 +515,22 @@ artex.blackreapers.com,block,artex-infrastructure,confidence Medium; updated 202
 *.artex.blackreapers.com,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 artex.bolaxax.cloud,block,artex-infrastructure,confidence Medium; updated 2026-12-15
 *.artex.bolaxax.cloud,block,artex-infrastructure,confidence Medium; updated 2026-12-15
+artex.brainfc.uk,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.brainfc.uk,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+artex.break-room.ai,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.break-room.ai,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.brickeve.com,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex.brickeve.com,block,artex-infrastructure,confidence Medium; updated 2026-12-10
+artex.bsqzyy.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.bsqzyy.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.btorn.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
 *.artex.btorn.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
 artex.btx.net.br,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 *.artex.btx.net.br,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 artex.budgetpick.online,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.budgetpick.online,block,artex-infrastructure,confidence Medium; updated 2026-12-16
-artex.bug.team,block,artex-infrastructure,confidence Medium; updated 2026-12-14
-*.artex.bug.team,block,artex-infrastructure,confidence Medium; updated 2026-12-14
+artex.bug.team,monitor,artex-low-confidence,confidence Low; updated 2026-12-17
+*.artex.bug.team,monitor,artex-low-confidence,confidence Low; updated 2026-12-17
 artex.bupang.site,block,artex-infrastructure,confidence Medium; updated 2026-12-07
 *.artex.bupang.site,block,artex-infrastructure,confidence Medium; updated 2026-12-07
 artex.bygame.online,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
@@ -591,6 +629,8 @@ artex.dwwork.live,block,artex-infrastructure,confidence Medium; updated 2026-11-
 *.artex.dwwork.live,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 artex.dynastia.work,monitor,artex-low-confidence,confidence Low; updated 2026-12-12
 *.artex.dynastia.work,monitor,artex-low-confidence,confidence Low; updated 2026-12-12
+artex.eaya.top,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.eaya.top,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.edu082313fmk.site,monitor,artex-low-confidence,confidence Low; updated 2026-11-18
 *.artex.edu082313fmk.site,monitor,artex-low-confidence,confidence Low; updated 2026-11-18
 artex.egwsolucoes.com.br,block,artex-infrastructure,confidence Medium; updated 2026-12-06
@@ -605,6 +645,8 @@ artex.exora-group.com,block,artex-infrastructure,confidence Medium; updated 2026
 *.artex.exora-group.com,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.feith.online,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
 *.artex.feith.online,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
+artex.ferferstore.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.ferferstore.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.flippi.co,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 *.artex.flippi.co,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 artex.floorltd.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-02
@@ -669,6 +711,10 @@ artex.jymiku.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-10
 *.artex.jymiku.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-10
 artex.kaikaixinxinhahaha.xyz,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex.kaikaixinxinhahaha.xyz,block,artex-infrastructure,confidence Medium; updated 2026-12-10
+artex.karbz.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.karbz.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+artex.korevix.net,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.korevix.net,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.krishanharwani.com,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 *.artex.krishanharwani.com,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 artex.kuaikuai.de,monitor,artex-low-confidence,confidence Low; updated 2026-11-10
@@ -689,6 +735,8 @@ artex.leapwiseai.com,monitor,artex-low-confidence,confidence Low; updated 2026-1
 *.artex.leapwiseai.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 artex.ledge.best,monitor,artex-low-confidence,confidence Low; updated 2026-12-02
 *.artex.ledge.best,monitor,artex-low-confidence,confidence Low; updated 2026-12-02
+artex.lehighiq.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.lehighiq.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.leixin.de,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex.leixin.de,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 artex.leonc.asia,block,artex-infrastructure,confidence Medium; updated 2026-12-10
@@ -729,12 +777,16 @@ artex.luvz.top,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 *.artex.luvz.top,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 artex.lzywl.top,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 *.artex.lzywl.top,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+artex.maared-eg.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.maared-eg.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.mahdi.im,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex.mahdi.im,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 artex.maichong.sbs,block,artex-infrastructure,confidence Medium; updated 2026-12-08
 *.artex.maichong.sbs,block,artex-infrastructure,confidence Medium; updated 2026-12-08
 artex.maneki.duckdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-07
 *.artex.maneki.duckdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-07
+artex.maogesuibi.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.maogesuibi.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.marcalyx.com,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 *.artex.marcalyx.com,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 artex.matadepera.eu,block,artex-infrastructure,confidence Medium; updated 2026-12-10
@@ -743,6 +795,10 @@ artex.mathbook3948.dev,block,artex-infrastructure,confidence Medium; updated 202
 *.artex.mathbook3948.dev,block,artex-infrastructure,confidence Medium; updated 2026-12-15
 artex.maycon.cloud,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.maycon.cloud,block,artex-infrastructure,confidence Medium; updated 2026-12-16
+artex.meeswindhouwer.nl,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.meeswindhouwer.nl,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+artex.mellowware.net,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.mellowware.net,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.melodywavee.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 *.artex.melodywavee.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 artex.memew-project.store,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
@@ -751,8 +807,8 @@ artex.metabusinessad.top,block,artex-infrastructure,confidence Medium; updated 2
 *.artex.metabusinessad.top,block,artex-infrastructure,confidence Medium; updated 2026-12-09
 artex.midastg.net,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 *.artex.midastg.net,block,artex-infrastructure,confidence Medium; updated 2026-12-10
-artex.minipcsite.dpdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-14
-*.artex.minipcsite.dpdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-14
+artex.minipcsite.dpdns.org,monitor,artex-low-confidence,confidence Low; updated 2026-12-17
+*.artex.minipcsite.dpdns.org,monitor,artex-low-confidence,confidence Low; updated 2026-12-17
 artex.mirdate.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 *.artex.mirdate.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 artex.misakamikoto.xyz,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
@@ -883,6 +939,8 @@ artex.securi.web.id,block,artex-infrastructure,confidence Medium; updated 2026-1
 *.artex.securi.web.id,block,artex-infrastructure,confidence Medium; updated 2026-12-10
 artex.security.kurtisasia.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex.security.kurtisasia.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
+artex.servo.center,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.servo.center,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.sharifjon.uz,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 *.artex.sharifjon.uz,block,artex-infrastructure,confidence Medium; updated 2026-12-14
 artex.shenlin.black,block,artex-infrastructure,confidence Medium; updated 2026-12-10
@@ -901,6 +959,8 @@ artex.sitefox.eu.org,block,artex-infrastructure,confidence Medium; updated 2026-
 *.artex.sitefox.eu.org,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.softlabs-dev.cloud,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.softlabs-dev.cloud,block,artex-infrastructure,confidence Medium; updated 2026-12-16
+artex.softwaresekolah.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.softwaresekolah.io,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.soldoutafrica.com,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 *.artex.soldoutafrica.com,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 artex.srv1102669.hstgr.cloud,block,artex-infrastructure,confidence Medium; updated 2026-12-03
@@ -913,12 +973,16 @@ artex.st2l.tech,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.st2l.tech,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.stark-its.de,block,artex-console,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only
 *.artex.stark-its.de,block,artex-console,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only
+artex.startai.cv,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.startai.cv,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.startailive.com,block,artex-infrastructure,confidence Medium; updated 2026-12-07
 *.artex.startailive.com,block,artex-infrastructure,confidence Medium; updated 2026-12-07
 artex.stt196.eu.cc,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 *.artex.stt196.eu.cc,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 artex.stuhelper.org,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex.stuhelper.org,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
+artex.subsystem.uk,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.subsystem.uk,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.subwandy.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-02
 *.artex.subwandy.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-02
 artex.supportportal.org,block,artex-infrastructure,confidence Medium; updated 2026-12-07
@@ -987,6 +1051,8 @@ artex.us.cc,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.us.cc,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.us.ci,block,artex-infrastructure,confidence Medium; updated 2026-12-11
 *.artex.us.ci,block,artex-infrastructure,confidence Medium; updated 2026-12-11
+artex.us.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.us.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.velkaro.app.br,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.velkaro.app.br,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.ventus.de5.net,block,artex-infrastructure,confidence Medium; updated 2026-11-23
@@ -995,6 +1061,10 @@ artex.vico.hk,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
 *.artex.vico.hk,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
 artex.vietnoirie.fr,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 *.artex.vietnoirie.fr,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
+artex.voicesocket.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.voicesocket.com,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+artex.volklandgate.duckdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.volklandgate.duckdns.org,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.w0x7ce.eu,block,artex-console,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header)
 *.artex.w0x7ce.eu,block,artex-console,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header)
 artex.wang12580.shop,block,artex-infrastructure,confidence Medium; updated 2026-12-04
@@ -1067,10 +1137,14 @@ artex.zhlh6.cn,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
 *.artex.zhlh6.cn,monitor,artex-low-confidence,confidence Low; updated 2026-12-11
 artex.zhuzihan.com,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.zhuzihan.com,block,artex-infrastructure,confidence Medium; updated 2026-12-16
+artex.zollo.net,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.zollo.net,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex.zoovasoup.dev,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 *.artex.zoovasoup.dev,block,artex-infrastructure,confidence Medium; updated 2026-12-16
 artex.zyl123.com,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 *.artex.zyl123.com,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+artex.zzzrz.cc,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artex.zzzrz.cc,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artex1.6oxx.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 *.artex1.6oxx.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 artex1.aokihotaru.gay,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
@@ -1091,6 +1165,8 @@ artexartexartex.dida53.top,monitor,artex-low-confidence,confidence Low; updated 
 *.artexartexartex.dida53.top,monitor,artex-low-confidence,confidence Low; updated 2026-12-16
 artexartexartexartexartex.18porn.de5.net,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
 *.artexartexartexartexartex.18porn.de5.net,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
+artexchecker.asia,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.artexchecker.asia,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 artexcore1.com,block,artex-infrastructure,confidence Medium; updated 2026-12-08
 *.artexcore1.com,block,artex-infrastructure,confidence Medium; updated 2026-12-08
 artexgo.com,monitor,artex-low-confidence,confidence Low; updated 2026-12-08
@@ -1897,6 +1973,8 @@ staging.artex.best,block,artex-infrastructure,confidence Medium; updated 2026-12
 *.staging.artex.best,block,artex-infrastructure,confidence Medium; updated 2026-12-05
 staging.artex.lol,block,artex-host,Past-incident ARTEX operator domain (T3)
 *.staging.artex.lol,block,artex-host,Past-incident ARTEX operator domain (T3)
+staging.artex.sbs,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.staging.artex.sbs,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 static.194.55.55.162.clients.your-server.de,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 *.static.194.55.55.162.clients.your-server.de,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 static.artex.games,block,artex-infrastructure,confidence Medium; updated 2026-12-05
@@ -2073,6 +2151,8 @@ www.artex-bhdev.is-a.si,block,artex-infrastructure,confidence Medium; updated 20
 *.www.artex-bhdev.is-a.si,block,artex-infrastructure,confidence Medium; updated 2026-12-07
 www.artex-preview.carpetbazar.org,block,artex-infrastructure,confidence Medium; updated 2026-12-04
 *.www.artex-preview.carpetbazar.org,block,artex-infrastructure,confidence Medium; updated 2026-12-04
+www.artex.chat,block,artex-infrastructure,confidence Medium; updated 2026-12-17
+*.www.artex.chat,block,artex-infrastructure,confidence Medium; updated 2026-12-17
 www.artex.id,monitor,artex-low-confidence,confidence Low; updated 2026-12-10
 *.www.artex.id,monitor,artex-low-confidence,confidence Low; updated 2026-12-10
 www.artex.lima-os.de,block,artex-infrastructure,confidence Medium; updated 2026-12-10

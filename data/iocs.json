@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "stats": {
   "block": {
-   "ipv4": 3735,
+   "ipv4": 3771,
    "ipv6": 7,
-   "domain": 944,
+   "domain": 981,
    "sha256": 12,
    "md5": 2,
    "url": 15
   },
   "compromised": {
-   "ipv4": 527
+   "ipv4": 528
   },
   "monitor": {
    "ipv4": 53,
    "cidr": 2,
    "ipv6": 1,
-   "domain": 198
+   "domain": 201
   },
   "block_ranges": {
    "cidr": 19
@@ -148,6 +148,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "1.15.172.252",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "1.15.172.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (Tencent cloud computing (Beijing); China)"
   },
   {
    "indicator": "1.15.226.7",
@@ -736,6 +750,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "5.144.179.18",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "5.144.179.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (CGI GLOBAL LIMITED; Finland)"
   },
   {
    "indicator": "5.175.233.215",
@@ -1688,6 +1716,20 @@
    "as_name": "AS-COLOCROSSING - HostPapa",
    "source": "Shodan 2026-11-30",
    "notes": "realm \"ARTEX\" (HostPapa; United States)"
+  },
+  {
+   "indicator": "23.94.243.69",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "23.94.243.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (HostPapa; United States)"
   },
   {
    "indicator": "23.95.115.147",
@@ -20996,6 +21038,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "38.76.215.215",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "38.76.215.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Cogent Communications, LLC; India)"
+  },
+  {
    "indicator": "38.76.220.172",
    "type": "ipv4",
    "tier": "block",
@@ -21372,6 +21428,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; also VShell; updated 2026-11-26"
+  },
+  {
+   "indicator": "38.246.88.75",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "38.246.88.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence (derived)",
+   "notes": "IP behind CrowdStrike-listed ARTEX host artex.38.246.88.75.sslip.io"
   },
   {
    "indicator": "38.246.244.180",
@@ -23556,6 +23626,20 @@
    "as_name": "BLNWX - BL Networks",
    "source": "Shodan 2026-12-01",
    "notes": "realm \"ARTEX\" (BL Networks; United States)"
+  },
+  {
+   "indicator": "45.61.137.170",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "45.61.137.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (BL Networks NL; Netherlands)"
   },
   {
    "indicator": "45.61.158.106",
@@ -26302,6 +26386,20 @@
    "notes": "confidence Medium; updated 2026-11-28"
   },
   {
+   "indicator": "51.194.112.15",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "51.194.112.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom)"
+  },
+  {
    "indicator": "51.195.44.88",
    "type": "ipv4",
    "tier": "block",
@@ -26692,6 +26790,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-24"
+  },
+  {
+   "indicator": "60.205.227.165",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "60.205.227.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Aliyun Computing Co., LTD; China)"
   },
   {
    "indicator": "61.37.18.36",
@@ -27338,6 +27450,20 @@
    "notes": "realm 'ARTEX' (port 23) (NetLab Global - AP; United States)"
   },
   {
+   "indicator": "64.90.3.246",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "64.90.3.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (NetLab Global - AP; United States)"
+  },
+  {
    "indicator": "64.90.7.21",
    "type": "ipv4",
    "tier": "block",
@@ -27868,6 +27994,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-24"
+  },
+  {
+   "indicator": "66.179.31.15",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "66.179.31.0/24",
+   "announced_prefix": "66.179.31.0/24",
+   "asn": "399629",
+   "as_name": "BLNWX - BL Networks",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (BL Networks; United States)"
   },
   {
    "indicator": "66.179.31.32",
@@ -28668,6 +28808,20 @@
    "notes": "confidence High; updated 2026-11-26"
   },
   {
+   "indicator": "81.71.139.106",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "81.71.139.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (port 443) (Tencent Cloud Computing (Beijing); China)"
+  },
+  {
    "indicator": "81.168.62.240",
    "type": "ipv4",
    "tier": "block",
@@ -29452,6 +29606,20 @@
    "notes": "realm \"ARTEX Gateway\" (Trunk Networks LTD; Spain)"
   },
   {
+   "indicator": "82.158.193.13",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "82.158.193.0/24",
+   "announced_prefix": "82.158.192.0/23",
+   "asn": "43180",
+   "as_name": "TRUNKNETWORKS-AS Trunk Networks LTD",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (Trunk Networks LTD; Spain)"
+  },
+  {
    "indicator": "82.158.193.227",
    "type": "ipv4",
    "tier": "block",
@@ -29802,6 +29970,20 @@
    "notes": "ARTEX server (Storm-3358)"
   },
   {
+   "indicator": "85.137.57.83",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "85.137.57.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (Virtual Systems LLC; Spain)"
+  },
+  {
    "indicator": "85.137.60.111",
    "type": "ipv4",
    "tier": "block",
@@ -30108,6 +30290,20 @@
    "as_name": "",
    "source": "Shodan 2026-12-01",
    "notes": "realm \"ARTEX Console\" (H2NEXUS LTD; Lithuania)"
+  },
+  {
+   "indicator": "87.199.130.181",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "87.199.130.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "Server: artex header (port 8900) (PS Internet Company LLP; Poland)"
   },
   {
    "indicator": "88.151.32.76",
@@ -34072,6 +34268,20 @@
    "notes": "realm 'ARTEX' (Virtual Systems LLC; Ukraine)"
   },
   {
+   "indicator": "95.214.235.242",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "95.214.235.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (Virtual Systems LLC; Ukraine)"
+  },
+  {
    "indicator": "96.9.228.52",
    "type": "ipv4",
    "tier": "block",
@@ -36256,6 +36466,20 @@
    "notes": "confidence Medium; updated 2026-11-29"
   },
   {
+   "indicator": "103.236.97.123",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "103.236.97.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Sichuan Xiaoteyun Technology Co.; China)"
+  },
+  {
    "indicator": "103.240.196.77",
    "type": "ipv4",
    "tier": "block",
@@ -36422,6 +36646,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "104.129.61.123",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "104.129.61.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (port 20000) (HostPapa; United States)"
   },
   {
    "indicator": "104.168.91.152",
@@ -38270,6 +38508,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "111.230.130.239",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "111.230.130.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (Tencent cloud computing (Beijing); China)"
   },
   {
    "indicator": "111.230.167.47",
@@ -41646,6 +41898,20 @@
    "notes": "X-Artex-Auth header (LIGHT NODE LIMITED; United States)"
   },
   {
+   "indicator": "130.94.127.192",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "130.94.127.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (NTT America, Inc.; United States)"
+  },
+  {
    "indicator": "130.210.49.111",
    "type": "ipv4",
    "tier": "block",
@@ -41672,6 +41938,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-24"
+  },
+  {
+   "indicator": "132.145.68.83",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "132.145.68.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence (derived)",
+   "notes": "IP behind CrowdStrike-listed ARTEX host artex.132-145-68-83.sslip.io"
   },
   {
    "indicator": "132.243.238.34",
@@ -43774,6 +44054,20 @@
    "notes": "confidence Medium; updated 2026-11-26"
   },
   {
+   "indicator": "145.63.132.88",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "145.63.132.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence (derived)",
+   "notes": "IP behind CrowdStrike-listed ARTEX host artex.145.63.132.88.sslip.io"
+  },
+  {
    "indicator": "145.239.194.18",
    "type": "ipv4",
    "tier": "block",
@@ -44080,6 +44374,20 @@
    "as_name": "",
    "source": "Shodan 2026-12-15",
    "notes": "realm 'ARTEX' (Company 64d3456fRJhdnz7J; United States)"
+  },
+  {
+   "indicator": "148.230.101.27",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "148.230.101.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence (derived)",
+   "notes": "IP behind CrowdStrike-listed ARTEX host artex.148-230-101-27.sslip.io"
   },
   {
    "indicator": "148.251.253.126",
@@ -46390,6 +46698,34 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "154.13.7.206",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "154.13.7.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (NetLab Global; United States)"
+  },
+  {
+   "indicator": "154.23.174.133",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "154.23.174.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (port 15632) (KURUN CLOUD INC; United States)"
   },
   {
    "indicator": "154.26.214.22",
@@ -51796,6 +52132,34 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "162.35.49.250",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "162.35.49.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence (derived)",
+   "notes": "IP behind CrowdStrike-listed ARTEX host artex.162-35-49-250.sslip.io"
+  },
+  {
+   "indicator": "162.35.55.112",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "162.35.55.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Interserver, Inc; United States)"
+  },
+  {
    "indicator": "162.35.99.94",
    "type": "ipv4",
    "tier": "block",
@@ -52076,6 +52440,20 @@
    "notes": "confidence Medium; updated 2026-11-22"
   },
   {
+   "indicator": "164.70.110.110",
+   "type": "ipv4",
+   "tier": "compromised",
+   "category": "victim-compromised-registry",
+   "ports": "5000",
+   "last_seen": "2026-12-17",
+   "slash24": "164.70.110.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "Docker registry with ARTEX write-probe image artex-probe-20261214172707 (NTT PC Communications,Inc.; Japan)"
+  },
+  {
    "indicator": "164.92.126.56",
    "type": "ipv4",
    "tier": "block",
@@ -52130,6 +52508,20 @@
    "as_name": "",
    "source": "Shodan 2026-12-15",
    "notes": "realm 'ARTEX' (UCLOUD INFORMATION TECHNOLOGY (H); Hong Kong)"
+  },
+  {
+   "indicator": "165.154.199.110",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "165.154.199.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Scloud Pte Ltd; Singapore)"
   },
   {
    "indicator": "165.154.227.78",
@@ -52297,6 +52689,20 @@
    "asn": "8796",
    "as_name": "",
    "source": "Shodan 2026-12-15",
+   "notes": "X-Artex-Auth header (port 80) (Internet Utilities NA LLC; United States)"
+  },
+  {
+   "indicator": "166.0.25.193",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "166.0.25.0/24",
+   "announced_prefix": "166.0.25.0/24",
+   "asn": "8796",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
    "notes": "X-Artex-Auth header (port 80) (Internet Utilities NA LLC; United States)"
   },
   {
@@ -53938,6 +54344,20 @@
    "notes": "confidence Medium; updated 2026-11-28"
   },
   {
+   "indicator": "179.43.183.154",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "179.43.183.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence (derived)",
+   "notes": "IP behind CrowdStrike-listed ARTEX host artex.179.43.183.154.sslip.io"
+  },
+  {
    "indicator": "179.199.199.61",
    "type": "ipv4",
    "tier": "block",
@@ -55156,6 +55576,20 @@
    "notes": "confidence Medium; updated 2026-11-29"
   },
   {
+   "indicator": "185.214.134.11",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "185.214.134.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence (derived)",
+   "notes": "IP behind CrowdStrike-listed ARTEX host artex.185.214.134.11.nip.io"
+  },
+  {
    "indicator": "185.216.68.123",
    "type": "ipv4",
    "tier": "block",
@@ -55210,6 +55644,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "185.227.108.10",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "185.227.108.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "Server: artex header + Shodan product fingerprint 'ARTEX' (Kamatera Inc; Germany)"
   },
   {
    "indicator": "185.227.152.37",
@@ -55728,6 +56176,34 @@
    "as_name": "",
    "source": "Shodan 2026-12-15",
    "notes": "realm 'ARTEX' (port 80) (Uscloud Inc; Brazil)"
+  },
+  {
+   "indicator": "186.244.247.61",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "186.244.247.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (Uscloud Inc; Brazil)"
+  },
+  {
+   "indicator": "186.244.247.100",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "186.244.247.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "realm 'ARTEX' (Uscloud Inc; Brazil)"
   },
   {
    "indicator": "186.244.247.134",
@@ -57242,6 +57718,20 @@
    "notes": "confidence Medium; updated 2026-12-01"
   },
   {
+   "indicator": "193.109.193.34",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "193.109.193.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Internet Utilities Europe and As; Poland)"
+  },
+  {
    "indicator": "193.122.113.195",
    "type": "ipv4",
    "tier": "block",
@@ -58457,6 +58947,20 @@
    "asn": "",
    "as_name": "",
    "source": "Shodan 2026-12-16",
+   "notes": "realm 'ARTEX' (CTG Server Ltd.; Hong Kong)"
+  },
+  {
+   "indicator": "202.79.169.211",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "202.79.169.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
    "notes": "realm 'ARTEX' (CTG Server Ltd.; Hong Kong)"
   },
   {
@@ -60420,6 +60924,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "217.15.167.162",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "217.15.167.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Shodan 2026-12-17",
+   "notes": "X-Artex-Auth header (Contabo GmbH; Singapore)"
+  },
+  {
    "indicator": "217.60.194.113",
    "type": "ipv4",
    "tier": "block",
@@ -62352,6 +62870,20 @@
    "notes": "confidence Low; updated 2026-11-25"
   },
   {
+   "indicator": "artex-demo.pages.dev",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex-ex.axiomica.io",
    "type": "domain",
    "tier": "block",
@@ -62436,6 +62968,20 @@
    "notes": "confidence Medium; updated 2026-12-06"
   },
   {
+   "indicator": "artex-landing-2k7.pages.dev",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex-mac-47-84-140-27.sslip.io",
    "type": "domain",
    "tier": "block",
@@ -62448,6 +62994,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex-mexico.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex-mingf848.zeabur.app",
@@ -62560,6 +63120,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-10"
+  },
+  {
+   "indicator": "artex-upstream.cloudnetinfo.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex-vechtstromen.swissknifesecurity.nl",
@@ -62730,6 +63304,20 @@
    "notes": "confidence Medium; updated 2026-12-10"
   },
   {
+   "indicator": "artex.132-145-68-83.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.134817.xyz",
    "type": "domain",
    "tier": "monitor",
@@ -62786,6 +63374,34 @@
    "notes": "confidence Medium; updated 2026-12-06"
   },
   {
+   "indicator": "artex.145.63.132.88.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
+   "indicator": "artex.148-230-101-27.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.149.245.192.109.sslip.io",
    "type": "domain",
    "tier": "block",
@@ -62812,6 +63428,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.162-35-49-250.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.168-110-206-41.sslip.io",
@@ -62898,6 +63528,20 @@
    "notes": "confidence Medium; updated 2026-12-10"
   },
   {
+   "indicator": "artex.179.43.183.154.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.185.183.159.176.sslip.io",
    "type": "domain",
    "tier": "block",
@@ -62910,6 +63554,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-08"
+  },
+  {
+   "indicator": "artex.185.214.134.11.nip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.187-53-107-150.sslip.io",
@@ -63134,6 +63792,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.38.246.88.75.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.39.107.71.238.sslip.io",
@@ -63362,16 +64034,16 @@
   {
    "indicator": "artex.660202.xyz",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
-   "notes": "confidence Medium; updated 2026-12-14"
+   "notes": "confidence Low; updated 2026-12-17"
   },
   {
    "indicator": "artex.68-164-4-152.sslip.io",
@@ -63738,6 +64410,20 @@
    "notes": "confidence Medium; updated 2026-12-06"
   },
   {
+   "indicator": "artex.agkfire.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.ahssjmhmc.com",
    "type": "domain",
    "tier": "monitor",
@@ -63948,6 +64634,20 @@
    "notes": "confidence Medium; updated 2026-12-06"
   },
   {
+   "indicator": "artex.antoinelaborderie.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.aokihotaru.gay",
    "type": "domain",
    "tier": "monitor",
@@ -64060,6 +64760,20 @@
    "notes": "confidence Medium; updated 2026-12-11"
   },
   {
+   "indicator": "artex.atpsec.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.audit.evmlib.com",
    "type": "domain",
    "tier": "block",
@@ -64116,6 +64830,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.backend.top1frost.pl",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.baiyuanyun.cn",
    "type": "domain",
    "tier": "block",
@@ -64142,6 +64870,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.bbhunter.ru",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.belajarlinux.id",
@@ -64242,6 +64984,34 @@
    "notes": "confidence Medium; updated 2026-12-15"
   },
   {
+   "indicator": "artex.brainfc.uk",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
+   "indicator": "artex.break-room.ai",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.brickeve.com",
    "type": "domain",
    "tier": "block",
@@ -64254,6 +65024,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-10"
+  },
+  {
+   "indicator": "artex.bsqzyy.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.btorn.com",
@@ -64300,16 +65084,16 @@
   {
    "indicator": "artex.bug.team",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
-   "notes": "confidence Medium; updated 2026-12-14"
+   "notes": "confidence Low; updated 2026-12-17"
   },
   {
    "indicator": "artex.bupang.site",
@@ -64998,6 +65782,20 @@
    "notes": "confidence Low; updated 2026-12-12"
   },
   {
+   "indicator": "artex.eaya.top",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.edu082313fmk.site",
    "type": "domain",
    "tier": "monitor",
@@ -65094,6 +65892,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Low; updated 2026-12-11"
+  },
+  {
+   "indicator": "artex.ferferstore.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.flippi.co",
@@ -65544,6 +66356,34 @@
    "notes": "confidence Medium; updated 2026-12-10"
   },
   {
+   "indicator": "artex.karbz.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
+   "indicator": "artex.korevix.net",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.krishanharwani.com",
    "type": "domain",
    "tier": "block",
@@ -65682,6 +66522,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Low; updated 2026-12-02"
+  },
+  {
+   "indicator": "artex.lehighiq.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.leixin.de",
@@ -65964,6 +66818,20 @@
    "notes": "confidence Medium; updated 2026-11-24"
   },
   {
+   "indicator": "artex.maared-eg.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.mahdi.im",
    "type": "domain",
    "tier": "block",
@@ -66004,6 +66872,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-07"
+  },
+  {
+   "indicator": "artex.maogesuibi.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.marcalyx.com",
@@ -66060,6 +66942,34 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.meeswindhouwer.nl",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
+   "indicator": "artex.mellowware.net",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.melodywavee.com",
@@ -66120,16 +67030,16 @@
   {
    "indicator": "artex.minipcsite.dpdns.org",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
-   "notes": "confidence Medium; updated 2026-12-14"
+   "notes": "confidence Low; updated 2026-12-17"
   },
   {
    "indicator": "artex.mirdate.com",
@@ -67042,6 +67952,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.servo.center",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.sharifjon.uz",
    "type": "domain",
    "tier": "block",
@@ -67168,6 +68092,20 @@
    "notes": "confidence Medium; updated 2026-12-16"
   },
   {
+   "indicator": "artex.softwaresekolah.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.soldoutafrica.com",
    "type": "domain",
    "tier": "block",
@@ -67252,6 +68190,20 @@
    "notes": "ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only"
   },
   {
+   "indicator": "artex.startai.cv",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.startailive.com",
    "type": "domain",
    "tier": "block",
@@ -67292,6 +68244,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Low; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.subsystem.uk",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.subwandy.com",
@@ -67770,6 +68736,20 @@
    "notes": "confidence Medium; updated 2026-12-11"
   },
   {
+   "indicator": "artex.us.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.velkaro.app.br",
    "type": "domain",
    "tier": "block",
@@ -67824,6 +68804,34 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Low; updated 2026-12-08"
+  },
+  {
+   "indicator": "artex.voicesocket.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
+   "indicator": "artex.volklandgate.duckdns.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex.w0x7ce.eu",
@@ -68330,6 +69338,20 @@
    "notes": "confidence Medium; updated 2026-12-16"
   },
   {
+   "indicator": "artex.zollo.net",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "artex.zoovasoup.dev",
    "type": "domain",
    "tier": "block",
@@ -68356,6 +69378,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-11-24"
+  },
+  {
+   "indicator": "artex.zzzrz.cc",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artex1.6oxx.com",
@@ -68496,6 +69532,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Low; updated 2026-12-08"
+  },
+  {
+   "indicator": "artexchecker.asia",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "artexcore1.com",
@@ -74532,6 +75582,20 @@
    "notes": "Past-incident ARTEX operator domain (T3)"
   },
   {
+   "indicator": "staging.artex.sbs",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
+  },
+  {
    "indicator": "static.194.55.55.162.clients.your-server.de",
    "type": "domain",
    "tier": "block",
@@ -75762,6 +76826,20 @@
    "as_name": "",
    "source": "CrowdStrike Falcon Intelligence",
    "notes": "confidence Medium; updated 2026-12-04"
+  },
+  {
+   "indicator": "www.artex.chat",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-17",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "CrowdStrike Falcon Intelligence",
+   "notes": "confidence Medium; updated 2026-12-17"
   },
   {
    "indicator": "www.artex.id",

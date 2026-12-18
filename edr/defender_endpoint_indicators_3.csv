@@ -1,10 +1,15 @@
 IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+IpAddress,38.226.195.29,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,38.242.150.215,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,38.244.6.84,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Gateway' (Cogent Communications; LLC) [Shodan 2026-11-30],,,,,True
+IpAddress,38.244.14.149,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,38.244.14.239,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,38.244.15.85,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,38.244.29.125,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,38.244.38.159,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,38.244.50.120,2027-03-01T00:00:00.0Z,Block,High,ARTEX host,ARTEX host - ARTEX instance + open directory (port 18899) - South Korea finance intrusion [FBI FLASH-20261113-001; CrowdStrike; SOCRadar; HackForLab],,,,,True
 IpAddress,38.246.73.29,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; also VShell; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,38.246.88.75,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind CrowdStrike-listed ARTEX host artex.38.246.88.75.sslip.io [CrowdStrike Falcon Intelligence (derived)],,,,,True
 IpAddress,38.246.244.180,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,39.98.50.56,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,39.98.58.69,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
@@ -159,6 +164,7 @@ IpAddress,45.45.218.210,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,A
 IpAddress,45.58.168.206,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Sharktech; Netherlands) [Shodan 2026-12-16],,,,,True
 IpAddress,45.61.135.118,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,45.61.136.169,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (BL Networks; United States) [Shodan 2026-12-01],,,,,True
+IpAddress,45.61.137.170,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (BL Networks NL; Netherlands) [Shodan 2026-12-17],,,,,True
 IpAddress,45.61.158.106,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (RouterHosting LLC; United States) [Shodan 2026-11-13],,,,,True
 IpAddress,45.61.180.146,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth (RouterHosting LLC; United States) [Shodan 2026-11-12],,,,,True
 IpAddress,45.61.183.245,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
@@ -346,6 +352,7 @@ IpAddress,51.79.147.92,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX con
 IpAddress,51.81.92.176,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,51.81.211.97,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,51.89.40.120,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,51.194.112.15,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom) [Shodan 2026-12-17],,,,,True
 IpAddress,51.195.44.88,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,52.15.39.66,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,52.74.22.194,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'artex' (Amazon Technologies Inc.; Singapore) [Shodan 2026-11-20],,,,,True
@@ -372,6 +379,7 @@ IpAddress,59.152.125.117,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,
 IpAddress,59.152.125.118,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,60.204.173.235,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,60.204.246.193,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,60.205.227.165,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Aliyun Computing Co.; LTD; China) [Shodan 2026-12-17],,,,,True
 IpAddress,62.50.145.5,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,62.50.145.173,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,62.83.68.223,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
@@ -417,6 +425,7 @@ IpAddress,64.83.53.74,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ART
 IpAddress,64.83.53.82,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,64.90.1.153,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,64.90.3.3,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (port 23) (NetLab Global - AP; United States) [Shodan 2026-12-15],,,,,True
+IpAddress,64.90.3.246,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (NetLab Global - AP; United States) [Shodan 2026-12-17],,,,,True
 IpAddress,64.90.7.21,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence High; updated 2026-11-28 | 220 artex-ftp ready (NetLab Global - AP; United States) [CrowdStrike Falcon Intelligence; Shodan 2026-12-01],,,,,True
 IpAddress,64.90.11.174,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,64.90.15.125,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
@@ -454,6 +463,7 @@ IpAddress,66.45.243.142,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,A
 IpAddress,66.94.127.97,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,66.154.100.50,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Restricted' (ASSERTIVENET; United States) [Shodan 2026-12-01],,,,,True
 IpAddress,66.179.30.160,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
+IpAddress,66.179.31.15,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (BL Networks; United States) [Shodan 2026-12-17],,,,,True
 IpAddress,66.179.31.32,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Used with stolen cloud credentials (BL Networks) [Wiz],,,,,True
 IpAddress,66.179.31.38,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Restricted' (BL Networks; United States) [Shodan 2026-11-12],,,,,True
 IpAddress,66.179.31.136,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (BL Networks; United States) [Shodan 2026-11-12],,,,,True
@@ -489,13 +499,3 @@ IpAddress,72.57.131.24,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTE
 IpAddress,72.249.202.185,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,74.1.207.17,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
 IpAddress,74.81.48.172,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Perfect International; Inc) [Shodan 2026-12-01],,,,,True
-IpAddress,76.13.169.197,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Stolen credentials + wide probing/spraying (Hostinger) [Wiz],,,,,True
-IpAddress,77.42.15.133,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Hetzner Online GmbH) [Shodan 2026-11-28],,,,,True
-IpAddress,77.42.39.177,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [CrowdStrike Falcon Intelligence],,,,,True
-IpAddress,77.113.160.39,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True
-IpAddress,77.216.136.134,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind CrowdStrike-listed ARTEX host artex.77.216.136.134.nip.io [CrowdStrike Falcon Intelligence (derived)],,,,,True
-IpAddress,78.17.93.232,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Access Restricted' (Rica Web Services; Ireland) [Shodan 2026-11-27],,,,,True
-IpAddress,78.111.102.115,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind CrowdStrike-listed ARTEX host artex.78.111.102.115.sslip.io [CrowdStrike Falcon Intelligence (derived)],,,,,True
-IpAddress,78.157.214.70,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Token header (NGU003; United Kingdom) [Shodan 2026-12-11],,,,,True
-IpAddress,78.232.58.49,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [CrowdStrike Falcon Intelligence],,,,,True
-IpAddress,79.143.186.94,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [CrowdStrike Falcon Intelligence],,,,,True

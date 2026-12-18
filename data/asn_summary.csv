@@ -1,8 +1,8 @@
 asn,as_name,block,monitor,compromised
 54600,PEG-SV - PEG TECH INC,488,0,0
 138415,YANCYLIMITED-AS-HK - Yancy Limited,35,6,0
+43180,TRUNKNETWORKS-AS Trunk Networks LTD,23,0,0
 152194,,22,0,1
-43180,TRUNKNETWORKS-AS Trunk Networks LTD,22,0,0
 45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",21,5,0
 54801,ZILLION-NETWORK - Zillion Network Inc.,21,0,0
 45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,18,0,0
@@ -14,13 +14,13 @@ asn,as_name,block,monitor,compromised
 139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,12,1,0
 963,N963-AS-AP - N963 PTE. LTD.,12,1,0
 20473,"AS-VULTR - The Constant Company, LLC",9,0,0
-399629,BLNWX - BL Networks,8,0,0
+399629,BLNWX - BL Networks,9,0,0
+8796,,7,0,0
 979,NETLAB-SDN - NetLab Global,7,1,0
 24940,HETZNER-AS Hetzner Online GmbH,6,0,1
 55990,HWCSNET - Huawei Cloud Service data center,6,0,1
 2914,,6,3,0
 401701,COGNETCLOUD-2 - cognetcloud INC,6,0,0
-8796,,6,0,0
 142036,,5,0,0
 22427,,5,0,0
 35916,,5,0,0

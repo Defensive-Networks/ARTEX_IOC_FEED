@@ -1,5 +1,5 @@
 # ARTEX IOC feed - domains (monitor)
-# data as of 2026-12-16 - 198 entries
+# data as of 2026-12-17 - 201 entries
 # Source attribution and tier meanings: see README.md
 art-tis.stark-its.de
 artex-cn.zhangxuemin.work
@@ -18,6 +18,7 @@ artex.4oi.site
 artex.5117888.xyz
 artex.534321.xyz
 artex.567779.xyz
+artex.660202.xyz
 artex.6orim.com
 artex.766544.xyz
 artex.779776.xyz
@@ -39,6 +40,7 @@ artex.aula.nordvela-lab.online
 artex.aurynova.com
 artex.back404.us.ci
 artex.btorn.com
+artex.bug.team
 artex.bygame.online
 artex.bytcloud.org
 artex.bytegrep.com
@@ -98,6 +100,7 @@ artex.lostmemory.cn
 artex.luminousthicket.com
 artex.melodywavee.com
 artex.memew-project.store
+artex.minipcsite.dpdns.org
 artex.mirdate.com
 artex.misakamikoto.xyz
 artex.modole.date

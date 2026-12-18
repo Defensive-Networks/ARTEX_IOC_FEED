@@ -519,6 +519,7 @@
 162.209.166.180,ARTEX victim-compromised-registry - open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States) [Shodan 2026-12-01]
 162.209.166.181,ARTEX victim-compromised-registry - open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States) [Shodan 2026-12-01]
 162.209.166.182,ARTEX victim-compromised-registry - open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States) [Shodan 2026-12-01]
+164.70.110.110,ARTEX victim-compromised-registry - Docker registry with ARTEX write-probe image artex-probe-20261214172707 (NTT PC Communications;Inc.; Japan) [Shodan 2026-12-17]
 169.58.154.245,ARTEX victim-compromised-registry - Docker registry with ARTEX-pushed image artex-pwn (only other repo: alpine) (Contabo GmbH; United States) [Shodan 2026-12-15]
 173.212.213.83,ARTEX victim-compromised-service - LocalAI models incl. artex-probe-i1529 / rce-auto-1 (Contabo GmbH; Germany) [Shodan 2026-12-01]
 185.242.234.161,ARTEX victim-compromised-registry - open registry with ARTEX-pushed images: artex-75891/probe artex_i75561/probe artex_i75841/probe (MeiPing HuLian; Hong Kong) [Shodan 2026-12-01]
