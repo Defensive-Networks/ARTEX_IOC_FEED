@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-21",
  "stats": {
   "block": {
-   "ipv4": 3835,
+   "ipv4": 3896,
    "ipv6": 7,
-   "domain": 992,
+   "domain": 996,
    "sha256": 12,
    "md5": 2,
-   "url": 17
+   "url": 18
   },
   "compromised": {
-   "ipv4": 530
+   "ipv4": 532
   },
   "monitor": {
    "ipv4": 53,
    "cidr": 2,
    "ipv6": 1,
-   "domain": 199
+   "domain": 218
   },
   "block_ranges": {
    "cidr": 25
@@ -1662,6 +1662,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "23.27.97.85",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-operator-service",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "23.27.97.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "Squid egress proxy identifying as artex-egress-server (port 3128) (Evoxt (HK); United States)"
+  },
+  {
    "indicator": "23.27.201.85",
    "type": "ipv4",
    "tier": "block",
@@ -1872,6 +1886,20 @@
    "notes": "realm 'ARTEX' (Uscloud Inc; United States)"
   },
   {
+   "indicator": "23.153.36.62",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "23.153.36.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (Uscloud Inc; United States)"
+  },
+  {
    "indicator": "23.153.36.65",
    "type": "ipv4",
    "tier": "block",
@@ -1940,6 +1968,20 @@
    "as_name": "DATAZONE - DataZone Networks LLC",
    "source": "FBI FLASH-20261113-001",
    "notes": "Proxy (South Korea finance campaign) - alert do not auto-block"
+  },
+  {
+   "indicator": "23.166.220.136",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "23.166.220.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Intela Net LLC; United States)"
   },
   {
    "indicator": "23.224.79.106",
@@ -5580,6 +5622,20 @@
    "as_name": "CNSERVERS - CNSERVERS LLC",
    "source": "Internet scan 2026-12-01",
    "notes": "open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States)"
+  },
+  {
+   "indicator": "23.225.230.254",
+   "type": "ipv4",
+   "tier": "compromised",
+   "category": "victim-compromised-registry",
+   "ports": "5000",
+   "last_seen": "2026-12-21",
+   "slash24": "23.225.230.0/24",
+   "announced_prefix": "23.224.0.0/15",
+   "asn": "40065",
+   "as_name": "CNSERVERS - CNSERVERS LLC",
+   "source": "Internet scan 2026-12-21",
+   "notes": "open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-probe-* (CloudRadium L.L.C; United States)"
   },
   {
    "indicator": "23.225.236.2",
@@ -9432,6 +9488,20 @@
    "notes": "X-Artex-Auth header + ARTEX console title (\u81ea\u4e3b\u6e17\u900f\u6d4b\u8bd5\u63a7\u5236\u53f0) (DAOU TECHNOLOGY; Korea, Republic of)"
   },
   {
+   "indicator": "27.124.7.109",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "27.124.7.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (CTG Server Ltd.; Hong Kong)"
+  },
+  {
    "indicator": "27.124.19.117",
    "type": "ipv4",
    "tier": "block",
@@ -9612,6 +9682,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-15",
    "notes": "X-Artex-Auth header (CGI GLOBAL LIMITED; Brazil)"
+  },
+  {
+   "indicator": "31.59.220.46",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "31.59.220.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Throttle Limited; United Kingdom)"
   },
   {
    "indicator": "31.70.151.166",
@@ -9878,6 +9962,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-01"
+  },
+  {
+   "indicator": "34.150.87.233",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "34.150.87.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Google LLC; Hong Kong)"
   },
   {
    "indicator": "34.160.200.132",
@@ -20534,6 +20632,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "38.55.254.140",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "38.55.254.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (PEG TECH INC; China)"
+  },
+  {
    "indicator": "38.58.58.247",
    "type": "ipv4",
    "tier": "block",
@@ -21722,6 +21834,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "39.108.106.149",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "39.108.106.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (port 80) (Aliyun Computing Co., LTD; China)"
   },
   {
    "indicator": "39.109.63.48",
@@ -23334,6 +23460,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "43.250.54.169",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "43.250.54.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (RedSwitches; Netherlands)"
+  },
+  {
    "indicator": "43.251.224.148",
    "type": "ipv4",
    "tier": "block",
@@ -23908,6 +24048,20 @@
    "notes": "confidence Medium; updated 2026-11-26"
   },
   {
+   "indicator": "45.77.234.20",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "45.77.234.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Vultr Holdings, LLC; Australia)"
+  },
+  {
    "indicator": "45.77.252.168",
    "type": "ipv4",
    "tier": "block",
@@ -24004,6 +24158,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "45.83.87.236",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-operator-service",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "45.83.87.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "SMTP banner '220 artex-oast ESMTP' (ARTEX OAST mail catcher) (NetCrafters OU; United Kingdom)"
   },
   {
    "indicator": "45.86.61.228",
@@ -25042,6 +25210,20 @@
    "notes": "realm 'ARTEX' (Hetzner Online GmbH; Germany)"
   },
   {
+   "indicator": "46.16.34.218",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "46.16.34.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (ALEXHOST SRL; Russian Federation)"
+  },
+  {
    "indicator": "46.19.136.212",
    "type": "ipv4",
    "tier": "block",
@@ -26022,6 +26204,34 @@
    "notes": "confidence Medium; updated 2026-11-28"
   },
   {
+   "indicator": "47.253.33.120",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "47.253.33.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Alibaba Cloud LLC; United States)"
+  },
+  {
+   "indicator": "47.253.45.222",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "47.253.45.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (port 80) (Alibaba Cloud LLC; United States)"
+  },
+  {
    "indicator": "47.253.46.171",
    "type": "ipv4",
    "tier": "block",
@@ -26481,6 +26691,20 @@
    "asn": "",
    "as_name": "",
    "source": "Internet scan 2026-12-17",
+   "notes": "X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom)"
+  },
+  {
+   "indicator": "51.194.112.160",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "51.194.112.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
    "notes": "X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom)"
   },
   {
@@ -27856,6 +28080,20 @@
    "notes": "confidence Medium; updated 2026-11-19"
   },
   {
+   "indicator": "64.204.80.124",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "64.204.80.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Internet Utilities NA LLC; United States)"
+  },
+  {
    "indicator": "64.224.17.47",
    "type": "ipv4",
    "tier": "block",
@@ -28612,6 +28850,20 @@
    "notes": "realm \"ARTEX\" (Perfect International, Inc)"
   },
   {
+   "indicator": "74.222.12.19",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "74.222.12.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (port 443) (Perfect International, Inc; United States)"
+  },
+  {
    "indicator": "75.152.225.39",
    "type": "ipv4",
    "tier": "compromised",
@@ -28750,6 +29002,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "79.108.216.247",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "79.108.216.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (FPT Smart Cloud Company Limited; Spain)"
+  },
+  {
+   "indicator": "79.109.35.49",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-operator-service",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "79.109.35.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Proxy header (ARTEX proxy pool) (ZT INFORMATION NETWORK CO., LIMI; Spain)"
   },
   {
    "indicator": "79.143.186.94",
@@ -29099,6 +29379,20 @@
    "asn": "",
    "as_name": "",
    "source": "Internet scan 2026-12-18",
+   "notes": "realm 'ARTEX' (port 80) (Company 68259d6cbOFxBWyQ; United Kingdom)"
+  },
+  {
+   "indicator": "82.41.66.31",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "82.41.66.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
    "notes": "realm 'ARTEX' (port 80) (Company 68259d6cbOFxBWyQ; United Kingdom)"
   },
   {
@@ -30304,6 +30598,20 @@
    "as_name": "LUCID-AS-AP - LUCIDACLOUD LIMITED",
    "source": "Internet scan 2026-12-01",
    "notes": "realm \"ARTEX\"; X-Cline-Instance: yecao-artex (LucidaCloud Limited; United Kingdom)"
+  },
+  {
+   "indicator": "85.189.67.207",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "85.189.67.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (LucidaCloud Limited; United Kingdom)"
   },
   {
    "indicator": "85.189.122.112",
@@ -34128,6 +34436,20 @@
    "notes": "SMTP banner 'artex-mx' (operator mail server) (Virtarix (FZC); Germany)"
   },
   {
+   "indicator": "93.152.212.244",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-operator-service",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "93.152.212.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "Server: artex-oast-payload/1.0 (ARTEX OAST callback server) (DEDIK SERVICES LIMITED; Korea, Republic of)"
+  },
+  {
    "indicator": "93.152.214.96",
    "type": "ipv4",
    "tier": "block",
@@ -34686,6 +35008,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-24"
+  },
+  {
+   "indicator": "101.34.204.49",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "101.34.204.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Tencent Cloud Computing (Beijing); China)"
   },
   {
    "indicator": "101.34.205.108",
@@ -35344,6 +35680,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-01"
+  },
+  {
+   "indicator": "103.46.184.53",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "103.46.184.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (LANDUPS LIMITED; Hong Kong)"
   },
   {
    "indicator": "103.46.184.54",
@@ -36424,6 +36774,20 @@
    "notes": "X-Artex-Auth header (Netsec; Hong Kong)"
   },
   {
+   "indicator": "103.194.185.20",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "103.194.185.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Netsec; Hong Kong)"
+  },
+  {
    "indicator": "103.194.185.22",
    "type": "ipv4",
    "tier": "block",
@@ -36604,6 +36968,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "103.236.63.120",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "103.236.63.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "ARTEX console title (\u81ea\u4e3b\u6e17\u900f\u6d4b\u8bd5\u63a7\u5236\u53f0) + redirect to an artex.* host (Shenzhen Yunshang Wuyou Network; China)"
   },
   {
    "indicator": "103.236.72.126",
@@ -37038,6 +37416,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "104.233.192.21",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "104.233.192.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (PEG TECH INC; United States)"
   },
   {
    "indicator": "104.233.193.229",
@@ -38118,6 +38510,20 @@
    "notes": "IP behind partner-listed ARTEX host artex.107-182-130-46.sslip.io"
   },
   {
+   "indicator": "108.61.252.206",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "108.61.252.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (port 80) (The Constant Company, LLC; United States)"
+  },
+  {
    "indicator": "108.62.161.51",
    "type": "ipv4",
    "tier": "block",
@@ -38398,6 +38804,20 @@
    "notes": "confidence Medium; updated 2026-11-27"
   },
   {
+   "indicator": "109.121.61.86",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "109.121.61.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (port 80) (Company 6887af7a6maRqIuG; Serbia)"
+  },
+  {
    "indicator": "109.123.250.22",
    "type": "ipv4",
    "tier": "block",
@@ -38536,6 +38956,62 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "111.68.8.82",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "111.68.8.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Netsec; Hong Kong)"
+  },
+  {
+   "indicator": "111.68.8.84",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "111.68.8.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Netsec; Hong Kong)"
+  },
+  {
+   "indicator": "111.68.8.85",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "111.68.8.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Netsec; Hong Kong)"
+  },
+  {
+   "indicator": "111.68.8.86",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "111.68.8.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Netsec; Hong Kong)"
   },
   {
    "indicator": "111.68.15.53",
@@ -39560,6 +40036,20 @@
    "notes": "confidence Medium; updated 2026-11-28"
   },
   {
+   "indicator": "117.72.221.124",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "117.72.221.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (port 443) (Beijing Jingdong 360 Degree E-co; China)"
+  },
+  {
    "indicator": "117.78.2.10",
    "type": "ipv4",
    "tier": "block",
@@ -40470,6 +40960,20 @@
    "notes": "confidence Medium; updated 2026-11-24"
   },
   {
+   "indicator": "122.51.179.90",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "122.51.179.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (Tencent cloud computing (Beijing); China)"
+  },
+  {
    "indicator": "122.51.183.32",
    "type": "ipv4",
    "tier": "block",
@@ -41140,6 +41644,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "124.222.8.47",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "124.222.8.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (Tencent cloud computing (Beijing); China)"
   },
   {
    "indicator": "124.222.22.238",
@@ -42794,6 +43312,20 @@
    "notes": "confidence Medium; updated 2026-12-01"
   },
   {
+   "indicator": "136.85.83.90",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "136.85.83.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Google LLC; United States)"
+  },
+  {
    "indicator": "136.86.179.31",
    "type": "ipv4",
    "tier": "block",
@@ -43128,6 +43660,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-01",
    "notes": "realm \"ARTEX\" (DigitalOcean, LLC)"
+  },
+  {
+   "indicator": "138.226.247.200",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "138.226.247.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (Sollutium-NL SOLLUTIUM EU Sp z.o; Switzerland)"
   },
   {
    "indicator": "139.5.202.178",
@@ -44346,6 +44892,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-01",
    "notes": "realm \"ARTEX\" (Blockchain Creek; Netherlands)"
+  },
+  {
+   "indicator": "146.190.98.251",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "146.190.98.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "Host serving ARTEX task data on port 8899 (partner-listed URL under /artex/data/tasks/)"
   },
   {
    "indicator": "147.90.13.135",
@@ -47092,6 +47652,20 @@
    "notes": "confidence Medium; updated 2026-11-24"
   },
   {
+   "indicator": "154.36.177.11",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "154.36.177.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (NetLab Global; United States)"
+  },
+  {
    "indicator": "154.36.182.115",
    "type": "ipv4",
    "tier": "block",
@@ -47384,6 +47958,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "154.91.4.38",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "154.91.4.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Hong Kong Beecloud System Techno; Hong Kong)"
   },
   {
    "indicator": "154.94.226.26",
@@ -51376,6 +51964,20 @@
    "notes": "confidence Medium; updated 2026-12-01"
   },
   {
+   "indicator": "156.239.51.213",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "156.239.51.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (AROSSCLOUD INC.; United States)"
+  },
+  {
    "indicator": "156.239.225.49",
    "type": "ipv4",
    "tier": "block",
@@ -51430,6 +52032,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-23"
+  },
+  {
+   "indicator": "156.240.51.34",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "156.240.51.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "Server: artex header (port 80) (Zillion Network Inc.; Hong Kong)"
   },
   {
    "indicator": "156.240.52.250",
@@ -51964,6 +52580,20 @@
    "notes": "confidence Medium; updated 2026-11-24"
   },
   {
+   "indicator": "159.223.45.216",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "159.223.45.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (DigitalOcean, LLC; Singapore)"
+  },
+  {
    "indicator": "159.253.120.87",
    "type": "ipv4",
    "tier": "block",
@@ -52412,6 +53042,20 @@
    "notes": "X-Artex-Auth header (Interserver, Inc; United States)"
   },
   {
+   "indicator": "162.35.97.79",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "162.35.97.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (port 443) (Interserver, Inc; United States)"
+  },
+  {
    "indicator": "162.35.99.94",
    "type": "ipv4",
    "tier": "block",
@@ -52678,6 +53322,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "163.61.75.14",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "163.61.75.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.163.61.75.14.sslip.io"
+  },
+  {
    "indicator": "163.128.141.86",
    "type": "ipv4",
    "tier": "block",
@@ -52690,6 +53348,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-22"
+  },
+  {
+   "indicator": "164.70.110.100",
+   "type": "ipv4",
+   "tier": "compromised",
+   "category": "victim-compromised-registry",
+   "ports": "5000",
+   "last_seen": "2026-12-21",
+   "slash24": "164.70.110.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "Docker registry with ARTEX write-probe image artex-probe-20261214174154 (NTT PC Communications,Inc.; Japan)"
   },
   {
    "indicator": "164.70.110.110",
@@ -52944,6 +53616,20 @@
    "notes": "Used with stolen cloud credentials (Evoxt)"
   },
   {
+   "indicator": "166.0.25.5",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "166.0.25.0/24",
+   "announced_prefix": "166.0.25.0/24",
+   "asn": "8796",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Internet Utilities NA LLC; United States)"
+  },
+  {
    "indicator": "166.0.25.106",
    "type": "ipv4",
    "tier": "block",
@@ -52984,6 +53670,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-17",
    "notes": "X-Artex-Auth header (port 80) (Internet Utilities NA LLC; United States)"
+  },
+  {
+   "indicator": "166.0.26.225",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "166.0.26.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Internet Utilities NA LLC; United States)"
   },
   {
    "indicator": "166.0.27.228",
@@ -55128,6 +55828,20 @@
    "notes": "confidence High; updated 2026-12-01"
   },
   {
+   "indicator": "182.16.68.154",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "182.16.68.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "Server: artex header + ARTEX console title (\u81ea\u4e3b\u6e17\u900f\u6d4b\u8bd5\u63a7\u5236\u53f0) (Netsec Limited; Hong Kong)"
+  },
+  {
    "indicator": "182.16.68.155",
    "type": "ipv4",
    "tier": "block",
@@ -55154,6 +55868,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-15",
    "notes": "Server: artex header + ARTEX console title (\u81ea\u4e3b\u6e17\u900f\u6d4b\u8bd5\u63a7\u5236\u53f0) (Netsec Limited; Hong Kong)"
+  },
+  {
+   "indicator": "182.16.68.158",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "182.16.68.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "Server: artex header + ARTEX console title (\u81ea\u4e3b\u6e17\u900f\u6d4b\u8bd5\u63a7\u5236\u53f0) (port 80) (Netsec Limited; Hong Kong)"
   },
   {
    "indicator": "182.16.69.130",
@@ -56626,6 +57354,20 @@
    "notes": "confidence Medium; updated 2026-11-29"
   },
   {
+   "indicator": "185.242.3.24",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "185.242.3.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (Ghosty Networks LLC; Ukraine)"
+  },
+  {
    "indicator": "185.242.234.161",
    "type": "ipv4",
    "tier": "compromised",
@@ -57186,6 +57928,20 @@
    "notes": "realm 'ARTEX' (port 5357) (Uscloud Inc; Brazil)"
   },
   {
+   "indicator": "186.244.247.190",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "186.244.247.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (Uscloud Inc; Brazil)"
+  },
+  {
    "indicator": "187.15.88.186",
    "type": "ipv4",
    "tier": "monitor",
@@ -57716,6 +58472,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-24"
+  },
+  {
+   "indicator": "191.124.172.41",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "191.124.172.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (FASTMOS CO., LIMITED; Chile)"
+  },
+  {
+   "indicator": "191.124.172.42",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "191.124.172.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (FASTMOS CO., LIMITED; Chile)"
   },
   {
    "indicator": "191.217.210.1",
@@ -58572,6 +59356,20 @@
    "notes": "ARTEX (8787) + CyberStrikeAI (8080) + agent workbench (8790) - CTG Server | confidence High; updated 2026-11-26"
   },
   {
+   "indicator": "192.253.235.35",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "192.253.235.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (Integen, Inc; Hong Kong)"
+  },
+  {
    "indicator": "192.255.172.161",
    "type": "ipv4",
    "tier": "block",
@@ -59088,6 +59886,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence High; also Bottles, VShell; kill chain C2; updated 2026-11-28"
+  },
+  {
+   "indicator": "195.177.94.22",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "195.177.94.0/24",
+   "announced_prefix": "195.177.94.0/24",
+   "asn": "214961",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (port 80) (Pitline Ltd; France)"
   },
   {
    "indicator": "195.177.94.59",
@@ -59706,6 +60518,20 @@
    "notes": "confidence Medium; updated 2026-12-01"
   },
   {
+   "indicator": "202.61.135.164",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "202.61.135.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (CTG Server Ltd; Japan)"
+  },
+  {
    "indicator": "202.61.157.160",
    "type": "ipv4",
    "tier": "block",
@@ -60266,6 +61092,20 @@
    "notes": "realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (NTT America, Inc.; United States)"
   },
   {
+   "indicator": "204.57.33.105",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "204.57.33.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (NTT America, Inc.; United States)"
+  },
+  {
    "indicator": "204.57.36.65",
    "type": "ipv4",
    "tier": "block",
@@ -60474,6 +61314,20 @@
    "as_name": "",
    "source": "Internet scan 2026-11-07",
    "notes": "realm \"Restricted Area - ARTEX\" (Decision Focus Incorporated; United States)"
+  },
+  {
+   "indicator": "205.172.160.72",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "205.172.160.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "realm 'ARTEX' (QWEVM LLC; United States)"
   },
   {
    "indicator": "205.214.59.31",
@@ -61106,6 +61960,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "207.246.125.147",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "207.246.125.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "X-Artex-Auth header (Vultr Holdings, LLC; United States)"
+  },
+  {
    "indicator": "208.87.201.95",
    "type": "ipv4",
    "tier": "block",
@@ -61300,6 +62168,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-15",
    "notes": "X-Artex-Auth header (Wowrack.com; United States)"
+  },
+  {
+   "indicator": "209.99.185.9",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-operator-service",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "209.99.185.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Internet scan 2026-12-21",
+   "notes": "exposed Docker host running ghcr.io/baarai/artex-egress-proxy:0.7.1 (SKN Subnet & Telecom Ltd; United States)"
   },
   {
    "indicator": "209.99.188.105",
@@ -63710,6 +64592,20 @@
    "notes": "confidence Medium; updated 2026-12-05"
   },
   {
+   "indicator": "artex-1.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
+  },
+  {
    "indicator": "artex-103-121-92-101.nip.io",
    "type": "domain",
    "tier": "block",
@@ -63792,6 +64688,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-11"
+  },
+  {
+   "indicator": "artex-b.magehand.net",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex-b9v.pages.dev",
@@ -64086,6 +64996,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-05"
+  },
+  {
+   "indicator": "artex-qy.bjfxwl.cn",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
   },
   {
    "indicator": "artex-sg.tail7718c.ts.net",
@@ -64439,6 +65363,20 @@
   },
   {
    "indicator": "artex.162-35-49-250.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
+  },
+  {
+   "indicator": "artex.163.61.75.14.sslip.io",
    "type": "domain",
    "tier": "block",
    "category": "artex-infrastructure",
@@ -65784,16 +66722,16 @@
   {
    "indicator": "artex.atpsec.io",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Medium; updated 2026-12-17"
+   "notes": "confidence Low; updated 2026-12-19"
   },
   {
    "indicator": "artex.audit.evmlib.com",
@@ -65836,6 +66774,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-11-18"
+  },
+  {
+   "indicator": "artex.azkoro.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
   },
   {
    "indicator": "artex.back404.us.ci",
@@ -66048,6 +67000,20 @@
    "notes": "confidence Medium; updated 2026-12-10"
   },
   {
+   "indicator": "artex.bsnet.pw",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
    "indicator": "artex.bsqzyy.com",
    "type": "domain",
    "tier": "block",
@@ -66144,6 +67110,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.byllbyll.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
   },
   {
    "indicator": "artex.bymn.cn",
@@ -66484,16 +67464,16 @@
   {
    "indicator": "artex.dabuguoni.me",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-18"
   },
   {
    "indicator": "artex.daelene.top",
@@ -66508,6 +67488,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-08"
+  },
+  {
+   "indicator": "artex.danae.com.pl",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex.daqg.top",
@@ -67112,6 +68106,20 @@
    "notes": "confidence Low; updated 2026-11-18"
   },
   {
+   "indicator": "artex.gt-corp.fr",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
    "indicator": "artex.gunzi.me",
    "type": "domain",
    "tier": "block",
@@ -67266,6 +68274,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.huntr.web.id",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
    "indicator": "artex.hvequestrian.com",
    "type": "domain",
    "tier": "block",
@@ -67408,30 +68430,30 @@
   {
    "indicator": "artex.karbz.com",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Medium; updated 2026-12-17"
+   "notes": "confidence Low; updated 2026-12-19"
   },
   {
    "indicator": "artex.korevix.net",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Medium; updated 2026-12-17"
+   "notes": "confidence Low; updated 2026-12-19"
   },
   {
    "indicator": "artex.krishanharwani.com",
@@ -67938,6 +68960,20 @@
    "notes": "confidence Medium; updated 2026-12-07"
   },
   {
+   "indicator": "artex.mantou.page",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
    "indicator": "artex.maogesuibi.com",
    "type": "domain",
    "tier": "block",
@@ -68148,6 +69184,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.moira-e.com",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
    "indicator": "artex.mtandaolabs.com",
    "type": "domain",
    "tier": "block",
@@ -68230,6 +69280,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-04"
+  },
+  {
+   "indicator": "artex.name666.com",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex.namuori.net",
@@ -68864,16 +69928,16 @@
   {
    "indicator": "artex.redeem-ai.com",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Medium; updated 2026-12-18"
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex.redshield24.com",
@@ -69266,6 +70330,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.starbazi.com",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex.stark-its.de",
@@ -69704,16 +70782,16 @@
   {
    "indicator": "artex.tuobaoai.com",
    "type": "domain",
-   "tier": "block",
-   "category": "artex-infrastructure",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
    "ports": "",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Medium; updated 2026-12-18"
+   "notes": "confidence Low; updated 2026-12-19"
   },
   {
    "indicator": "artex.tusker.net.au",
@@ -69926,6 +71004,20 @@
    "notes": "confidence Low; updated 2026-12-08"
   },
   {
+   "indicator": "artex.vmnexa.com",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
    "indicator": "artex.voicesocket.com",
    "type": "domain",
    "tier": "block",
@@ -69952,6 +71044,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-18"
+  },
+  {
+   "indicator": "artex.vwid.am",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex.w0x7ce.eu",
@@ -70050,6 +71156,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.whnhost.com",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex.wwwmint.com",
@@ -70386,6 +71506,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-11-10"
+  },
+  {
+   "indicator": "artex.zeblinx-software.com",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
+   "indicator": "artex.zerploy.co",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
   },
   {
    "indicator": "artex.zhangxuemin.work",
@@ -70792,6 +71940,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-08"
+  },
+  {
+   "indicator": "artexwatch.ai",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
   },
   {
    "indicator": "articles.pejera.com",
@@ -73482,6 +74644,20 @@
    "notes": "confidence n/a; updated 2026-11-21"
   },
   {
+   "indicator": "http://5.42.127.21:8000/artex-v071-code.diff",
+   "type": "url",
+   "tier": "block",
+   "category": "artex-payload-url",
+   "ports": "",
+   "last_seen": "2026-12-19",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence n/a; updated 2026-12-19"
+  },
+  {
    "indicator": "http://8.219.82.21/yuze-Windows-X64.exe",
    "type": "url",
    "tier": "block",
@@ -73706,6 +74882,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "ir-artex-a.devbyte.ir",
+   "type": "domain",
+   "tier": "monitor",
+   "category": "artex-low-confidence",
+   "ports": "",
+   "last_seen": "2026-12-20",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Low; updated 2026-12-20"
+  },
+  {
    "indicator": "it-pom-truenas-02.cloud.c1vhosting.it",
    "type": "domain",
    "tier": "block",
@@ -73788,6 +74978,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "jellyfish-download.artex-studios.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
   },
   {
    "indicator": "jiaheyipinzhou.cn",
@@ -77974,6 +79178,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-07"
+  },
+  {
+   "indicator": "www.artex-clin.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-18",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-18"
   },
   {
    "indicator": "www.artex-preview.carpetbazar.org",

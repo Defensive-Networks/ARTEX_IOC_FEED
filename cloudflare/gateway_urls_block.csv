@@ -13,6 +13,7 @@ http://39.96.205.8:9001/artex-ymh-probe/server/reverse_e2e_test.go,ARTEX payload
 http://45.251.240.174:8080/ARTEX-Friend/ARTEX/artex.exe,ARTEX payload-url - confidence n/a; updated 2026-11-19 [Partner threat intel]
 http://45.251.240.174:8080/ARTEX-Friend/ARTEX/skills/shell-handler.md,ARTEX payload-url - confidence n/a; updated 2026-11-21 [Partner threat intel]
 http://45.251.240.174:8080/ARTEX-SPIN/ARTEX/artex.exe,ARTEX payload-url - confidence n/a; updated 2026-11-21 [Partner threat intel]
+http://5.42.127.21:8000/artex-v071-code.diff,ARTEX payload-url - confidence n/a; updated 2026-12-19 [Partner threat intel]
 http://8.219.82.21/yuze-Windows-X64.exe,ARTEX payload - Payload / C2 [HackForLab]
 https://api.gamsterb.ink/guard-install-log,ARTEX payload - Payload / C2 beacon [HackForLab]
 https://api.gamsterb.ink/guard-launcher-result,ARTEX payload - Payload / C2 beacon [HackForLab]

@@ -1,9 +1,9 @@
 kind,pattern,regex,domains_in_feed,example,hunt_note
-naming,first label is artex,^artex\.,452,artex.0ldschool.nl,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-naming,starts with artex-,^artex-,35,artex-048.8-160-161-25.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-naming,artex label deeper in the name,[.-]artex[a-z0-9]*[.-],25,anti-judol-artex.huzstudio.site,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-naming,IP embedded via sslip.io / nip.io,"(\d{1,3}[.-]){3}\d{1,3}\.(sslip|nip)\.io$",68,130-94-20-138.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-parent zone,sslip.io,(^|\.)artex[a-z0-9-]*\..*sslip\.io$,57,130-94-20-138.sslip.io,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
+naming,first label is artex,^artex\.,468,artex.0ldschool.nl,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+naming,starts with artex-,^artex-,38,artex-048.8-160-161-25.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+naming,artex label deeper in the name,[.-]artex[a-z0-9]*[.-],28,anti-judol-artex.huzstudio.site,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+naming,IP embedded via sslip.io / nip.io,"(\d{1,3}[.-]){3}\d{1,3}\.(sslip|nip)\.io$",69,130-94-20-138.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+parent zone,sslip.io,(^|\.)artex[a-z0-9-]*\..*sslip\.io$,58,130-94-20-138.sslip.io,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,pdnx.fr,pdnx\.fr$,15,call.pdnx.fr,Operator-registered zone: check other subdomains in passive DNS
 parent zone,eu.cc,(^|\.)artex[a-z0-9-]*\..*eu\.cc$,14,1.aao8.eu.cc,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,truel1.com,truel1\.com$,13,ip.truel1.com,Operator-registered zone: check other subdomains in passive DNS

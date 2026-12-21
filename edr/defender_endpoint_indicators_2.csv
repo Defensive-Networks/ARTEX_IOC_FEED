@@ -1,4 +1,10 @@
 IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+IpAddress,38.11.173.13,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+IpAddress,38.11.173.14,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,38.11.173.15,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,38.11.173.16,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,38.11.173.17,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,38.11.173.18,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,38.11.173.19,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,38.11.173.20,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,38.11.173.21,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [Partner threat intel],,,,,True
@@ -441,6 +447,7 @@ IpAddress,38.55.215.81,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,AR
 IpAddress,38.55.252.64,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,38.55.252.108,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,38.55.252.181,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+IpAddress,38.55.254.140,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (PEG TECH INC; China) [Internet scan 2026-12-21],,,,,True
 IpAddress,38.58.58.247,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,38.60.157.55,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,38.60.157.200,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Kaopu Cloud HK Limited; Thailand) [Internet scan 2026-12-07],,,,,True
@@ -492,10 +499,3 @@ IpAddress,38.91.115.139,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - co
 IpAddress,38.97.254.193,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,38.110.228.10,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Cogent Communications; LLC) [Internet scan 2026-12-01],,,,,True
 IpAddress,38.127.216.23,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [Partner threat intel],,,,,True
-IpAddress,38.127.244.14,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
-IpAddress,38.147.162.150,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
-IpAddress,38.147.170.214,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,38.147.171.129,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - confidence Medium; also Bottles; kill chain C2; updated 2026-11-28 [Partner threat intel],,,,,True
-IpAddress,38.147.173.157,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
-IpAddress,38.207.161.115,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX - Restricted' (VMISS Inc.; Hong Kong) [Internet scan 2026-12-01],,,,,True
-IpAddress,38.207.177.44,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True

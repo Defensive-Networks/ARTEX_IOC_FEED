@@ -1,4 +1,4 @@
-# ARTEX IOC - ZIA custom URL category / ATP denylist (leading dot = domain + subdomains) (1009 entries). See README.md in this folder.
+# ARTEX IOC - ZIA custom URL category / ATP denylist (leading dot = domain + subdomains) (1014 entries). See README.md in this folder.
 .1.aao8.eu.cc
 .1211.wyl1.cc.cd
 .123.wyl1.cc.cd
@@ -93,6 +93,7 @@
 .art4x.988866.xyz
 .artesanias1.vip
 .artex-048.8-160-161-25.sslip.io
+.artex-1.com
 .artex-103-121-92-101.nip.io
 .artex-13-140-250-179.sslip.io
 .artex-64-177-59-135.sslip.io
@@ -115,6 +116,7 @@
 .artex-official-website.pages.dev
 .artex-panel.taildb79ba.ts.net
 .artex-preview.carpetbazar.org
+.artex-qy.bjfxwl.cn
 .artex-target.bobdemo.top
 .artex-test-panel.duckdns.org
 .artex-upstream.cloudnetinfo.com
@@ -135,6 +137,7 @@
 .artex.149.245.192.109.sslip.io
 .artex.16.178.75.42.sslip.io
 .artex.162-35-49-250.sslip.io
+.artex.163.61.75.14.sslip.io
 .artex.168-110-206-41.sslip.io
 .artex.168.138.183.178.sslip.io
 .artex.169.58.238.15.nip.io
@@ -207,8 +210,8 @@
 .artex.aqwl.top
 .artex.ary.my.id
 .artex.astraheberg.fr
-.artex.atpsec.io
 .artex.audit.evmlib.com
+.artex.azkoro.com
 .artex.backend.top1frost.pl
 .artex.baiyuanyun.cn
 .artex.baldrailers.com
@@ -227,6 +230,7 @@
 .artex.btx.net.br
 .artex.budgetpick.online
 .artex.bupang.site
+.artex.byllbyll.com
 .artex.bymn.cn
 .artex.byteloop.tech
 .artex.casa.pedrombb.me
@@ -240,6 +244,7 @@
 .artex.clouddomain.dpdns.org
 .artex.connectei.com.br
 .artex.cwbackoffice.xyz
+.artex.dabuguoni.me
 .artex.daelene.top
 .artex.daqg.top
 .artex.darklens.report
@@ -276,8 +281,6 @@
 .artex.ics.de5.net
 .artex.iivo.net
 .artex.kaikaixinxinhahaha.xyz
-.artex.karbz.com
-.artex.korevix.net
 .artex.krishanharwani.com
 .artex.kupaia.com
 .artex.labs.ts.ai.shipgl.in
@@ -338,7 +341,6 @@
 .artex.proximity.sh
 .artex.qms-eu.com
 .artex.razure.ink
-.artex.redeem-ai.com
 .artex.redshield24.com
 .artex.retexbh.com
 .artex.sale
@@ -378,7 +380,6 @@
 .artex.trendoviz.com
 .artex.ts.ro
 .artex.tsunami.gt-corp.fr
-.artex.tuobaoai.com
 .artex.tusker.net.au
 .artex.tutua16888.uk
 .artex.tututu.win
@@ -425,6 +426,7 @@
 .artexsecurity.ai
 .artexshop.com.tr
 .artextex1.com
+.artexwatch.ai
 .articles.pejera.com
 .articles.ziruqen.com
 .artixfunded.com
@@ -604,6 +606,7 @@
 .j.161886.xyz
 .jaeger-wx.cn
 .jdbd04026.dwallterd2.work
+.jellyfish-download.artex-studios.com
 .jiaheyipinzhou.cn
 .jienn.com
 .jimini.zeabur.app
@@ -890,6 +893,7 @@
 .www.alyticsseo.fit
 .www.artesanias1.vip
 .www.artex-bhdev.is-a.si
+.www.artex-clin.com
 .www.artex-preview.carpetbazar.org
 .www.artex.chat
 .www.artex.lima-os.de
@@ -1005,6 +1009,7 @@
 45.251.240.174:8080/ARTEX-Friend/ARTEX/artex.exe
 45.251.240.174:8080/ARTEX-Friend/ARTEX/skills/shell-handler.md
 45.251.240.174:8080/ARTEX-SPIN/ARTEX/artex.exe
+5.42.127.21:8000/artex-v071-code.diff
 8.219.82.21/yuze-Windows-X64.exe
 api.gamsterb.ink/guard-install-log
 api.gamsterb.ink/guard-launcher-result

@@ -39,3 +39,5 @@ api.db-ip.com,domain,Legitimate IP-geolocation API used for victim lookup - hunt
 190.151.144.183,ipv4,ISP SNMP device with location string ARTEX-ZARATE - keyword collision
 43.160.243.136,ipv4,"Tencent Cloud Windows host whose RDP/NetBIOS name is ARTEX - hostname collision, no ARTEX service"
 34.47.235.179,ipv4,"Web app (Google Cloud) showing a record ID containing 'artex' - keyword in app data, no ARTEX service"
+34.217.228.109,ipv4,AWS-owned dev host (artex.hobbesbeta1.devops.aws.dev) - keyword collision
+37.190.153.70,ipv4,Consumer TV (AirPlay name 'QLED Artex Device') - keyword collision

@@ -1,5 +1,5 @@
 # ARTEX IOC feed - domains (block)
-# data as of 2026-12-18 - 992 entries
+# data as of 2026-12-21 - 996 entries
 # Source attribution and tier meanings: see README.md
 1.aao8.eu.cc
 1211.wyl1.cc.cd
@@ -95,6 +95,7 @@ art.wzyyc.com
 art4x.988866.xyz
 artesanias1.vip
 artex-048.8-160-161-25.sslip.io
+artex-1.com
 artex-103-121-92-101.nip.io
 artex-13-140-250-179.sslip.io
 artex-64-177-59-135.sslip.io
@@ -117,6 +118,7 @@ artex-mirage.harshagv.me
 artex-official-website.pages.dev
 artex-panel.taildb79ba.ts.net
 artex-preview.carpetbazar.org
+artex-qy.bjfxwl.cn
 artex-target.bobdemo.top
 artex-test-panel.duckdns.org
 artex-upstream.cloudnetinfo.com
@@ -137,6 +139,7 @@ artex.148-230-101-27.sslip.io
 artex.149.245.192.109.sslip.io
 artex.16.178.75.42.sslip.io
 artex.162-35-49-250.sslip.io
+artex.163.61.75.14.sslip.io
 artex.168-110-206-41.sslip.io
 artex.168.138.183.178.sslip.io
 artex.169.58.238.15.nip.io
@@ -209,8 +212,8 @@ artex.apps.minivps.cloud
 artex.aqwl.top
 artex.ary.my.id
 artex.astraheberg.fr
-artex.atpsec.io
 artex.audit.evmlib.com
+artex.azkoro.com
 artex.backend.top1frost.pl
 artex.baiyuanyun.cn
 artex.baldrailers.com
@@ -229,6 +232,7 @@ artex.bsqzyy.com
 artex.btx.net.br
 artex.budgetpick.online
 artex.bupang.site
+artex.byllbyll.com
 artex.bymn.cn
 artex.byteloop.tech
 artex.casa.pedrombb.me
@@ -242,6 +246,7 @@ artex.clipfloww.com
 artex.clouddomain.dpdns.org
 artex.connectei.com.br
 artex.cwbackoffice.xyz
+artex.dabuguoni.me
 artex.daelene.top
 artex.daqg.top
 artex.darklens.report
@@ -278,8 +283,6 @@ artex.hvequestrian.com
 artex.ics.de5.net
 artex.iivo.net
 artex.kaikaixinxinhahaha.xyz
-artex.karbz.com
-artex.korevix.net
 artex.krishanharwani.com
 artex.kupaia.com
 artex.labs.ts.ai.shipgl.in
@@ -340,7 +343,6 @@ artex.protonsec.com.br
 artex.proximity.sh
 artex.qms-eu.com
 artex.razure.ink
-artex.redeem-ai.com
 artex.redshield24.com
 artex.retexbh.com
 artex.sale
@@ -380,7 +382,6 @@ artex.topwarden.com
 artex.trendoviz.com
 artex.ts.ro
 artex.tsunami.gt-corp.fr
-artex.tuobaoai.com
 artex.tusker.net.au
 artex.tutua16888.uk
 artex.tututu.win
@@ -427,6 +428,7 @@ artexpublicidad.com.ar
 artexsecurity.ai
 artexshop.com.tr
 artextex1.com
+artexwatch.ai
 articles.pejera.com
 articles.ziruqen.com
 artixfunded.com
@@ -606,6 +608,7 @@ ivorydale.org
 j.161886.xyz
 jaeger-wx.cn
 jdbd04026.dwallterd2.work
+jellyfish-download.artex-studios.com
 jiaheyipinzhou.cn
 jienn.com
 jimini.zeabur.app
@@ -892,6 +895,7 @@ www.aidog.lol
 www.alyticsseo.fit
 www.artesanias1.vip
 www.artex-bhdev.is-a.si
+www.artex-clin.com
 www.artex-preview.carpetbazar.org
 www.artex.chat
 www.artex.lima-os.de

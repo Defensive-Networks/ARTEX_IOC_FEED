@@ -287,3 +287,5 @@ qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,Harper Johns 
 23.153.36.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (Uscloud Inc)
 23.225.199.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (CloudRadium L.L.C)
 186.244.247.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (Uscloud Inc)
+163.61.75.14,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.163.61.75.14.sslip.io
+146.190.98.251,ipv4,block,artex-console,Partner threat intel (derived),Host serving ARTEX task data on port 8899 (partner-listed URL under /artex/data/tasks/)

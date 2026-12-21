@@ -1,4 +1,11 @@
 IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+IpAddress,38.127.244.14,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
+IpAddress,38.147.162.150,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
+IpAddress,38.147.170.214,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,38.147.171.129,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - confidence Medium; also Bottles; kill chain C2; updated 2026-11-28 [Partner threat intel],,,,,True
+IpAddress,38.147.173.157,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+IpAddress,38.207.161.115,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX - Restricted' (VMISS Inc.; Hong Kong) [Internet scan 2026-12-01],,,,,True
+IpAddress,38.207.177.44,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
 IpAddress,38.207.177.227,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,38.207.178.170,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,38.226.195.29,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
@@ -26,6 +33,7 @@ IpAddress,39.107.71.238,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX co
 IpAddress,39.107.106.59,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence High; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,39.107.243.187,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,39.108.48.11,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+IpAddress,39.108.106.149,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (port 80) (Aliyun Computing Co.; LTD; China) [Internet scan 2026-12-21],,,,,True
 IpAddress,39.109.63.48,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,39.109.63.233,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,39.109.101.65,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-11 [Partner threat intel],,,,,True
@@ -139,6 +147,7 @@ IpAddress,43.242.130.97,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,A
 IpAddress,43.242.130.130,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
 IpAddress,43.247.132.175,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [Partner threat intel],,,,,True
 IpAddress,43.248.9.37,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+IpAddress,43.250.54.169,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (RedSwitches; Netherlands) [Internet scan 2026-12-21],,,,,True
 IpAddress,43.251.224.148,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 | realm 'ARTEX' (I LAYER LIMITED; Hong Kong) [Partner threat intel; Internet scan 2026-12-15],,,,,True
 IpAddress,43.251.227.251,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,43.254.164.56,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Private' (VH Global Limited; Hong Kong) [Internet scan 2026-12-01],,,,,True
@@ -180,6 +189,7 @@ IpAddress,45.76.225.196,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ART
 IpAddress,45.77.15.189,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [Partner threat intel],,,,,True
 IpAddress,45.77.24.71,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,45.77.40.17,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,45.77.234.20,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Vultr Holdings; LLC; Australia) [Internet scan 2026-12-21],,,,,True
 IpAddress,45.77.252.168,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,45.78.65.30,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - Server: artex (Cluster Logic Inc; United States) [Internet scan 2026-12-07],,,,,True
 IpAddress,45.79.139.120,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
@@ -187,6 +197,7 @@ IpAddress,45.82.122.32,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,AR
 IpAddress,45.83.85.0,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,45.83.85.66,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - Server: artex header (port 80) (NetCrafters OU; United Kingdom) [Internet scan 2026-12-15],,,,,True
 IpAddress,45.83.85.72,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,45.83.87.236,2027-03-01T00:00:00.0Z,Block,High,ARTEX operator-service,ARTEX operator-service - SMTP banner '220 artex-oast ESMTP' (ARTEX OAST mail catcher) (NetCrafters OU; United Kingdom) [Internet scan 2026-12-21],,,,,True
 IpAddress,45.86.61.228,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
 IpAddress,45.86.68.104,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,45.92.29.83,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
@@ -260,6 +271,7 @@ IpAddress,45.207.231.19,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,A
 IpAddress,45.207.231.22,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,45.221.118.36,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - Server: artex header (port 8443) (Cloudie Limited; Hong Kong) [Internet scan 2026-12-15],,,,,True
 IpAddress,46.4.113.253,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Hetzner Online GmbH; Germany) [Internet scan 2026-12-11],,,,,True
+IpAddress,46.16.34.218,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (ALEXHOST SRL; Russian Federation) [Internet scan 2026-12-21],,,,,True
 IpAddress,46.19.136.212,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Operator Reports'; Server ArtexDash/1.0 Python/3.12.3 (Private Layer INC; Switzerland) [Internet scan 2026-12-01],,,,,True
 IpAddress,46.101.19.179,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,46.183.27.170,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
@@ -322,6 +334,8 @@ IpAddress,47.243.80.118,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX co
 IpAddress,47.243.105.170,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,47.245.105.91,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,47.252.102.108,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [Partner threat intel],,,,,True
+IpAddress,47.253.33.120,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Alibaba Cloud LLC; United States) [Internet scan 2026-12-21],,,,,True
+IpAddress,47.253.45.222,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (port 80) (Alibaba Cloud LLC; United States) [Internet scan 2026-12-21],,,,,True
 IpAddress,47.253.46.171,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - confidence Medium; also Bottles; VShell; kill chain C2; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,47.253.69.182,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-11 [Partner threat intel],,,,,True
 IpAddress,47.253.190.74,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Alibaba Cloud LLC; United States) [Internet scan 2026-12-15],,,,,True
@@ -355,6 +369,7 @@ IpAddress,51.81.92.176,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,AR
 IpAddress,51.81.211.97,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [Partner threat intel],,,,,True
 IpAddress,51.89.40.120,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [Partner threat intel],,,,,True
 IpAddress,51.194.112.15,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom) [Internet scan 2026-12-17],,,,,True
+IpAddress,51.194.112.160,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom) [Internet scan 2026-12-21],,,,,True
 IpAddress,51.195.44.88,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
 IpAddress,52.15.39.66,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,52.74.22.194,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'artex' (Amazon Technologies Inc.; Singapore) [Internet scan 2026-11-20],,,,,True
@@ -450,6 +465,7 @@ IpAddress,64.176.215.94,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX co
 IpAddress,64.177.42.200,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,64.177.59.135,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX private access'; redirect to artex-64-177-59-135.sslip.io (The Constant Company; LLC) [Internet scan 2026-11-30],,,,,True
 IpAddress,64.188.17.213,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-19 [Partner threat intel],,,,,True
+IpAddress,64.204.80.124,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Internet Utilities NA LLC; United States) [Internet scan 2026-12-21],,,,,True
 IpAddress,64.224.17.47,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,64.224.17.63,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence High; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,64.224.17.80,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence High; updated 2026-11-28 [Partner threat intel],,,,,True
@@ -483,19 +499,3 @@ IpAddress,68.164.4.152,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,AR
 IpAddress,68.164.5.89,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Internet Utilities NA; United States) [Internet scan 2026-12-11],,,,,True
 IpAddress,68.164.5.119,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Internet Utilities NA; United States) [Internet scan 2026-12-11],,,,,True
 IpAddress,68.166.169.20,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Used with stolen cloud credentials (FDCservers) [Wiz],,,,,True
-IpAddress,68.183.117.152,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.68.183.117.152.sslip.io [Partner threat intel (derived)],,,,,True
-IpAddress,69.8.140.143,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (ByteVirt LLC; United States) [Internet scan 2026-12-07],,,,,True
-IpAddress,69.12.78.58,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,69.12.91.69,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
-IpAddress,69.48.203.140,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host scopesentry.69-48-203-140.sslip.io [Partner threat intel (derived)],,,,,True
-IpAddress,69.48.229.196,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
-IpAddress,69.48.229.205,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Restricted' (BL Networks; United States) [Internet scan 2026-11-21],,,,,True
-IpAddress,69.80.225.156,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [Partner threat intel],,,,,True
-IpAddress,69.165.65.164,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
-IpAddress,69.235.133.208,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Ningxia West Cloud Data Technolo; China) [Internet scan 2026-11-27],,,,,True
-IpAddress,70.34.247.69,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
-IpAddress,70.39.195.146,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
-IpAddress,70.39.206.183,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
-IpAddress,71.83.165.60,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
-IpAddress,72.11.140.243,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,72.57.131.24,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Used with stolen cloud credentials [Wiz],,,,,True

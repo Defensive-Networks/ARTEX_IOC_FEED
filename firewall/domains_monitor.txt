@@ -1,7 +1,8 @@
 # ARTEX IOC feed - domains (monitor)
-# data as of 2026-12-18 - 199 entries
+# data as of 2026-12-21 - 218 entries
 # Source attribution and tier meanings: see README.md
 art-tis.stark-its.de
+artex-b.magehand.net
 artex-cn.zhangxuemin.work
 artex-crypto.shiplyx.net
 artex-demo.mhtsec.com
@@ -36,9 +37,11 @@ artex.amenofisch.dev
 artex.aokihotaru.gay
 artex.aoyinai.tv
 artex.apps.testsprep.online
+artex.atpsec.io
 artex.aula.nordvela-lab.online
 artex.aurynova.com
 artex.back404.us.ci
+artex.bsnet.pw
 artex.btorn.com
 artex.bug.team
 artex.bygame.online
@@ -53,7 +56,7 @@ artex.coderaai.com
 artex.connet-z.com
 artex.coreshift.dev
 artex.cyberialab.cloud
-artex.dabuguoni.me
+artex.danae.com.pl
 artex.daydream.click
 artex.de5.net
 artex.dev.scinops.ae
@@ -73,16 +76,20 @@ artex.fukoai.xyz
 artex.fulldevlabs.com
 artex.gouge.dpdns.org
 artex.gsn-security.com
+artex.gt-corp.fr
 artex.hash-agent.cn
 artex.hfgjjkrewjk.com
 artex.hongpengai.cloud
 artex.hubzzs.com
+artex.huntr.web.id
 artex.id
 artex.ilustro.co
 artex.intentware.cn
 artex.iozz.cc
 artex.juncus.org.cn
 artex.jymiku.com
+artex.karbz.com
+artex.korevix.net
 artex.kuaikuai.de
 artex.kuluogames.com
 artex.labxiii.org
@@ -98,14 +105,17 @@ artex.llid.net
 artex.llove.cc
 artex.lostmemory.cn
 artex.luminousthicket.com
+artex.mantou.page
 artex.melodywavee.com
 artex.memew-project.store
 artex.minipcsite.dpdns.org
 artex.mirdate.com
 artex.misakamikoto.xyz
 artex.modole.date
+artex.moira-e.com
 artex.mxnook.com
 artex.myddls.com
+artex.name666.com
 artex.namuori.net
 artex.navexor.top
 artex.nblord.com
@@ -125,6 +135,7 @@ artex.powerlaw.club
 artex.pre.suosihulian.com
 artex.pzcmtech.com
 artex.rainsfly.xyz
+artex.redeem-ai.com
 artex.rqdqwe.bond
 artex.sanlilove.org
 artex.sectools.asia
@@ -133,6 +144,7 @@ artex.shiplyx.net
 artex.simular.cloud
 artex.sirclab.com
 artex.sso952.xyz
+artex.starbazi.com
 artex.stt196.eu.cc
 artex.stuhelper.org
 artex.subwandy.com
@@ -145,11 +157,15 @@ artex.tosks.top
 artex.trainerscenter.org
 artex.tribunny.top
 artex.truel1.com
+artex.tuobaoai.com
 artex.umwl.cn
 artex.vico.hk
 artex.vietnoirie.fr
+artex.vmnexa.com
+artex.vwid.am
 artex.wdtngzs.top
 artex.wenjiang.dpdns.org
+artex.whnhost.com
 artex.xiaoku.us.ci
 artex.xingshux.cn
 artex.xixi.best
@@ -163,6 +179,8 @@ artex.yeojs.dev
 artex.yeqiu.cc
 artex.yygkd.com
 artex.zeabur.app
+artex.zeblinx-software.com
+artex.zerploy.co
 artex.zhangxuemin.work
 artex.zhib998.com
 artex.zhlh6.cn
@@ -181,6 +199,7 @@ b4um.xyz
 cue-artex.tail1676bb.ts.net
 dnslog.cn
 ggm.my.id
+ir-artex-a.devbyte.ir
 ks2artex.z321.de
 mail.zhyy10.com
 oast.me

@@ -2647,6 +2647,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--57dedd19-d221-5045-b162-68fb6aa9c382",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX operator-service: 23.27.97.85",
+  "description": "ARTEX operator-service - Squid egress proxy identifying as artex-egress-server (port 3128) (Evoxt (HK); United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '23.27.97.85']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-operator-service"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--494fc367-6561-596b-a005-d4ccd9a7b8c5",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -2992,6 +3015,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--9f4c569c-aeba-5f26-bd2a-62c6247fb9cf",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 23.153.36.62",
+  "description": "ARTEX console - realm 'ARTEX' (Uscloud Inc; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '23.153.36.62']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--bad0dd27-6c25-5340-8e9d-630ff1cac2e7",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -3101,6 +3147,29 @@
    "artex",
    "monitor",
    "proxy"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--900c8c3b-d33f-50f4-a761-212bdd6a870d",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 23.166.220.136",
+  "description": "ARTEX console - X-Artex-Auth header (Intela Net LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '23.166.220.136']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -4027,6 +4096,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--523fda80-58ae-50b3-af34-78b73fd293e8",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 27.124.7.109",
+  "description": "ARTEX console - X-Artex-Auth header (CTG Server Ltd.; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '27.124.7.109']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--ff959b0d-348f-5566-9c0b-4faa6c155310",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -4313,6 +4405,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '31.58.226.99']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--aae0372e-48b4-5c9b-b560-a1e78820e30b",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 31.59.220.46",
+  "description": "ARTEX console - X-Artex-Auth header (Throttle Limited; United Kingdom) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '31.59.220.46']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -4757,6 +4872,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--3c65760a-a806-560d-8f03-de12d99d2b18",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 34.150.87.233",
+  "description": "ARTEX console - X-Artex-Auth header (Google LLC; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '34.150.87.233']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -22220,6 +22358,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--7a7f3db1-5a57-54c5-a22a-43516b5a6d54",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 38.55.254.140",
+  "description": "ARTEX console - X-Artex-Auth header (PEG TECH INC; China) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '38.55.254.140']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--6ab3a732-7772-5189-bd83-d7545c4e9533",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -24169,6 +24330,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--cb656bb7-ffcf-55a8-9c18-cfecae825d1c",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 39.108.106.149",
+  "description": "ARTEX console - X-Artex-Auth header (port 80) (Aliyun Computing Co.; LTD; China) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '39.108.106.149']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -26797,6 +26981,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--733039b2-a523-56fb-b7c0-bcacb0d84282",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 43.250.54.169",
+  "description": "ARTEX console - realm 'ARTEX' (RedSwitches; Netherlands) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '43.250.54.169']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--2ec6337a-6307-5959-a6b6-830f9ec8c9d6",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -27740,6 +27947,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--4246cb38-b0d4-5d6f-8d18-88078cc9522c",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 45.77.234.20",
+  "description": "ARTEX console - X-Artex-Auth header (Vultr Holdings; LLC; Australia) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '45.77.234.20']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--0b23c9d4-9464-5839-9b02-0660969bd901",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -27895,6 +28125,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--730ca670-6c74-5584-9437-aaedef8eedfe",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX operator-service: 45.83.87.236",
+  "description": "ARTEX operator-service - SMTP banner '220 artex-oast ESMTP' (ARTEX OAST mail catcher) (NetCrafters OU; United Kingdom) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '45.83.87.236']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-operator-service"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -29603,6 +29856,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--6df79a78-5c17-57e9-9fcd-9fc7b9f491c5",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 46.16.34.218",
+  "description": "ARTEX console - X-Artex-Auth header (ALEXHOST SRL; Russian Federation) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '46.16.34.218']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--9c1ec691-3b4c-5456-a1e1-cc47ac05b41e",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -31098,6 +31374,52 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--4dbd6a55-f89c-5bf0-8848-4b47a2cb0f81",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 47.253.33.120",
+  "description": "ARTEX console - X-Artex-Auth header (Alibaba Cloud LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '47.253.33.120']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--7e67d067-2788-512b-a00c-b3b019b7f9b4",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 47.253.45.222",
+  "description": "ARTEX console - realm 'ARTEX' (port 80) (Alibaba Cloud LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '47.253.45.222']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--543e1630-3005-5ef9-aca0-88fddc5e4b12",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -31844,6 +32166,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '51.194.112.15']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--f5f75bdc-876e-5efc-959a-a38b10b65686",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 51.194.112.160",
+  "description": "ARTEX console - X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '51.194.112.160']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -34111,6 +34456,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--14edde80-e503-5192-9740-33f8aab64f0c",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 64.204.80.124",
+  "description": "ARTEX console - X-Artex-Auth header (Internet Utilities NA LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '64.204.80.124']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--382bd0df-6e18-5b15-9c12-fdce5b5048d5",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -35307,6 +35675,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--729954a8-7d1a-5283-9ed2-00c165b45d6f",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 74.222.12.19",
+  "description": "ARTEX console - realm 'ARTEX' (port 443) (Perfect International; Inc; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '74.222.12.19']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--a5b4eaf1-7717-5182-b53b-0eb80d531ee3",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -35508,6 +35899,52 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--f01c989c-1d77-580d-a14b-49a111fa982d",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 79.108.216.247",
+  "description": "ARTEX console - realm 'ARTEX' (FPT Smart Cloud Company Limited; Spain) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '79.108.216.247']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--b9f1bbaa-1c76-5b70-b1d0-ed6d4c23e8d7",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX operator-service: 79.109.35.49",
+  "description": "ARTEX operator-service - X-Artex-Proxy header (ARTEX proxy pool) (ZT INFORMATION NETWORK CO.; LIMI; Spain) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '79.109.35.49']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-operator-service"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -36076,6 +36513,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '82.41.66.5']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--32e752c4-dc4b-5cee-8dd2-ca8689b78963",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 82.41.66.31",
+  "description": "ARTEX console - realm 'ARTEX' (port 80) (Company 68259d6cbOFxBWyQ; United Kingdom) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '82.41.66.31']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -38031,6 +38491,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '85.189.59.108']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--df5e304b-3c58-5679-98a8-f1693b1ddf50",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 85.189.67.207",
+  "description": "ARTEX console - X-Artex-Auth header (LucidaCloud Limited; United Kingdom) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '85.189.67.207']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -44300,6 +44783,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--385a74fd-36f3-5e4c-b7c6-1a4d3d1e4ed6",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX operator-service: 93.152.212.244",
+  "description": "ARTEX operator-service - Server: artex-oast-payload/1.0 (ARTEX OAST callback server) (DEDIK SERVICES LIMITED; Korea; Republic of) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '93.152.212.244']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-operator-service"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--bbefaeba-6ed4-5dda-a34d-74ce579eb6f7",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -45214,6 +45720,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--157c3800-7b58-5b51-9e17-2dcb6ed28a3f",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 101.34.204.49",
+  "description": "ARTEX console - X-Artex-Auth header (Tencent Cloud Computing (Beijing); China) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '101.34.204.49']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -46295,6 +46824,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--eaff9593-9a02-5b32-8ab7-b375fc2362c3",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 103.46.184.53",
+  "description": "ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '103.46.184.53']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -48049,6 +48601,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--e0f66be6-9929-57a9-b8c7-90fa0bd725c3",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 103.194.185.20",
+  "description": "ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '103.194.185.20']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--363f7a81-0297-5769-8c6c-dd325bc83279",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -48342,6 +48917,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--75292d47-fdf2-5b86-b76e-a095790a17a8",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 103.236.63.120",
+  "description": "ARTEX console - ARTEX console title () + redirect to an artex.* host (Shenzhen Yunshang Wuyou Network; China) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '103.236.63.120']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -49055,6 +49653,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--2882f568-3528-5a7c-bc00-3afda56b58c9",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 104.233.192.21",
+  "description": "ARTEX console - X-Artex-Auth header (PEG TECH INC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '104.233.192.21']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -50786,6 +51407,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--65b22ea0-8221-5be0-b787-e652a4f80ad8",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 108.61.252.206",
+  "description": "ARTEX console - realm 'ARTEX' (port 80) (The Constant Company; LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '108.61.252.206']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--a161074a-eea9-5ec6-a283-8d8383555a3b",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -51246,6 +51890,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--7fc01368-67dc-585f-850d-eeea88dcb4b3",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 109.121.61.86",
+  "description": "ARTEX console - realm 'ARTEX' (port 80) (Company 6887af7a6maRqIuG; Serbia) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '109.121.61.86']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--eeb65c05-8836-57a6-a078-3978bb5b1f5d",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -51470,6 +52137,98 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--f707e5a5-0f41-5571-bae6-8548047ac412",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 111.68.8.82",
+  "description": "ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '111.68.8.82']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--4f6aa173-e535-5bd8-964f-0237d8755ce1",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 111.68.8.84",
+  "description": "ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '111.68.8.84']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--55177bc0-c383-5921-bb0f-869094694a82",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 111.68.8.85",
+  "description": "ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '111.68.8.85']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--2a33f127-07b8-56f8-958c-8578f9dcc804",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 111.68.8.86",
+  "description": "ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '111.68.8.86']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -53109,6 +53868,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--dc8aa545-f13d-51fa-b04e-62e8a8137e1e",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 117.72.221.124",
+  "description": "ARTEX console - realm 'ARTEX' (port 443) (Beijing Jingdong 360 Degree E-co; China) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '117.72.221.124']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--65a595cd-d707-5be0-8285-27dcb95d3cb5",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -54604,6 +55386,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--f594a3de-5bfe-528f-be8c-cb166866dec3",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 122.51.179.90",
+  "description": "ARTEX console - realm 'ARTEX' (Tencent cloud computing (Beijing); China) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '122.51.179.90']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--8144ada0-70e4-5804-a166-b745becc5d72",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -55679,6 +56484,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--cca2d0ba-464a-5937-a34d-96ef75429243",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 124.222.8.47",
+  "description": "ARTEX console - realm 'ARTEX' (Tencent cloud computing (Beijing); China) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '124.222.8.47']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -58399,6 +59227,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--6d336d28-d471-5a76-a07a-0364d5f1ac00",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 136.85.83.90",
+  "description": "ARTEX console - X-Artex-Auth header (Google LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '136.85.83.90']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--a3454ee1-4821-5a5b-8cca-751648c6c57e",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -58938,6 +59789,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '138.68.47.236']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--f71d8554-cfbd-56a7-be5a-4cdc63b2f738",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 138.226.247.200",
+  "description": "ARTEX console - realm 'ARTEX' (Sollutium-NL SOLLUTIUM EU Sp z.o; Switzerland) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '138.226.247.200']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -60893,6 +61767,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '146.103.50.217']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--8614d5a0-342e-5561-954a-76760a696265",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 146.190.98.251",
+  "description": "ARTEX console - Host serving ARTEX task data on port 8899 (partner-listed URL under /artex/data/tasks/) [Partner threat intel (derived)]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '146.190.98.251']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -65414,6 +66311,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--88c50646-f491-530e-9902-6e549721d7cd",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 154.36.177.11",
+  "description": "ARTEX console - X-Artex-Auth header (NetLab Global; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '154.36.177.11']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--169cf927-bb41-58d6-82d6-9febd6bcb4cd",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -65891,6 +66811,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--9a8f16dd-2d88-59c0-b53c-afb4566fc982",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 154.91.4.38",
+  "description": "ARTEX console - X-Artex-Auth header (Hong Kong Beecloud System Techno; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '154.91.4.38']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -72452,6 +73395,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--05563d32-9b98-537e-ade2-37edfa4013b5",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 156.239.51.213",
+  "description": "ARTEX console - realm 'ARTEX' (AROSSCLOUD INC.; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '156.239.51.213']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--327b7562-d104-541f-9b1d-ce07f98eb9a3",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -72538,6 +73504,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--ed489499-4908-525c-90cb-7b5209bba7f5",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 156.240.51.34",
+  "description": "ARTEX console - Server: artex header (port 80) (Zillion Network Inc.; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '156.240.51.34']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -73418,6 +74407,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--36c81691-7b20-581f-9531-1a981cd390fa",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 159.223.45.216",
+  "description": "ARTEX console - realm 'ARTEX' (DigitalOcean; LLC; Singapore) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '159.223.45.216']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--d73111b3-594c-5aaa-b1f5-de16574229f6",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -74154,6 +75166,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--8019db54-9cb2-505f-885a-20289061add0",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 162.35.97.79",
+  "description": "ARTEX console - realm 'ARTEX' (port 443) (Interserver; Inc; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '162.35.97.79']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--29ccfeb0-1edf-5615-9f0d-4e22f797129f",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -74470,6 +75505,29 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--d2524c36-a5b1-589a-9793-0d62be1b1b29",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 163.61.75.14",
+  "description": "ARTEX console - IP behind partner-listed ARTEX host artex.163.61.75.14.sslip.io [Partner threat intel (derived)]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '163.61.75.14']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -74890,6 +75948,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--8a154cc6-07bd-5796-bfcb-9f6fa599869e",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 166.0.25.5",
+  "description": "ARTEX console - X-Artex-Auth header (Internet Utilities NA LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '166.0.25.5']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--6791e5c4-e7f2-5e54-87c1-d47ac1b6e777",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -74946,6 +76027,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '166.0.25.193']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--32f37d6f-9cc5-51ea-9350-acba4a77015c",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 166.0.26.225",
+  "description": "ARTEX console - X-Artex-Auth header (Internet Utilities NA LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '166.0.26.225']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -78432,6 +79536,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--fbbd4873-55db-5a02-aa35-9df0a66dc932",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 182.16.68.154",
+  "description": "ARTEX console - Server: artex header + ARTEX console title () (Netsec Limited; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '182.16.68.154']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--b937fbcf-9afc-5e72-a5e1-43fe4426fc30",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -78465,6 +79592,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '182.16.68.156']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--e55b2f36-d907-5c74-ac6b-b794ce9cb35f",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 182.16.68.158",
+  "description": "ARTEX console - Server: artex header + ARTEX console title () (port 80) (Netsec Limited; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '182.16.68.158']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -80893,6 +82043,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--3d47d47e-2e28-56f0-aabf-51a74c0394fe",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 185.242.3.24",
+  "description": "ARTEX console - realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (Ghosty Networks LLC; Ukraine) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '185.242.3.24']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--eb2fd0b6-5cad-5585-98df-491bf83250c6",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -81790,6 +82963,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--ae2a2cfb-b9e1-5aae-9363-6fe680c8693b",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 186.244.247.190",
+  "description": "ARTEX console - realm 'ARTEX' (Uscloud Inc; Brazil) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '186.244.247.190']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--b71d2970-1862-55c5-9b8e-520f8a7b18dc",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -82658,6 +83854,52 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--d4e0f3fb-51d1-571d-a757-a634436cd29b",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 191.124.172.41",
+  "description": "ARTEX console - X-Artex-Auth header (FASTMOS CO.; LIMITED; Chile) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '191.124.172.41']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--c17d4a9c-21f2-567a-8390-238d2c649666",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 191.124.172.42",
+  "description": "ARTEX console - X-Artex-Auth header (FASTMOS CO.; LIMITED; Chile) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '191.124.172.42']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -84067,6 +85309,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--ccf5f28d-092a-5f80-840d-557cf620b02d",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 192.253.235.35",
+  "description": "ARTEX console - realm 'ARTEX' (Integen; Inc; Hong Kong) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '192.253.235.35']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--f6ff275b-2a42-5e7d-861c-fd8e31a87e2a",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -84912,6 +86177,29 @@
    "artex",
    "block",
    "artex-c2"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--57c2c613-b7b8-553c-94f3-59f41cac31e0",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 195.177.94.22",
+  "description": "ARTEX console - realm 'ARTEX' (port 80) (Pitline Ltd; France) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '195.177.94.22']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -85930,6 +87218,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--04e4a2d8-5a10-5b36-a121-b772bb18c76f",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 202.61.135.164",
+  "description": "ARTEX console - realm 'ARTEX' (CTG Server Ltd; Japan) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '202.61.135.164']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--b32d1fab-8f13-5fa7-8827-187194027976",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -86850,6 +88161,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--cd3ca93b-890f-5df3-aed2-773212f72bd4",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 204.57.33.105",
+  "description": "ARTEX console - realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (NTT America; Inc.; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '204.57.33.105']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--ca87261e-64d9-5e0c-9cfb-7f08ddb0532c",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -87182,6 +88516,29 @@
    "malicious-activity"
   ],
   "pattern": "[ipv4-addr:value = '204.194.54.78']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--403823b0-b644-5da7-b4af-ba2f899faebf",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 205.172.160.72",
+  "description": "ARTEX console - realm 'ARTEX' (QWEVM LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '205.172.160.72']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -88207,6 +89564,29 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--08ca4e09-86be-57ce-bdd3-7005a61d0bb5",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX console: 207.246.125.147",
+  "description": "ARTEX console - X-Artex-Auth header (Vultr Holdings; LLC; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '207.246.125.147']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--54dff548-7c56-5eb3-b277-28dd48d36467",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -88523,6 +89903,29 @@
    "artex",
    "block",
    "artex-console"
+  ],
+  "valid_until": "2027-03-01T00:00:00.000Z"
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--3773ff2f-31d7-5faa-8ee9-83a7f62d0786",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX operator-service: 209.99.185.9",
+  "description": "ARTEX operator-service - exposed Docker host running ghcr.io/baarai/artex-egress-proxy:0.7.1 (SKN Subnet & Telecom Ltd; United States) [Internet scan 2026-12-21]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[ipv4-addr:value = '209.99.185.9']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-operator-service"
   ],
   "valid_until": "2027-03-01T00:00:00.000Z"
  },
@@ -92343,6 +93746,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--8d6314e5-3ca3-5b93-8c90-9b21da5f19ef",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex-1.com",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex-1.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--2b60eef9-2b8c-5c04-8d96-4474da7394d8",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -92470,6 +93895,28 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--1837f7fc-e67d-5b2a-bfec-99f5c53d3b5a",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex-b.magehand.net",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex-b.magehand.net']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -92925,6 +94372,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artex-preview.carpetbazar.org']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--d0ad9f67-832d-529e-ad04-55b582ed5582",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex-qy.bjfxwl.cn",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex-qy.bjfxwl.cn']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -93497,6 +94966,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artex.162-35-49-250.sslip.io']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--fc6ba0a4-037c-5163-bed5-70ea88c75f53",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.163.61.75.14.sslip.io",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.163.61.75.14.sslip.io']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -95603,19 +97094,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.atpsec.io",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-17 [Partner threat intel]",
+  "name": "ARTEX low-confidence: artex.atpsec.io",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-19 [Partner threat intel]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.atpsec.io']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -95682,6 +97173,28 @@
    "artex",
    "monitor",
    "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--c607f6cf-9154-5513-8cea-a4d282d4d1ef",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.azkoro.com",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.azkoro.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
   ]
  },
  {
@@ -96017,6 +97530,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--0e6b5cae-e992-5c0e-adfa-ec6270c02b4a",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.bsnet.pw",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.bsnet.pw']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--1c5a7482-1c68-5fea-a964-9a8c9da6980b",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -96166,6 +97701,28 @@
    "artex",
    "monitor",
    "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--f85318a4-d4ee-5802-a188-f19bbd425e9e",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artex.byllbyll.com",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.byllbyll.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
   ]
  },
  {
@@ -96703,19 +98260,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX low-confidence: artex.dabuguoni.me",
-  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel]",
+  "name": "ARTEX infrastructure: artex.dabuguoni.me",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
   "indicator_types": [
-   "anomalous-activity"
+   "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artex.dabuguoni.me']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 30,
+  "confidence": 80,
   "labels": [
    "artex",
-   "monitor",
-   "artex-low-confidence"
+   "block",
+   "artex-infrastructure"
   ]
  },
  {
@@ -96738,6 +98295,28 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--4307426e-9d0f-5346-a50a-5cf439d524a9",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.danae.com.pl",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.danae.com.pl']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -97689,6 +99268,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--f5331cb0-76e3-519e-a1a2-fca7ca6e59af",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.gt-corp.fr",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.gt-corp.fr']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--dfbe96ec-12e6-59d3-b9d3-08a0b00ed593",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -97931,6 +99532,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--a23d3a93-bb0e-5ed3-8f09-a647678035e4",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.huntr.web.id",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.huntr.web.id']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--ca94b1a0-4fff-540a-8e16-092a8b70717a",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -98155,19 +99778,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.karbz.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-17 [Partner threat intel]",
+  "name": "ARTEX low-confidence: artex.karbz.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-19 [Partner threat intel]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.karbz.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98177,19 +99800,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.korevix.net",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-17 [Partner threat intel]",
+  "name": "ARTEX low-confidence: artex.korevix.net",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-19 [Partner threat intel]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.korevix.net']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -98987,6 +100610,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--fd366595-cb33-5ace-a81a-36276a5bb0d5",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.mantou.page",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.mantou.page']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--8212eaf7-f0a3-510d-9f90-3cf1fb01a4b1",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -99317,6 +100962,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--e2ea47e9-cebb-5b4e-b028-5c5855c037bb",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.moira-e.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.moira-e.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--6fa988ef-572e-59a9-b49a-30fa25356782",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -99444,6 +101111,28 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--a4572d1d-dd25-5117-bf77-9fa2e320924a",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.name666.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.name666.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -100443,19 +102132,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.redeem-ai.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "name": "ARTEX low-confidence: artex.redeem-ai.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.redeem-ai.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -101072,6 +102761,28 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--d1d0e888-efe6-5e82-88fb-a2bd0c785b2f",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.starbazi.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.starbazi.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -101763,19 +103474,19 @@
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
   "modified": "2026-12-01T00:00:00.000Z",
-  "name": "ARTEX infrastructure: artex.tuobaoai.com",
-  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "name": "ARTEX low-confidence: artex.tuobaoai.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-19 [Partner threat intel]",
   "indicator_types": [
-   "malicious-activity"
+   "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.tuobaoai.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
-  "confidence": 80,
+  "confidence": 30,
   "labels": [
    "artex",
-   "block",
-   "artex-infrastructure"
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -102111,6 +103822,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--fd3c3539-f796-5cfd-9912-67a972048de4",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.vmnexa.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.vmnexa.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--6e045eb3-d2d6-5e00-b93e-e9688eb54867",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -102150,6 +103883,28 @@
    "artex",
    "block",
    "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--627207cf-a34f-5155-8e2f-58fd8e98a6b5",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.vwid.am",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.vwid.am']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
   ]
  },
  {
@@ -102297,6 +104052,28 @@
    "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.wenjiang.dpdns.org']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--2f4555a7-5e41-54c8-b6f2-fc0709325b9c",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.whnhost.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.whnhost.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 30,
@@ -102825,6 +104602,50 @@
    "anomalous-activity"
   ],
   "pattern": "[domain-name:value = 'artex.zeabur.app']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--31824a2f-2beb-50c8-a0f7-c2964f543392",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.zeblinx-software.com",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.zeblinx-software.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--51f4a81a-3794-5baa-9314-8134e186afae",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: artex.zerploy.co",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'artex.zerploy.co']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 30,
@@ -103463,6 +105284,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'artextex1.com']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--34155a8d-08e4-5b57-8720-4da3f5457ebc",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: artexwatch.ai",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'artexwatch.ai']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -107699,6 +109542,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--0cf7caf7-cd31-5ac3-8a76-ef83de54cdcd",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX payload-url: http://5.42.127.21:8000/artex-v071-code.diff",
+  "description": "ARTEX payload-url - confidence n/a; updated 2026-12-19 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[url:value = 'http://5.42.127.21:8000/artex-v071-code.diff']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-payload-url"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--10e37d88-8672-50e5-a490-7f5ac5bdb087",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -108051,6 +109916,28 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
+  "id": "indicator--0917bb02-328f-5d7e-a9cc-ce464bfba1a2",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX low-confidence: ir-artex-a.devbyte.ir",
+  "description": "ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel]",
+  "indicator_types": [
+   "anomalous-activity"
+  ],
+  "pattern": "[domain-name:value = 'ir-artex-a.devbyte.ir']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 30,
+  "labels": [
+   "artex",
+   "monitor",
+   "artex-low-confidence"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
   "id": "indicator--fc71fb36-f3db-5ec5-a4d7-0062b8947f68",
   "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
   "created": "2026-12-01T00:00:00.000Z",
@@ -108171,6 +110058,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'jdbd04026.dwallterd2.work']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--2c035db2-abb9-52be-b14d-fb4f6977bcf3",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: jellyfish-download.artex-studios.com",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'jellyfish-download.artex-studios.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,
@@ -114749,6 +116658,28 @@
    "malicious-activity"
   ],
   "pattern": "[domain-name:value = 'www.artex-bhdev.is-a.si']",
+  "pattern_type": "stix",
+  "valid_from": "2026-12-01T00:00:00.000Z",
+  "confidence": 80,
+  "labels": [
+   "artex",
+   "block",
+   "artex-infrastructure"
+  ]
+ },
+ {
+  "type": "indicator",
+  "spec_version": "2.1",
+  "id": "indicator--03fdd90c-f7d3-5189-8d72-a006cb12ce23",
+  "created_by_ref": "identity--191515a4-6af4-5da5-ac0f-63ca6211d6b0",
+  "created": "2026-12-01T00:00:00.000Z",
+  "modified": "2026-12-01T00:00:00.000Z",
+  "name": "ARTEX infrastructure: www.artex-clin.com",
+  "description": "ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel]",
+  "indicator_types": [
+   "malicious-activity"
+  ],
+  "pattern": "[domain-name:value = 'www.artex-clin.com']",
   "pattern_type": "stix",
   "valid_from": "2026-12-01T00:00:00.000Z",
   "confidence": 80,

@@ -15,7 +15,7 @@ asn,as_name,block,monitor,compromised
 963,N963-AS-AP - N963 PTE. LTD.,12,1,0
 20473,"AS-VULTR - The Constant Company, LLC",9,0,0
 399629,BLNWX - BL Networks,9,0,0
-8796,,7,0,0
+8796,,8,0,0
 979,NETLAB-SDN - NetLab Global,7,1,0
 24940,HETZNER-AS Hetzner Online GmbH,6,0,1
 55990,HWCSNET - Huawei Cloud Service data center,6,0,1
@@ -47,7 +47,7 @@ asn,as_name,block,monitor,compromised
 201988,VPSPay-ASN VPSPay Networks LTD,3,0,0
 402169,USCLOUD INC - Uscloud Inc,3,0,0
 7040,,3,0,0
-40065,CNSERVERS - CNSERVERS LLC,2,0,500
+40065,CNSERVERS - CNSERVERS LLC,2,0,501
 55933,,2,0,1
 133199,,2,0,0
 133380,,2,0,0
@@ -61,6 +61,7 @@ asn,as_name,block,monitor,compromised
 19318,,2,0,0
 197170,,2,0,0
 203662,,2,0,0
+214961,,2,0,0
 215730,,2,0,0
 22552,,2,0,0
 26832,RICAWEBSERVICES - Rica Web Services,2,0,0
@@ -109,7 +110,6 @@ asn,as_name,block,monitor,compromised
 213954,,1,0,0
 214036,,1,0,0
 214432,,1,0,0
-214961,,1,0,0
 215439,PLAY2GO-NET PLAY2GO INTERNATIONAL LIMITED,1,0,0
 215659,MOEMOEKYUN Aokigahara SRL,1,0,0
 217987,XYBERWAVE XYBER WAVE TRADE MARKETING - FZCO,1,0,0

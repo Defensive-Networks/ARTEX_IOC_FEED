@@ -116,6 +116,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 23.27.0.174,ipv4,block,artex-infrastructure,,2026-11-17,23.27.0.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-17
 23.27.0.181,ipv4,block,artex-infrastructure,,2026-11-26,23.27.0.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 23.27.0.249,ipv4,block,artex-infrastructure,,2026-11-25,23.27.0.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+23.27.97.85,ipv4,block,artex-operator-service,,2026-12-21,23.27.97.0/24,,,,Internet scan 2026-12-21,Squid egress proxy identifying as artex-egress-server (port 3128) (Evoxt (HK); United States)
 23.27.201.85,ipv4,block,artex-infrastructure,,2026-11-26,23.27.201.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 23.80.83.194,ipv4,block,artex-infrastructure,,2026-11-24,23.80.83.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 23.83.44.22,ipv4,block,artex-console,,2026-12-15,23.83.44.0/24,,,,Internet scan 2026-12-15,"X-Artex-Auth header (LeaseWeb USA, Inc. Los Angeles; United States)"
@@ -131,11 +132,13 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 23.148.212.154,ipv4,block,artex-infrastructure,,2026-11-25,23.148.212.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 23.153.36.0/24,cidr,block_ranges,artex-console-range,,,,,,,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (Uscloud Inc)
 23.153.36.24,ipv4,block,artex-console,,2026-12-15,23.153.36.0/24,,,,Internet scan 2026-12-15,realm 'ARTEX' (Uscloud Inc; United States)
+23.153.36.62,ipv4,block,artex-console,,2026-12-21,23.153.36.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (Uscloud Inc; United States)
 23.153.36.65,ipv4,block,artex-console,,2026-12-15,23.153.36.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (Uscloud Inc; United States)
 23.153.36.168,ipv4,block,artex-console,,2026-12-11,23.153.36.0/24,,,,Internet scan 2026-12-11,realm 'ARTEX' (Uscloud Inc; United States)
 23.153.36.169,ipv4,block,artex-console,,2026-12-15,23.153.36.0/24,,,,Internet scan 2026-12-15,realm 'ARTEX' (port 443) (Uscloud Inc; United States)
 23.153.36.188,ipv4,block,artex-console,,2026-12-16,23.153.36.0/24,,,,Internet scan 2026-12-16,realm 'ARTEX' (port 8790) (Uscloud Inc; United States)
 23.158.220.98,ipv4,monitor,proxy,,,23.158.220.0/24,23.158.220.0/24,7361,DATAZONE - DataZone Networks LLC,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
+23.166.220.136,ipv4,block,artex-console,,2026-12-21,23.166.220.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Intela Net LLC; United States)
 23.224.79.106,ipv4,block,artex-infrastructure,,2026-11-25,23.224.79.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 23.224.79.107,ipv4,block,artex-infrastructure,,2026-11-25,23.224.79.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 23.224.79.108,ipv4,block,artex-infrastructure,,2026-11-24,23.224.79.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
@@ -396,6 +399,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 23.225.230.251,ipv4,compromised,victim-compromised-registry,5000,2026-12-01,23.225.230.0/24,23.224.0.0/15,40065,CNSERVERS - CNSERVERS LLC,Internet scan 2026-12-01,open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States)
 23.225.230.252,ipv4,compromised,victim-compromised-registry,5000,2026-12-01,23.225.230.0/24,23.224.0.0/15,40065,CNSERVERS - CNSERVERS LLC,Internet scan 2026-12-01,open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States)
 23.225.230.253,ipv4,compromised,victim-compromised-registry,5000,2026-12-01,23.225.230.0/24,23.224.0.0/15,40065,CNSERVERS - CNSERVERS LLC,Internet scan 2026-12-01,open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States)
+23.225.230.254,ipv4,compromised,victim-compromised-registry,5000,2026-12-21,23.225.230.0/24,23.224.0.0/15,40065,CNSERVERS - CNSERVERS LLC,Internet scan 2026-12-21,open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-probe-* (CloudRadium L.L.C; United States)
 23.225.236.2,ipv4,compromised,victim-compromised-registry,5000,2026-12-01,23.225.236.0/24,23.224.0.0/15,40065,CNSERVERS - CNSERVERS LLC,Internet scan 2026-12-01,open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States)
 23.225.236.3,ipv4,compromised,victim-compromised-registry,5000,2026-12-01,23.225.236.0/24,23.224.0.0/15,40065,CNSERVERS - CNSERVERS LLC,Internet scan 2026-12-01,open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States)
 23.225.236.4,ipv4,compromised,victim-compromised-registry,5000,2026-12-01,23.225.236.0/24,23.224.0.0/15,40065,CNSERVERS - CNSERVERS LLC,Internet scan 2026-12-01,open Docker registry (same catalog on every IP) with ARTEX-pushed images: artex-exploit-i137302 artex-i127739 artex-i135597-escape artex-rce backdoor backdoor-persist (CloudRadium L.L.C; United States)
@@ -671,6 +675,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 27.50.63.70,ipv4,block,artex-infrastructure,,2026-12-01,27.50.63.0/24,,,,Partner threat intel,confidence High; updated 2026-12-01
 27.50.63.82,ipv4,block,artex-infrastructure,,2026-12-01,27.50.63.0/24,,,,Partner threat intel,confidence High; updated 2026-12-01
 27.102.132.69,ipv4,block,artex-console,,2026-12-18,27.102.132.0/24,,,,Internet scan 2026-12-18,"X-Artex-Auth header + ARTEX console title (自主渗透测试控制台) (DAOU TECHNOLOGY; Korea, Republic of)"
+27.124.7.109,ipv4,block,artex-console,,2026-12-21,27.124.7.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (CTG Server Ltd.; Hong Kong)
 27.124.19.117,ipv4,block,artex-infrastructure,,2026-12-01,27.124.19.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 27.124.19.118,ipv4,block,artex-infrastructure,,2026-11-23,27.124.19.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 27.124.19.123,ipv4,block,artex-infrastructure,,2026-12-01,27.124.19.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
@@ -684,6 +689,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 31.57.65.16,ipv4,block,artex-infrastructure,,2026-12-01,31.57.65.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 31.58.216.211,ipv4,block,artex-infrastructure,,2026-12-01,31.58.216.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 31.58.226.99,ipv4,block,artex-console,,2026-12-15,31.58.226.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (CGI GLOBAL LIMITED; Brazil)
+31.59.220.46,ipv4,block,artex-console,,2026-12-21,31.59.220.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Throttle Limited; United Kingdom)
 31.70.151.166,ipv4,block,artex-console,80,2026-12-07,31.70.151.0/24,,,,Internet scan 2026-12-07,realm 'ARTEX' (IONOS SE; United Kingdom)
 31.76.10.80,ipv4,block,artex-console,,,31.76.10.0/24,,,,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.31-76-10-80.sslip.io
 31.76.87.155,ipv4,block,artex-infrastructure,,2026-11-24,31.76.87.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
@@ -703,6 +709,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 34.97.163.9,ipv4,block,artex-console,,2026-12-11,34.97.163.0/24,,,,Internet scan 2026-12-11,X-Artex-Auth header (Google LLC; Japan)
 34.128.122.8,ipv4,block,artex-infrastructure,,2026-11-24,34.128.122.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 34.150.25.92,ipv4,block,artex-infrastructure,,2026-12-01,34.150.25.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
+34.150.87.233,ipv4,block,artex-console,,2026-12-21,34.150.87.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Google LLC; Hong Kong)
 34.160.200.132,ipv4,block,artex-infrastructure,,2026-11-26,34.160.200.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 34.171.40.53,ipv4,block,artex-infrastructure,,2026-12-01,34.171.40.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 35.198.236.64,ipv4,block,artex-infrastructure,,2026-11-25,35.198.236.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
@@ -1464,6 +1471,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 38.55.252.64,ipv4,block,artex-infrastructure,,2026-11-25,38.55.252.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 38.55.252.108,ipv4,block,artex-infrastructure,,2026-11-26,38.55.252.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 38.55.252.181,ipv4,block,artex-infrastructure,,2026-11-25,38.55.252.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+38.55.254.140,ipv4,block,artex-console,,2026-12-21,38.55.254.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (PEG TECH INC; China)
 38.58.58.247,ipv4,block,artex-infrastructure,,2026-11-25,38.58.58.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 38.60.157.55,ipv4,block,artex-infrastructure,,2026-11-24,38.60.157.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 38.60.157.200,ipv4,block,artex-console,80,2026-12-07,38.60.157.0/24,,,,Internet scan 2026-12-07,realm 'ARTEX' (Kaopu Cloud HK Limited; Thailand)
@@ -1549,6 +1557,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 39.107.106.59,ipv4,block,artex-infrastructure,,2026-11-26,39.107.106.0/24,,,,Partner threat intel,confidence High; updated 2026-11-26
 39.107.243.187,ipv4,block,artex-infrastructure,,2026-11-26,39.107.243.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 39.108.48.11,ipv4,block,artex-infrastructure,,2026-11-25,39.108.48.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+39.108.106.149,ipv4,block,artex-console,,2026-12-21,39.108.106.0/24,,,,Internet scan 2026-12-21,"X-Artex-Auth header (port 80) (Aliyun Computing Co., LTD; China)"
 39.109.63.48,ipv4,block,artex-infrastructure,,2026-11-26,39.109.63.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 39.109.63.233,ipv4,block,artex-infrastructure,,2026-11-25,39.109.63.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 39.109.101.65,ipv4,block,artex-infrastructure,,2026-11-11,39.109.101.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-11
@@ -1664,6 +1673,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 43.242.130.130,ipv4,block,artex-infrastructure,,2026-12-01,43.242.130.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 43.247.132.175,ipv4,block,artex-infrastructure,,2026-11-29,43.247.132.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 43.248.9.37,ipv4,block,artex-infrastructure,,2026-11-25,43.248.9.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+43.250.54.169,ipv4,block,artex-console,,2026-12-21,43.250.54.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (RedSwitches; Netherlands)
 43.251.224.148,ipv4,block,artex-infrastructure,,2026-12-15,43.251.224.0/24,,,,Partner threat intel; Internet scan 2026-12-15,confidence Medium; updated 2026-11-24 | realm 'ARTEX' (I LAYER LIMITED; Hong Kong)
 43.251.227.251,ipv4,block,artex-infrastructure,,2026-11-26,43.251.227.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 43.254.164.56,ipv4,block,artex-console,8787,2026-12-01,43.254.164.0/24,43.254.164.0/24,42960,VH-GLOBAL - VH Global Limited,Internet scan 2026-12-01,"realm ""ARTEX Private"" (VH Global Limited; Hong Kong)"
@@ -1705,6 +1715,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 45.77.15.189,ipv4,block,artex-infrastructure,,2026-11-28,45.77.15.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 45.77.24.71,ipv4,block,artex-infrastructure,,2026-11-26,45.77.24.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 45.77.40.17,ipv4,block,artex-infrastructure,,2026-11-26,45.77.40.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
+45.77.234.20,ipv4,block,artex-console,,2026-12-21,45.77.234.0/24,,,,Internet scan 2026-12-21,"X-Artex-Auth header (Vultr Holdings, LLC; Australia)"
 45.77.252.168,ipv4,block,artex-infrastructure,,2026-11-25,45.77.252.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 45.78.65.30,ipv4,block,artex-console,8790,2026-12-07,45.78.65.0/24,,,,Internet scan 2026-12-07,Server: artex (Cluster Logic Inc; United States)
 45.79.139.120,ipv4,block,artex-infrastructure,,2026-11-24,45.79.139.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
@@ -1712,6 +1723,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 45.83.85.0,ipv4,block,artex-infrastructure,,2026-11-25,45.83.85.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 45.83.85.66,ipv4,block,artex-console,,2026-12-15,45.83.85.0/24,,,,Internet scan 2026-12-15,Server: artex header (port 80) (NetCrafters OU; United Kingdom)
 45.83.85.72,ipv4,block,artex-infrastructure,,2026-11-26,45.83.85.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
+45.83.87.236,ipv4,block,artex-operator-service,,2026-12-21,45.83.87.0/24,,,,Internet scan 2026-12-21,SMTP banner '220 artex-oast ESMTP' (ARTEX OAST mail catcher) (NetCrafters OU; United Kingdom)
 45.86.61.228,ipv4,block,artex-infrastructure,,2026-12-01,45.86.61.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 45.86.68.104,ipv4,block,artex-infrastructure,,2026-11-25,45.86.68.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 45.92.29.83,ipv4,block,artex-infrastructure,,2026-11-26,45.92.29.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
@@ -1786,6 +1798,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 45.207.231.22,ipv4,block,artex-infrastructure,,2026-11-24,45.207.231.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 45.221.118.36,ipv4,block,artex-console,,2026-12-15,45.221.118.0/24,,,,Internet scan 2026-12-15,Server: artex header (port 8443) (Cloudie Limited; Hong Kong)
 46.4.113.253,ipv4,block,artex-console,,2026-12-11,46.4.113.0/24,,,,Internet scan 2026-12-11,realm 'ARTEX' (Hetzner Online GmbH; Germany)
+46.16.34.218,ipv4,block,artex-console,,2026-12-21,46.16.34.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (ALEXHOST SRL; Russian Federation)
 46.19.136.212,ipv4,block,artex-console,443,2026-12-01,46.19.136.0/24,46.19.136.0/21,51852,PLI-AS Private Layer INC,Internet scan 2026-12-01,"realm ""ARTEX Operator Reports""; Server ArtexDash/1.0 Python/3.12.3 (Private Layer INC; Switzerland)"
 46.101.19.179,ipv4,block,artex-infrastructure,,2026-11-24,46.101.19.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 46.149.192.216,ipv4,compromised,victim-compromised-registry,5000,2026-11-19,46.149.192.0/24,46.149.192.0/24,59371,DNC-AS - Dimension Network Communication Limited,Internet scan 2026-11-19,open registry with ARTEX-pushed images: artex-i7432-probe ptx-i101465-probe (Large Bright Investments Limited; Hong Kong)
@@ -1856,6 +1869,8 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 47.243.105.170,ipv4,block,artex-infrastructure,,2026-11-25,47.243.105.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 47.245.105.91,ipv4,block,artex-infrastructure,,2026-11-25,47.245.105.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 47.252.102.108,ipv4,block,artex-infrastructure,,2026-11-28,47.252.102.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
+47.253.33.120,ipv4,block,artex-console,,2026-12-21,47.253.33.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Alibaba Cloud LLC; United States)
+47.253.45.222,ipv4,block,artex-console,,2026-12-21,47.253.45.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (port 80) (Alibaba Cloud LLC; United States)
 47.253.46.171,ipv4,block,artex-c2,,2026-11-26,47.253.46.0/24,,,,Partner threat intel,"confidence Medium; also Bottles, VShell; kill chain C2; updated 2026-11-26"
 47.253.69.182,ipv4,block,artex-infrastructure,,2026-11-11,47.253.69.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-11
 47.253.190.74,ipv4,block,artex-console,,2026-12-15,47.253.190.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (Alibaba Cloud LLC; United States)
@@ -1889,6 +1904,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 51.81.211.97,ipv4,block,artex-infrastructure,,2026-11-23,51.81.211.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 51.89.40.120,ipv4,block,artex-infrastructure,,2026-11-28,51.89.40.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 51.194.112.15,ipv4,block,artex-console,,2026-12-17,51.194.112.0/24,,,,Internet scan 2026-12-17,X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom)
+51.194.112.160,ipv4,block,artex-console,,2026-12-21,51.194.112.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Company 655e5fc8eNNWHV3A; United Kingdom)
 51.195.44.88,ipv4,block,artex-infrastructure,,2026-12-01,51.195.44.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 52.15.39.66,ipv4,block,artex-infrastructure,,2026-11-25,52.15.39.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 52.74.22.194,ipv4,block,artex-console,80,2026-11-20,52.74.22.0/24,52.74.0.0/16,16509,"AMAZON-02 - Amazon.com, Inc.",Internet scan 2026-11-20,"realm ""artex"" (Amazon Technologies Inc.; Singapore)"
@@ -1987,6 +2003,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 64.177.42.200,ipv4,block,artex-infrastructure,,2026-11-24,64.177.42.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 64.177.59.135,ipv4,block,artex-console,"443,80",2026-11-30,64.177.59.0/24,64.177.48.0/20,20473,"AS-VULTR - The Constant Company, LLC",Internet scan 2026-11-30,"realm ""ARTEX private access""; redirect to artex-64-177-59-135.sslip.io (The Constant Company, LLC)"
 64.188.17.213,ipv4,block,artex-infrastructure,,2026-11-19,64.188.17.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-19
+64.204.80.124,ipv4,block,artex-console,,2026-12-21,64.204.80.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Internet Utilities NA LLC; United States)
 64.224.17.47,ipv4,block,artex-infrastructure,,2026-11-26,64.224.17.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 64.224.17.63,ipv4,block,artex-infrastructure,,2026-11-26,64.224.17.0/24,,,,Partner threat intel,confidence High; updated 2026-11-26
 64.224.17.80,ipv4,block,artex-infrastructure,,2026-11-28,64.224.17.0/24,,,,Partner threat intel,confidence High; updated 2026-11-28
@@ -2041,6 +2058,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 72.249.202.185,ipv4,block,artex-infrastructure,,2026-11-24,72.249.202.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 74.1.207.17,ipv4,block,artex-infrastructure,,2026-12-01,74.1.207.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 74.81.48.172,ipv4,block,artex-console,18788,2026-12-01,74.81.48.0/24,74.81.48.0/24,22439,"PERFECT-INTERNATIONAL - Perfect International, Inc",Internet scan 2026-12-01,"realm ""ARTEX"" (Perfect International, Inc)"
+74.222.12.19,ipv4,block,artex-console,,2026-12-21,74.222.12.0/24,,,,Internet scan 2026-12-21,"realm 'ARTEX' (port 443) (Perfect International, Inc; United States)"
 75.152.225.39,ipv4,compromised,victim-compromised-service,161,2026-12-15,75.152.225.0/24,,,,Internet scan 2026-12-15,SNMP sysLocation overwritten with ARTEX marker 'artex-scopecheck' (TELUS Communications Inc.; Canada)
 76.13.169.197,ipv4,block,attacker-vps,,,76.13.169.0/24,76.13.169.0/24,47583,AS-HOSTINGER Hostinger Operations UAB,Wiz,Stolen credentials + wide probing/spraying (Hostinger)
 77.42.15.133,ipv4,block,artex-console,443,2026-11-28,77.42.15.0/24,77.42.0.0/17,24940,HETZNER-AS Hetzner Online GmbH,Internet scan 2026-11-28,"realm ""ARTEX"" (Hetzner Online GmbH)"
@@ -2051,6 +2069,8 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 78.111.102.115,ipv4,block,artex-console,,,78.111.102.0/24,,,,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.78.111.102.115.sslip.io
 78.157.214.70,ipv4,block,artex-console,,2026-12-11,78.157.214.0/24,,,,Internet scan 2026-12-11,X-Artex-Token header (NGU003; United Kingdom)
 78.232.58.49,ipv4,block,artex-infrastructure,,2026-11-25,78.232.58.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+79.108.216.247,ipv4,block,artex-console,,2026-12-21,79.108.216.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (FPT Smart Cloud Company Limited; Spain)
+79.109.35.49,ipv4,block,artex-operator-service,,2026-12-21,79.109.35.0/24,,,,Internet scan 2026-12-21,"X-Artex-Proxy header (ARTEX proxy pool) (ZT INFORMATION NETWORK CO., LIMI; Spain)"
 79.143.186.94,ipv4,block,artex-infrastructure,,2026-11-26,79.143.186.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 80.78.24.102,ipv4,block,artex-console,8787,2026-12-07,80.78.24.0/24,,,,Internet scan 2026-12-07,realm 'ARTEX' (Materialism s.r.l.; Sweden)
 80.90.189.238,ipv4,block,artex-console,80,2026-11-28,80.90.189.0/24,80.90.189.0/24,9123,"TimeWeb-AS JSC ""TIMEWEB""",Internet scan 2026-11-28,redirect to artex-ex.axiomica.io (lease for Timeweb; Russian Federation)
@@ -2076,6 +2096,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 82.29.131.60,ipv4,block,attacker-vps,,,82.29.131.0/24,82.29.131.0/24,142036,,Wiz,Stolen credentials + wide probing/spraying (Hosteons)
 82.40.56.97,ipv4,block,artex-infrastructure,,2026-12-01,82.40.56.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 82.41.66.5,ipv4,block,artex-console,,2026-12-18,82.41.66.0/24,,,,Internet scan 2026-12-18,realm 'ARTEX' (port 80) (Company 68259d6cbOFxBWyQ; United Kingdom)
+82.41.66.31,ipv4,block,artex-console,,2026-12-21,82.41.66.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (port 80) (Company 68259d6cbOFxBWyQ; United Kingdom)
 82.41.66.110,ipv4,block,artex-console,,2026-12-18,82.41.66.0/24,,,,Internet scan 2026-12-18,realm 'ARTEX' (port 80) (Company 68259d6cbOFxBWyQ; United Kingdom)
 82.41.66.150,ipv4,block,artex-console,,2026-12-18,82.41.66.0/24,,,,Internet scan 2026-12-18,realm 'ARTEX' (port 80) (Company 68259d6cbOFxBWyQ; United Kingdom)
 82.47.0.117,ipv4,block,artex-infrastructure,,2026-11-29,82.47.0.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
@@ -2162,6 +2183,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 85.189.41.53,ipv4,monitor,artex-console,80,2026-12-01,85.189.41.0/24,85.189.41.0/24,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,Internet scan 2026-12-01,"realm ""ARTEX Admin"" (broadband/residential address - monitor only) (LucidaCloud Limited; United Kingdom)"
 85.189.41.175,ipv4,block,artex-infrastructure,,2026-11-26,85.189.41.0/24,85.189.41.0/24,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,Partner threat intel,confidence Medium; updated 2026-11-26
 85.189.59.108,ipv4,block,artex-console,"8787,80,443",2026-12-01,85.189.59.0/24,85.189.59.0/24,139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,Internet scan 2026-12-01,"realm ""ARTEX""; X-Cline-Instance: yecao-artex (LucidaCloud Limited; United Kingdom)"
+85.189.67.207,ipv4,block,artex-console,,2026-12-21,85.189.67.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (LucidaCloud Limited; United Kingdom)
 85.189.122.112,ipv4,block,artex-infrastructure,,2026-11-27,85.189.122.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-27
 85.193.69.250,ipv4,block,attacker-vps,,,85.193.69.0/24,85.193.69.0/24,55286,,Wiz,Used with stolen cloud credentials (B2 Net Solutions)
 85.206.141.151,ipv4,compromised,victim-compromised-registry,5000,2026-12-11,85.206.141.0/24,,,,Internet scan 2026-12-11,"company Docker registry contains ARTEX write-probe image artex-probe (Telia Lietuva, AB; Lithuania)"
@@ -2435,6 +2457,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 92.255.57.253,ipv4,block,artex-infrastructure,,2026-11-23,92.255.57.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 92.255.57.254,ipv4,block,artex-infrastructure,,2026-11-23,92.255.57.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 93.127.160.246,ipv4,block,artex-operator-service,,2026-12-11,93.127.160.0/24,,,,Internet scan 2026-12-11,SMTP banner 'artex-mx' (operator mail server) (Virtarix (FZC); Germany)
+93.152.212.244,ipv4,block,artex-operator-service,,2026-12-21,93.152.212.0/24,,,,Internet scan 2026-12-21,"Server: artex-oast-payload/1.0 (ARTEX OAST callback server) (DEDIK SERVICES LIMITED; Korea, Republic of)"
 93.152.214.96,ipv4,block,artex-infrastructure,,2026-11-24,93.152.214.0/24,93.152.214.0/24,135392,,Partner threat intel,confidence Medium; updated 2026-11-24
 93.152.214.134,ipv4,block,artex-infrastructure,,2026-11-24,93.152.214.0/24,93.152.214.0/24,135392,,Partner threat intel,confidence Medium; updated 2026-11-24
 93.152.214.168,ipv4,block,artex-console,443,2026-11-26,93.152.214.0/24,93.152.214.0/24,135392,,Internet scan 2026-11-26,"realm ""ARTEX Admin"" (MillenialHost Limited; United States)"
@@ -2475,6 +2498,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 101.33.233.9,ipv4,block,artex-infrastructure,,2026-11-29,101.33.233.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 101.33.244.27,ipv4,block,artex-infrastructure,,2026-11-26,101.33.244.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 101.34.61.25,ipv4,block,artex-infrastructure,,2026-11-24,101.34.61.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
+101.34.204.49,ipv4,block,artex-console,,2026-12-21,101.34.204.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Tencent Cloud Computing (Beijing); China)
 101.34.205.108,ipv4,block,artex-console,443,2026-11-20,101.34.205.0/24,101.34.192.0/18,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,Internet scan 2026-11-20,"realm ""artex"" (Tencent Cloud Computing (Beijing))"
 101.34.219.251,ipv4,block,artex-infrastructure,,2026-11-26,101.34.219.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 101.35.21.242,ipv4,block,artex-infrastructure,,2026-11-26,101.35.21.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
@@ -2522,6 +2546,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 103.45.68.143,ipv4,block,artex-infrastructure,,2026-12-01,103.45.68.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 103.45.68.225,ipv4,block,artex-infrastructure,,2026-12-01,103.45.68.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 103.45.68.234,ipv4,block,artex-infrastructure,,2026-12-01,103.45.68.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
+103.46.184.53,ipv4,block,artex-console,,2026-12-21,103.46.184.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (LANDUPS LIMITED; Hong Kong)
 103.46.184.54,ipv4,block,artex-console,,2026-12-16,103.46.184.0/24,,,,Internet scan 2026-12-16,X-Artex-Auth header (LANDUPS LIMITED; Hong Kong)
 103.46.184.57,ipv4,block,artex-console,,2026-12-16,103.46.184.0/24,,,,Internet scan 2026-12-16,X-Artex-Auth header (LANDUPS LIMITED; Hong Kong)
 103.47.192.68,ipv4,block,artex-infrastructure,,2026-11-29,103.47.192.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
@@ -2599,6 +2624,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 103.194.104.236,ipv4,block,artex-infrastructure,,2026-11-26,103.194.104.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 103.194.104.237,ipv4,block,artex-infrastructure,,2026-11-29,103.194.104.0/24,,,,Partner threat intel,confidence High; updated 2026-11-29
 103.194.185.19,ipv4,block,artex-console,,2026-12-16,103.194.185.0/24,,,,Internet scan 2026-12-16,X-Artex-Auth header (Netsec; Hong Kong)
+103.194.185.20,ipv4,block,artex-console,,2026-12-21,103.194.185.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Netsec; Hong Kong)
 103.194.185.22,ipv4,block,artex-console,,2026-12-15,103.194.185.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (Netsec; Hong Kong)
 103.205.58.66,ipv4,block,artex-console,,2026-12-15,103.205.58.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (TELEGLOBAL COMMUNICATION SERVICE; Singapore)
 103.212.187.190,ipv4,block,artex-c2,,2026-11-28,103.212.187.0/24,,,,Partner threat intel,"confidence Medium; also VShell, Bottles; kill chain C2; updated 2026-11-28"
@@ -2612,6 +2638,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 103.231.59.83,ipv4,block,artex-infrastructure,,2026-11-26,103.231.59.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 103.232.93.45,ipv4,block,artex-infrastructure,,2026-11-23,103.232.93.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 103.236.63.9,ipv4,block,artex-infrastructure,,2026-11-25,103.236.63.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+103.236.63.120,ipv4,block,artex-console,,2026-12-21,103.236.63.0/24,,,,Internet scan 2026-12-21,ARTEX console title (自主渗透测试控制台) + redirect to an artex.* host (Shenzhen Yunshang Wuyou Network; China)
 103.236.72.126,ipv4,block,artex-infrastructure,,2026-11-29,103.236.72.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 103.236.72.168,ipv4,block,artex-infrastructure,,2026-11-29,103.236.72.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 103.236.80.53,ipv4,block,artex-console,8787,2026-11-30,103.236.80.0/24,103.236.80.0/22,134768,,Internet scan 2026-11-30,redirect to artex-cn.otoken.pro (Sichuan Xiaoteyun Technology Co.)
@@ -2643,6 +2670,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 104.223.50.72,ipv4,block,attacker-vps,,,104.223.50.0/24,104.223.50.0/24,36352,AS-COLOCROSSING - HostPapa,Wiz,Used with stolen cloud credentials (HostPapa)
 104.223.55.96,ipv4,block,artex-infrastructure,,2026-11-25,104.223.55.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 104.233.148.208,ipv4,block,artex-infrastructure,,2026-11-25,104.233.148.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+104.233.192.21,ipv4,block,artex-console,,2026-12-21,104.233.192.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (PEG TECH INC; United States)
 104.233.193.229,ipv4,block,artex-infrastructure,,2026-11-23,104.233.193.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 104.233.207.18,ipv4,block,artex-infrastructure,,2026-11-28,104.233.207.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 104.248.55.136,ipv4,block,artex-infrastructure,,2026-11-26,104.248.55.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
@@ -2720,6 +2748,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 107.175.137.83,ipv4,block,artex-infrastructure,,2026-11-28,107.175.137.0/24,,,,Partner threat intel,confidence High; updated 2026-11-28
 107.175.206.100,ipv4,block,artex-infrastructure,,2026-11-23,107.175.206.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 107.182.130.46,ipv4,block,artex-console,,,107.182.130.0/24,,,,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.107-182-130-46.sslip.io
+108.61.252.206,ipv4,block,artex-console,,2026-12-21,108.61.252.0/24,,,,Internet scan 2026-12-21,"realm 'ARTEX' (port 80) (The Constant Company, LLC; United States)"
 108.62.161.51,ipv4,block,artex-infrastructure,,2026-11-24,108.62.161.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 108.62.161.202,ipv4,block,artex-infrastructure,,2026-11-25,108.62.161.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 108.165.20.205,ipv4,block,payload-host,,,108.165.20.0/24,108.165.20.0/24,140869,,HackForLab,Serves sqlrun2.ps1 on :8080
@@ -2740,6 +2769,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 109.66.243.154,ipv4,block,artex-console,8787,2026-12-01,109.66.243.0/24,109.66.243.0/24,57043,,Internet scan 2026-12-01,"realm ""ARTEX"" (HOSTKEY B.V.; Israel)"
 109.73.173.185,ipv4,block,artex-infrastructure,,2026-11-23,109.73.173.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 109.120.178.219,ipv4,block,artex-infrastructure,,2026-11-27,109.120.178.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-27
+109.121.61.86,ipv4,block,artex-console,,2026-12-21,109.121.61.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (port 80) (Company 6887af7a6maRqIuG; Serbia)
 109.123.250.22,ipv4,block,artex-infrastructure,,2026-11-24,109.123.250.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 109.206.245.20,ipv4,block,artex-infrastructure,,2026-11-28,109.206.245.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 109.238.87.4,ipv4,block,attacker-vps,,,109.238.87.0/24,109.238.87.0/24,55286,,Wiz,Stolen credentials + wide probing/spraying (B2 Net Solutions)
@@ -2750,6 +2780,10 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 110.42.238.147,ipv4,block,artex-infrastructure,,2026-11-19,110.42.238.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-19
 110.42.242.39,ipv4,block,artex-infrastructure,,2026-11-29,110.42.242.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 111.68.4.13,ipv4,block,artex-infrastructure,,2026-11-25,111.68.4.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+111.68.8.82,ipv4,block,artex-console,,2026-12-21,111.68.8.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Netsec; Hong Kong)
+111.68.8.84,ipv4,block,artex-console,,2026-12-21,111.68.8.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Netsec; Hong Kong)
+111.68.8.85,ipv4,block,artex-console,,2026-12-21,111.68.8.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Netsec; Hong Kong)
+111.68.8.86,ipv4,block,artex-console,,2026-12-21,111.68.8.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Netsec; Hong Kong)
 111.68.15.53,ipv4,block,artex-console,8900,2026-11-22,111.68.15.0/24,111.68.15.0/24,963,N963-AS-AP - N963 PTE. LTD.,Internet scan 2026-11-22,Server ARTEX-FileServer (Netsec; Hong Kong)
 111.92.240.123,ipv4,block,artex-infrastructure,,2026-12-01,111.92.240.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 111.92.242.133,ipv4,block,artex-console,,2026-12-11,111.92.242.0/24,,,,Internet scan 2026-12-11,X-Artex-Auth header (Vapeline Technology; Hong Kong)
@@ -2823,6 +2857,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 117.72.218.179,ipv4,block,artex-c2,,2026-12-01,117.72.218.0/24,,,,Partner threat intel,confidence Medium; also CobaltStrike; kill chain C2; updated 2026-12-01
 117.72.220.70,ipv4,block,artex-c2,,2026-12-01,117.72.220.0/24,,,,Partner threat intel,confidence Medium; also CobaltStrike; kill chain C2; updated 2026-12-01
 117.72.220.212,ipv4,block,artex-infrastructure,,2026-11-28,117.72.220.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
+117.72.221.124,ipv4,block,artex-console,,2026-12-21,117.72.221.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (port 443) (Beijing Jingdong 360 Degree E-co; China)
 117.78.2.10,ipv4,block,artex-c2,,2026-11-25,117.78.2.0/24,,,,Partner threat intel,confidence High; also CobaltStrike; kill chain C2; updated 2026-11-25
 118.24.71.113,ipv4,block,artex-infrastructure,,2026-11-29,118.24.71.0/24,,,,Partner threat intel,confidence High; updated 2026-11-29
 118.25.45.66,ipv4,block,artex-infrastructure,,2026-11-25,118.25.45.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
@@ -2888,6 +2923,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 122.51.155.167,ipv4,block,artex-infrastructure,,2026-11-17,122.51.155.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-17
 122.51.159.219,ipv4,block,artex-infrastructure,,2026-11-29,122.51.159.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 122.51.168.18,ipv4,block,artex-infrastructure,,2026-11-24,122.51.168.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
+122.51.179.90,ipv4,block,artex-console,,2026-12-21,122.51.179.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (Tencent cloud computing (Beijing); China)
 122.51.183.32,ipv4,block,artex-infrastructure,,2026-12-01,122.51.183.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 122.51.223.168,ipv4,block,artex-infrastructure,,2026-11-17,122.51.223.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-17
 122.51.248.170,ipv4,block,artex-infrastructure,,2026-11-19,122.51.248.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-19
@@ -2936,6 +2972,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 124.221.180.29,ipv4,block,artex-infrastructure,,2026-11-18,124.221.180.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-18
 124.221.210.109,ipv4,block,artex-infrastructure,,2026-11-28,124.221.210.0/24,,,,Partner threat intel,confidence High; updated 2026-11-28
 124.221.243.157,ipv4,block,artex-infrastructure,,2026-11-25,124.221.243.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+124.222.8.47,ipv4,block,artex-console,,2026-12-21,124.222.8.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (Tencent cloud computing (Beijing); China)
 124.222.22.238,ipv4,block,artex-infrastructure,,2026-11-28,124.222.22.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 124.222.69.132,ipv4,block,artex-c2,,2026-11-25,124.222.69.0/24,,,,Partner threat intel,"confidence Medium; also VShell, Bottles; kill chain C2; updated 2026-11-25"
 124.222.77.133,ipv4,block,artex-infrastructure,,2026-11-19,124.222.77.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-19
@@ -3054,6 +3091,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 136.0.213.45,ipv4,block,artex-infrastructure,,2026-11-24,136.0.213.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 136.65.10.92,ipv4,block,artex-infrastructure,,2026-11-25,136.65.10.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 136.80.143.213,ipv4,block,artex-infrastructure,,2026-12-01,136.80.143.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
+136.85.83.90,ipv4,block,artex-console,,2026-12-21,136.85.83.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Google LLC; United States)
 136.86.179.31,ipv4,block,artex-infrastructure,,2026-11-19,136.86.179.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-19
 136.87.175.89,ipv4,block,artex-infrastructure,,2026-12-01,136.87.175.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 136.90.0.174,ipv4,block,artex-infrastructure,,2026-11-25,136.90.0.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
@@ -3078,6 +3116,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 138.2.76.63,ipv4,block,artex-infrastructure,,2026-11-29,138.2.76.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 138.2.94.199,ipv4,block,artex-infrastructure,,2026-11-28,138.2.94.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 138.68.47.236,ipv4,block,artex-console,443,2026-12-01,138.68.47.0/24,138.68.40.0/21,14061,,Internet scan 2026-12-01,"realm ""ARTEX"" (DigitalOcean, LLC)"
+138.226.247.200,ipv4,block,artex-console,,2026-12-21,138.226.247.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (Sollutium-NL SOLLUTIUM EU Sp z.o; Switzerland)
 139.5.202.178,ipv4,block,artex-infrastructure,,2026-11-25,139.5.202.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 139.5.202.179,ipv4,block,artex-infrastructure,,2026-11-25,139.5.202.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 139.5.202.180,ipv4,block,artex-infrastructure,,2026-11-25,139.5.202.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
@@ -3165,6 +3204,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 146.19.216.134,ipv4,block,artex-infrastructure,,2026-12-01,146.19.216.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 146.56.198.215,ipv4,block,artex-console,80,2026-11-12,146.56.198.0/24,146.56.192.0/19,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,Internet scan 2026-11-12,"realm ""ARTEX"" (Tencent Cloud Computing (Beijing))"
 146.103.50.217,ipv4,block,artex-console,443,2026-12-01,146.103.50.0/24,146.103.50.0/24,207994,,Internet scan 2026-12-01,"realm ""ARTEX"" (Blockchain Creek; Netherlands)"
+146.190.98.251,ipv4,block,artex-console,,,146.190.98.0/24,,,,Partner threat intel (derived),Host serving ARTEX task data on port 8899 (partner-listed URL under /artex/data/tasks/)
 147.90.13.135,ipv4,block,artex-infrastructure,,2026-11-28,147.90.13.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 147.90.205.30,ipv4,block,artex-console,,2026-12-15,147.90.205.0/24,147.90.205.0/24,44259,,Internet scan 2026-12-15,realm 'ARTEX' (port 80) (Company 655e5fc8eNNWHV3A; United States)
 147.90.205.97,ipv4,block,artex-console,443,2026-12-01,147.90.205.0/24,147.90.205.0/24,44259,,Internet scan 2026-12-01,"realm ""ARTEX"" (Company 655e5fc8eNNWHV3A; United States)"
@@ -3361,6 +3401,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 154.36.168.246,ipv4,block,artex-infrastructure,,2026-11-24,154.36.168.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 154.36.172.236,ipv4,block,artex-infrastructure,,2026-11-26,154.36.172.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 154.36.174.32,ipv4,block,artex-infrastructure,,2026-11-24,154.36.174.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
+154.36.177.11,ipv4,block,artex-console,,2026-12-21,154.36.177.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (NetLab Global; United States)
 154.36.182.115,ipv4,block,artex-infrastructure,,2026-11-28,154.36.182.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 154.36.188.133,ipv4,block,artex-infrastructure,,2026-11-26,154.36.188.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 154.36.188.208,ipv4,block,artex-infrastructure,,2026-11-26,154.36.188.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
@@ -3382,6 +3423,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 154.88.65.192,ipv4,block,artex-infrastructure,,2026-11-26,154.88.65.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 154.89.148.84,ipv4,block,artex-infrastructure,,2026-11-26,154.89.148.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 154.89.183.140,ipv4,block,artex-infrastructure,,2026-11-25,154.89.183.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+154.91.4.38,ipv4,block,artex-console,,2026-12-21,154.91.4.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Hong Kong Beecloud System Techno; Hong Kong)
 154.94.226.26,ipv4,block,artex-infrastructure,,2026-11-27,154.94.226.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-27
 154.94.237.118,ipv4,block,artex-infrastructure,,2026-11-25,154.94.237.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 154.94.237.203,ipv4,block,artex-c2,,2026-12-01,154.94.237.0/24,,,,Partner threat intel,"confidence Medium; also Bottles, VShell; kill chain C2; updated 2026-12-01"
@@ -3667,10 +3709,12 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 156.239.40.216,ipv4,block,artex-infrastructure,,2026-11-28,156.239.40.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 156.239.47.73,ipv4,block,artex-console,8790,2026-12-01,156.239.47.0/24,156.239.44.0/22,400619,AROSS-AS - AROSSCLOUD INC.,Internet scan 2026-12-01,Server artex-updates/1 Python/3.10.12 (AROSSCLOUD INC.; United States)
 156.239.51.144,ipv4,block,artex-infrastructure,,2026-12-01,156.239.51.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
+156.239.51.213,ipv4,block,artex-console,,2026-12-21,156.239.51.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (AROSSCLOUD INC.; United States)
 156.239.225.49,ipv4,block,artex-infrastructure,,2026-11-27,156.239.225.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-27
 156.239.225.137,ipv4,block,artex-infrastructure,,2026-11-26,156.239.225.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 156.239.236.42,ipv4,block,artex-infrastructure,,2026-11-24,156.239.236.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 156.239.236.202,ipv4,block,artex-infrastructure,,2026-11-23,156.239.236.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
+156.240.51.34,ipv4,block,artex-console,,2026-12-21,156.240.51.0/24,,,,Internet scan 2026-12-21,Server: artex header (port 80) (Zillion Network Inc.; Hong Kong)
 156.240.52.250,ipv4,block,artex-infrastructure,,2026-11-25,156.240.52.0/24,156.240.52.0/24,54801,ZILLION-NETWORK - Zillion Network Inc.,Partner threat intel,confidence Medium; updated 2026-11-25
 156.240.52.251,ipv4,block,artex-infrastructure,8790,2026-11-28,156.240.52.0/24,156.240.52.0/24,54801,ZILLION-NETWORK - Zillion Network Inc.,Partner threat intel; Internet scan 2026-11-28,confidence Medium; updated 2026-11-25 | Server ARTEX-KB/1.0 Python/3.12.3 (Zillion Network Inc.; Hong Kong)
 156.240.54.217,ipv4,block,artex-infrastructure,,2026-11-28,156.240.54.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
@@ -3709,6 +3753,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 159.195.78.233,ipv4,block,artex-infrastructure,,2026-11-29,159.195.78.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
 159.195.104.248,ipv4,block,artex-console,,2026-12-15,159.195.104.0/24,,,,Internet scan 2026-12-15,realm 'ARTEX' (port 80) (netcup GmbH; Denmark)
 159.198.36.181,ipv4,block,artex-infrastructure,,2026-11-24,159.198.36.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
+159.223.45.216,ipv4,block,artex-console,,2026-12-21,159.223.45.0/24,,,,Internet scan 2026-12-21,"realm 'ARTEX' (DigitalOcean, LLC; Singapore)"
 159.253.120.87,ipv4,block,artex-infrastructure,,2026-11-26,159.253.120.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 160.22.79.159,ipv4,block,artex-infrastructure,,2026-11-23,160.22.79.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 160.22.79.254,ipv4,block,artex-infrastructure,,2026-11-23,160.22.79.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
@@ -3741,6 +3786,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 162.35.41.220,ipv4,block,artex-infrastructure,,2026-11-25,162.35.41.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 162.35.49.250,ipv4,block,artex-console,,,162.35.49.0/24,,,,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.162-35-49-250.sslip.io
 162.35.55.112,ipv4,block,artex-console,,2026-12-17,162.35.55.0/24,,,,Internet scan 2026-12-17,"X-Artex-Auth header (Interserver, Inc; United States)"
+162.35.97.79,ipv4,block,artex-console,,2026-12-21,162.35.97.0/24,,,,Internet scan 2026-12-21,"realm 'ARTEX' (port 443) (Interserver, Inc; United States)"
 162.35.99.94,ipv4,block,artex-infrastructure,,2026-11-25,162.35.99.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 162.35.242.184,ipv4,block,artex-console,80,2026-12-01,162.35.242.0/24,162.35.242.0/23,212477,,Internet scan 2026-12-01,"realm ""ARTEX Access Restricted"" (RoyaleHosting BV; United States)"
 162.55.55.194,ipv4,block,artex-infrastructure,,2026-11-26,162.55.55.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
@@ -3760,7 +3806,9 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 163.47.135.85,ipv4,block,artex-console,,2026-12-15,163.47.135.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (5G NETWORK OPERATIONS PTY LTD; Australia)
 163.52.128.74,ipv4,block,artex-console,8787,2026-12-07,163.52.128.0/24,,,,Internet scan 2026-12-07,realm 'ARTEX' (Web Horizon Technologies; Australia)
 163.52.135.48,ipv4,block,artex-infrastructure,,2026-11-25,163.52.135.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+163.61.75.14,ipv4,block,artex-console,,,163.61.75.0/24,,,,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.163.61.75.14.sslip.io
 163.128.141.86,ipv4,block,artex-infrastructure,,2026-11-22,163.128.141.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-22
+164.70.110.100,ipv4,compromised,victim-compromised-registry,5000,2026-12-21,164.70.110.0/24,,,,Internet scan 2026-12-21,"Docker registry with ARTEX write-probe image artex-probe-20261214174154 (NTT PC Communications,Inc.; Japan)"
 164.70.110.110,ipv4,compromised,victim-compromised-registry,5000,2026-12-17,164.70.110.0/24,,,,Internet scan 2026-12-17,"Docker registry with ARTEX write-probe image artex-probe-20261214172707 (NTT PC Communications,Inc.; Japan)"
 164.92.126.56,ipv4,block,artex-console,,2026-12-11,164.92.126.0/24,,,,Internet scan 2026-12-11,"redirect to artex.164-92-126-56.sslip.io (DigitalOcean, LLC; United States)"
 164.152.166.75,ipv4,block,artex-infrastructure,,2026-11-26,164.152.166.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
@@ -3779,9 +3827,11 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 165.232.167.117,ipv4,block,artex-infrastructure,,2026-11-25,165.232.167.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 166.0.22.233,ipv4,block,artex-infrastructure,,2026-11-23,166.0.22.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 166.0.23.89,ipv4,block,attacker-vps,,,166.0.23.0/24,166.0.23.0/24,149440,,Wiz,Used with stolen cloud credentials (Evoxt)
+166.0.25.5,ipv4,block,artex-console,,2026-12-21,166.0.25.0/24,166.0.25.0/24,8796,,Internet scan 2026-12-21,X-Artex-Auth header (Internet Utilities NA LLC; United States)
 166.0.25.106,ipv4,block,payload-host,,,166.0.25.0/24,166.0.25.0/24,8796,,HackForLab,Serves filemanager.asp
 166.0.25.143,ipv4,block,artex-console,,2026-12-15,166.0.25.0/24,166.0.25.0/24,8796,,Internet scan 2026-12-15,X-Artex-Auth header (port 80) (Internet Utilities NA LLC; United States)
 166.0.25.193,ipv4,block,artex-console,,2026-12-17,166.0.25.0/24,166.0.25.0/24,8796,,Internet scan 2026-12-17,X-Artex-Auth header (port 80) (Internet Utilities NA LLC; United States)
+166.0.26.225,ipv4,block,artex-console,,2026-12-21,166.0.26.0/24,,,,Internet scan 2026-12-21,X-Artex-Auth header (Internet Utilities NA LLC; United States)
 166.0.27.228,ipv4,block,artex-infrastructure,,2026-12-01,166.0.27.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 166.1.61.46,ipv4,block,artex-infrastructure,,2026-11-20,166.1.61.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-20
 166.88.7.215,ipv4,block,artex-console,,2026-12-11,166.88.7.0/24,,,,Internet scan 2026-12-11,realm 'ARTEX' (Evoxt.com; Malaysia)
@@ -3935,8 +3985,10 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 182.16.61.92,ipv4,block,artex-infrastructure,,2026-12-01,182.16.61.0/24,,,,Partner threat intel,confidence High; updated 2026-12-01
 182.16.61.93,ipv4,block,artex-infrastructure,,2026-11-28,182.16.61.0/24,,,,Partner threat intel,confidence High; updated 2026-11-28
 182.16.61.94,ipv4,block,artex-infrastructure,,2026-12-01,182.16.61.0/24,,,,Partner threat intel,confidence High; updated 2026-12-01
+182.16.68.154,ipv4,block,artex-console,,2026-12-21,182.16.68.0/24,,,,Internet scan 2026-12-21,Server: artex header + ARTEX console title (自主渗透测试控制台) (Netsec Limited; Hong Kong)
 182.16.68.155,ipv4,block,artex-console,,2026-12-15,182.16.68.0/24,,,,Internet scan 2026-12-15,Server: artex header + ARTEX console title (自主渗透测试控制台) (Netsec Limited; Hong Kong)
 182.16.68.156,ipv4,block,artex-console,,2026-12-15,182.16.68.0/24,,,,Internet scan 2026-12-15,Server: artex header + ARTEX console title (自主渗透测试控制台) (Netsec Limited; Hong Kong)
+182.16.68.158,ipv4,block,artex-console,,2026-12-21,182.16.68.0/24,,,,Internet scan 2026-12-21,Server: artex header + ARTEX console title (自主渗透测试控制台) (port 80) (Netsec Limited; Hong Kong)
 182.16.69.130,ipv4,block,artex-infrastructure,,2026-11-24,182.16.69.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 182.16.69.131,ipv4,block,artex-infrastructure,,2026-11-24,182.16.69.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 182.16.69.132,ipv4,block,artex-infrastructure,,2026-11-30,182.16.69.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-30
@@ -4042,6 +4094,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 185.227.108.10,ipv4,block,artex-console,,2026-12-17,185.227.108.0/24,,,,Internet scan 2026-12-17,Server: artex header + scan-engine product fingerprint 'ARTEX' (Kamatera Inc; Germany)
 185.227.152.37,ipv4,block,artex-infrastructure,,2026-11-29,185.227.152.0/24,,,,Partner threat intel,confidence High; updated 2026-11-29
 185.227.152.69,ipv4,block,artex-infrastructure,,2026-11-29,185.227.152.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
+185.242.3.24,ipv4,block,artex-console,,2026-12-21,185.242.3.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (Ghosty Networks LLC; Ukraine)
 185.242.234.161,ipv4,compromised,victim-compromised-registry,5000,2026-12-01,185.242.234.0/24,185.242.234.0/23,55933,,Internet scan 2026-12-01,open registry with ARTEX-pushed images: artex-75891/probe artex_i75561/probe artex_i75841/probe (MeiPing HuLian; Hong Kong)
 185.242.235.141,ipv4,block,artex-infrastructure,,2026-11-28,185.242.235.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 185.242.235.224,ipv4,block,artex-infrastructure,,2026-12-01,185.242.235.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
@@ -4082,6 +4135,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 186.244.247.97,ipv4,block,artex-console,,2026-12-18,186.244.247.0/24,,,,Internet scan 2026-12-18,realm 'ARTEX' (port 8790) (Uscloud Inc; Brazil)
 186.244.247.100,ipv4,block,artex-console,,2026-12-17,186.244.247.0/24,,,,Internet scan 2026-12-17,realm 'ARTEX' (Uscloud Inc; Brazil)
 186.244.247.134,ipv4,block,artex-console,,2026-12-15,186.244.247.0/24,,,,Internet scan 2026-12-15,realm 'ARTEX' (port 5357) (Uscloud Inc; Brazil)
+186.244.247.190,ipv4,block,artex-console,,2026-12-21,186.244.247.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (Uscloud Inc; Brazil)
 187.15.88.186,ipv4,monitor,vpn-exit,,,187.15.88.0/24,187.15.88.0/24,212238,,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
 187.15.89.186,ipv4,monitor,vpn-exit,,,187.15.89.0/24,187.15.89.0/24,212238,,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
 187.15.90.217,ipv4,monitor,vpn-exit,,,187.15.90.0/24,187.15.90.0/24,212238,,FBI FLASH-20261113-001; Microsoft,Transient VPN exit (Oct 15-16 2026) - high collateral; MMD T4
@@ -4120,6 +4174,8 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 191.40.46.50,ipv4,block,artex-infrastructure,,2026-11-26,191.40.46.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 191.96.39.33,ipv4,block,artex-infrastructure,8790,2026-12-01,191.96.39.0/24,191.96.39.0/24,394760,,Partner threat intel; Internet scan 2026-11-24,confidence Medium; updated 2026-12-01 | Server ARTEX-Gateway/2.0 Python/3.10.12 (Company 64d34521K7wWDTwy; United States)
 191.124.5.20,ipv4,block,artex-infrastructure,,2026-11-24,191.124.5.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
+191.124.172.41,ipv4,block,artex-console,,2026-12-21,191.124.172.0/24,,,,Internet scan 2026-12-21,"X-Artex-Auth header (FASTMOS CO., LIMITED; Chile)"
+191.124.172.42,ipv4,block,artex-console,,2026-12-21,191.124.172.0/24,,,,Internet scan 2026-12-21,"X-Artex-Auth header (FASTMOS CO., LIMITED; Chile)"
 191.217.210.1,ipv4,block,artex-infrastructure,,2026-11-24,191.217.210.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 191.218.224.71,ipv4,block,artex-infrastructure,,2026-12-01,191.218.224.0/24,,,,Partner threat intel,confidence High; updated 2026-12-01
 191.223.217.212,ipv4,block,artex-console,8443,2026-11-23,191.223.217.0/24,191.223.216.0/22,906,,Internet scan 2026-11-23,Server artex-cb Python/3.14.4 (DMIT Cloud Services; Brazil)
@@ -4181,6 +4237,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 192.252.189.78,ipv4,block,artex-infrastructure,,2026-11-26,192.252.189.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 192.253.229.28,ipv4,block,artex-infrastructure,,2026-11-26,192.253.229.0/24,192.253.229.0/24,152194,,Partner threat intel,confidence High; updated 2026-11-26
 192.253.229.113,ipv4,block,artex-host,,2026-11-26,192.253.229.0/24,192.253.229.0/24,152194,,SOCRadar; Partner threat intel,ARTEX (8787) + CyberStrikeAI (8080) + agent workbench (8790) - CTG Server | confidence High; updated 2026-11-26
+192.253.235.35,ipv4,block,artex-console,,2026-12-21,192.253.235.0/24,,,,Internet scan 2026-12-21,"realm 'ARTEX' (Integen, Inc; Hong Kong)"
 192.255.172.161,ipv4,block,artex-infrastructure,,2026-11-25,192.255.172.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 192.255.175.51,ipv4,block,artex-infrastructure,,2026-11-28,192.255.175.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 192.255.175.231,ipv4,block,artex-infrastructure,,2026-11-17,192.255.175.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-17
@@ -4218,6 +4275,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 195.72.191.242,ipv4,block,artex-infrastructure,,2026-11-26,195.72.191.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 195.123.217.196,ipv4,block,artex-infrastructure,,2026-11-23,195.123.217.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 195.128.248.38,ipv4,block,artex-c2,,2026-11-28,195.128.248.0/24,,,,Partner threat intel,"confidence High; also Bottles, VShell; kill chain C2; updated 2026-11-28"
+195.177.94.22,ipv4,block,artex-console,,2026-12-21,195.177.94.0/24,195.177.94.0/24,214961,,Internet scan 2026-12-21,realm 'ARTEX' (port 80) (Pitline Ltd; France)
 195.177.94.59,ipv4,block,artex-console,18080,2026-11-20,195.177.94.0/24,195.177.94.0/24,214961,,Internet scan 2026-11-20,"realm ""ARTEX"" (Pitline Ltd; France)"
 195.178.110.193,ipv4,block,artex-infrastructure,,2026-11-25,195.178.110.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 195.178.110.200,ipv4,block,artex-infrastructure,,2026-11-25,195.178.110.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
@@ -4262,6 +4320,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 200.222.234.88,ipv4,block,artex-console,443,2026-11-30,200.222.234.0/24,200.222.234.0/24,140227,,Internet scan 2026-11-30,"realm ""ARTEX"" (HONG KONG COMMUNICATIONS INTERNA; Brazil)"
 202.60.232.22,ipv4,block,artex-infrastructure,,2026-11-28,202.60.232.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 202.61.84.142,ipv4,block,artex-infrastructure,,2026-12-01,202.61.84.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
+202.61.135.164,ipv4,block,artex-console,,2026-12-21,202.61.135.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (CTG Server Ltd; Japan)
 202.61.157.160,ipv4,block,artex-console,,2026-12-11,202.61.157.0/24,,,,Internet scan 2026-12-11,X-Artex-Auth header (CTG Server Ltd.; Japan)
 202.61.160.144,ipv4,block,artex-infrastructure,,2026-11-26,202.61.160.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 202.61.160.178,ipv4,block,artex-infrastructure,,2026-11-29,202.61.160.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-29
@@ -4302,6 +4361,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 204.44.67.148,ipv4,block,artex-infrastructure,,2026-11-26,204.44.67.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 204.44.74.44,ipv4,block,artex-infrastructure,,2026-12-01,204.44.74.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 204.57.33.104,ipv4,block,artex-console,,2026-12-18,204.57.33.0/24,,,,Internet scan 2026-12-18,"realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (NTT America, Inc.; United States)"
+204.57.33.105,ipv4,block,artex-console,,2026-12-21,204.57.33.0/24,,,,Internet scan 2026-12-21,"realm 'ARTEX' + scan-engine product fingerprint 'ARTEX' (port 80) (NTT America, Inc.; United States)"
 204.57.36.65,ipv4,block,artex-console,,2026-12-15,204.57.36.0/24,,,,Internet scan 2026-12-15,"X-Artex-Auth header (NTT America, Inc.; United States)"
 204.77.130.34,ipv4,block,artex-infrastructure,,2026-11-28,204.77.130.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-28
 204.115.200.60,ipv4,block,artex-console,,2026-12-15,204.115.200.0/24,,,,Internet scan 2026-12-15,realm 'ARTEX' (port 80) (AROSSCLOUD INC.; United States)
@@ -4317,6 +4377,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 204.194.51.187,ipv4,block,artex-infrastructure,,2026-11-26,204.194.51.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 204.194.52.49,ipv4,block,artex-console,,2026-12-15,204.194.52.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (Decision Focus Incorporated; United States)
 204.194.54.78,ipv4,block,artex-console,80,2026-11-07,204.194.54.0/24,204.194.54.0/24,140869,,Internet scan 2026-11-07,"realm ""Restricted Area - ARTEX"" (Decision Focus Incorporated; United States)"
+205.172.160.72,ipv4,block,artex-console,,2026-12-21,205.172.160.0/24,,,,Internet scan 2026-12-21,realm 'ARTEX' (QWEVM LLC; United States)
 205.214.59.31,ipv4,monitor,proxy,,,205.214.59.0/24,205.214.48.0/20,3257,,FBI FLASH-20261113-001,Proxy (South Korea finance campaign) - alert do not auto-block
 205.234.170.95,ipv4,block,artex-infrastructure,,2026-11-26,205.234.170.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 205.234.170.172,ipv4,block,artex-infrastructure,,2026-11-24,205.234.170.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
@@ -4362,6 +4423,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 207.148.119.241,ipv4,block,artex-console,,2026-12-15,207.148.119.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (SGP_VULTR_CUST; Singapore)
 207.180.29.208,ipv4,block,artex-infrastructure,,2026-12-01,207.180.29.0/24,,,,Partner threat intel,confidence Medium; updated 2026-12-01
 207.244.246.189,ipv4,block,artex-infrastructure,,2026-11-25,207.244.246.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+207.246.125.147,ipv4,block,artex-console,,2026-12-21,207.246.125.0/24,,,,Internet scan 2026-12-21,"X-Artex-Auth header (Vultr Holdings, LLC; United States)"
 208.87.201.95,ipv4,block,artex-infrastructure,,2026-11-25,208.87.201.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 208.92.93.68,ipv4,block,artex-console,8787,2026-12-01,208.92.93.0/24,208.92.92.0/22,22552,,Internet scan 2026-12-01,X-Artex-Auth (zbusa LLC; United States)
 208.92.93.69,ipv4,block,artex-console,8787,2026-12-01,208.92.93.0/24,208.92.92.0/22,22552,,Internet scan 2026-12-01,X-Artex-Auth (zbusa LLC; United States)
@@ -4376,6 +4438,7 @@ indicator,type,tier,category,ports,last_seen,slash24,announced_prefix,asn,as_nam
 209.90.225.36,ipv4,block,artex-console,8787,2026-12-07,209.90.225.0/24,,,,Internet scan 2026-12-07,X-Artex-Auth header (Wowrack.com; United States)
 209.90.225.37,ipv4,block,artex-console,,2026-12-11,209.90.225.0/24,,,,Internet scan 2026-12-11,X-Artex-Auth header (Wowrack.com; United States)
 209.90.225.38,ipv4,block,artex-console,,2026-12-15,209.90.225.0/24,,,,Internet scan 2026-12-15,X-Artex-Auth header (Wowrack.com; United States)
+209.99.185.9,ipv4,block,artex-operator-service,,2026-12-21,209.99.185.0/24,,,,Internet scan 2026-12-21,exposed Docker host running ghcr.io/baarai/artex-egress-proxy:0.7.1 (SKN Subnet & Telecom Ltd; United States)
 209.99.188.105,ipv4,block,artex-infrastructure,,2026-11-25,209.99.188.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 209.99.189.122,ipv4,block,artex-infrastructure,,2026-11-24,209.99.189.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 209.99.191.42,ipv4,block,artex-infrastructure,,2026-11-24,209.99.191.0/24,,,,Partner threat intel,confidence Medium; updated 2026-11-24
@@ -4548,12 +4611,14 @@ art.wzyyc.com,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat i
 art4x.988866.xyz,domain,block,artex-infrastructure,,2026-11-24,,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 artesanias1.vip,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 artex-048.8-160-161-25.sslip.io,domain,block,artex-infrastructure,,2026-12-05,,,,,Partner threat intel,confidence Medium; updated 2026-12-05
+artex-1.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex-103-121-92-101.nip.io,domain,block,artex-infrastructure,,2026-12-14,,,,,Partner threat intel,confidence Medium; updated 2026-12-14
 artex-13-140-250-179.sslip.io,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex-64-177-59-135.sslip.io,domain,block,artex-console,,,,,,,Internet scan 2026-11-30,ARTEX console wildcard-DNS name for 64.177.59.135
 artex-8800.38.55.215.6.sslip.io,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
 artex-8800.47.84.140.27.sslip.io,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex-audit.com,domain,block,artex-infrastructure,,2026-12-11,,,,,Partner threat intel,confidence Medium; updated 2026-12-11
+artex-b.magehand.net,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex-b9v.pages.dev,domain,block,artex-infrastructure,,2026-12-11,,,,,Partner threat intel,confidence Medium; updated 2026-12-11
 artex-bf4ibe-a0be56-134-65-233-29.sslip.io,domain,block,artex-infrastructure,,2026-12-14,,,,,Partner threat intel,confidence Medium; updated 2026-12-14
 artex-cn.otoken.pro,domain,block,artex-console,,2026-11-24,,,,,Internet scan 2026-11-30; Partner threat intel,ARTEX console FQDN (103.236.80.53 redirects here) | confidence Medium; updated 2026-11-24
@@ -4575,6 +4640,7 @@ artex-mirage.harshagv.me,domain,block,artex-infrastructure,,2026-12-11,,,,,Partn
 artex-official-website.pages.dev,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex-panel.taildb79ba.ts.net,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
 artex-preview.carpetbazar.org,domain,block,artex-infrastructure,,2026-12-05,,,,,Partner threat intel,confidence Medium; updated 2026-12-05
+artex-qy.bjfxwl.cn,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex-sg.tail7718c.ts.net,domain,monitor,artex-low-confidence,,2026-12-08,,,,,Partner threat intel,confidence Low; updated 2026-12-08
 artex-target.bobdemo.top,domain,block,artex-infrastructure,,2026-12-11,,,,,Partner threat intel,confidence Medium; updated 2026-12-11
 artex-test-panel.duckdns.org,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
@@ -4601,6 +4667,7 @@ artex.148-230-101-27.sslip.io,domain,block,artex-infrastructure,,2026-12-18,,,,,
 artex.149.245.192.109.sslip.io,domain,block,artex-infrastructure,,2026-12-11,,,,,Partner threat intel,confidence Medium; updated 2026-12-11
 artex.16.178.75.42.sslip.io,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
 artex.162-35-49-250.sslip.io,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
+artex.163.61.75.14.sslip.io,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.168-110-206-41.sslip.io,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
 artex.168.138.183.178.sslip.io,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
 artex.169.58.238.15.nip.io,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
@@ -4696,10 +4763,11 @@ artex.apps.testsprep.online,domain,monitor,artex-low-confidence,,2026-12-08,,,,,
 artex.aqwl.top,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.ary.my.id,domain,block,artex-infrastructure,,2026-12-08,,,,,Partner threat intel,confidence Medium; updated 2026-12-08
 artex.astraheberg.fr,domain,block,artex-infrastructure,,2026-12-11,,,,,Partner threat intel,confidence Medium; updated 2026-12-11
-artex.atpsec.io,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
+artex.atpsec.io,domain,monitor,artex-low-confidence,,2026-12-19,,,,,Partner threat intel,confidence Low; updated 2026-12-19
 artex.audit.evmlib.com,domain,block,artex-infrastructure,,2026-12-11,,,,,Partner threat intel,confidence Medium; updated 2026-12-11
 artex.aula.nordvela-lab.online,domain,monitor,artex-low-confidence,,2026-12-08,,,,,Partner threat intel,confidence Low; updated 2026-12-08
 artex.aurynova.com,domain,monitor,artex-low-confidence,,2026-11-18,,,,,Partner threat intel,confidence Low; updated 2026-11-18
+artex.azkoro.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.back404.us.ci,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.backend.top1frost.pl,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence High; updated 2026-12-18
 artex.baiyuanyun.cn,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
@@ -4715,6 +4783,7 @@ artex.bolaxax.cloud,domain,block,artex-infrastructure,,2026-12-15,,,,,Partner th
 artex.brainfc.uk,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
 artex.break-room.ai,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.brickeve.com,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
+artex.bsnet.pw,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.bsqzyy.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.btorn.com,domain,monitor,artex-low-confidence,,2026-12-11,,,,,Partner threat intel,confidence Low; updated 2026-12-11
 artex.btx.net.br,domain,block,artex-infrastructure,,2026-12-14,,,,,Partner threat intel,confidence Medium; updated 2026-12-14
@@ -4722,6 +4791,7 @@ artex.budgetpick.online,domain,block,artex-infrastructure,,2026-12-18,,,,,Partne
 artex.bug.team,domain,monitor,artex-low-confidence,,2026-12-17,,,,,Partner threat intel,confidence Low; updated 2026-12-17
 artex.bupang.site,domain,block,artex-infrastructure,,2026-12-07,,,,,Partner threat intel,confidence Medium; updated 2026-12-07
 artex.bygame.online,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
+artex.byllbyll.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.bymn.cn,domain,block,artex-infrastructure,,2026-12-04,,,,,Partner threat intel,confidence Medium; updated 2026-12-04
 artex.bytcloud.org,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.bytegrep.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
@@ -4746,8 +4816,9 @@ artex.connet-z.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner t
 artex.coreshift.dev,domain,monitor,artex-low-confidence,,2026-12-11,,,,,Partner threat intel,confidence Low; updated 2026-12-11
 artex.cwbackoffice.xyz,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
 artex.cyberialab.cloud,domain,monitor,artex-low-confidence,,2026-12-10,,,,,Partner threat intel,confidence Low; updated 2026-12-10
-artex.dabuguoni.me,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
+artex.dabuguoni.me,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.daelene.top,domain,block,artex-infrastructure,,2026-12-08,,,,,Partner threat intel,confidence Medium; updated 2026-12-08
+artex.danae.com.pl,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.daqg.top,domain,block,artex-infrastructure,,2026-11-26,,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 artex.darklens.report,domain,block,artex-infrastructure,,2026-12-08,,,,,Partner threat intel,confidence Medium; updated 2026-12-08
 artex.daydream.click,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
@@ -4791,6 +4862,7 @@ artex.gouge.dpdns.org,domain,monitor,artex-low-confidence,,2026-12-08,,,,,Partne
 artex.gouv.tbc-ipge.ci,domain,block,artex-infrastructure,,2026-12-15,,,,,Partner threat intel,confidence Medium; updated 2026-12-15
 artex.gregoriushastya.my.id,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.gsn-security.com,domain,monitor,artex-low-confidence,,2026-11-18,,,,,Partner threat intel,confidence Low; updated 2026-11-18
+artex.gt-corp.fr,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.gunzi.me,domain,block,artex-infrastructure,,2026-12-06,,,,,Partner threat intel,confidence Medium; updated 2026-12-06
 artex.hash-agent.cn,domain,monitor,artex-low-confidence,,2026-12-15,,,,,Partner threat intel,confidence Low; updated 2026-12-15
 artex.henryonai.com,domain,block,artex-infrastructure,,2026-12-08,,,,,Partner threat intel,confidence Medium; updated 2026-12-08
@@ -4802,6 +4874,7 @@ artex.hooniu.com,domain,block,artex-infrastructure,,2026-12-04,,,,,Partner threa
 artex.hrydarie.com,domain,block,artex-infrastructure,,2026-12-08,,,,,Partner threat intel,confidence Medium; updated 2026-12-08
 artex.huakk.top,domain,block,artex-infrastructure,,2026-11-24,,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 artex.hubzzs.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
+artex.huntr.web.id,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.hvequestrian.com,domain,block,artex-console,,2026-12-04,,,,,Internet scan 2026-11-29; Partner threat intel,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only | confidence Medium; updated 2026-12-04
 artex.ics.de5.net,domain,block,artex-infrastructure,,2026-11-23,,,,,Partner threat intel,confidence Medium; updated 2026-11-23
 artex.id,domain,monitor,artex-low-confidence,,2026-12-08,,,,,Partner threat intel,confidence Low; updated 2026-12-08
@@ -4812,8 +4885,8 @@ artex.iozz.cc,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat
 artex.juncus.org.cn,domain,monitor,artex-low-confidence,,2026-12-10,,,,,Partner threat intel,confidence Low; updated 2026-12-10
 artex.jymiku.com,domain,monitor,artex-low-confidence,,2026-12-10,,,,,Partner threat intel,confidence Low; updated 2026-12-10
 artex.kaikaixinxinhahaha.xyz,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
-artex.karbz.com,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
-artex.korevix.net,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
+artex.karbz.com,domain,monitor,artex-low-confidence,,2026-12-19,,,,,Partner threat intel,confidence Low; updated 2026-12-19
+artex.korevix.net,domain,monitor,artex-low-confidence,,2026-12-19,,,,,Partner threat intel,confidence Low; updated 2026-12-19
 artex.krishanharwani.com,domain,block,artex-infrastructure,,2026-11-24,,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 artex.kuaikuai.de,domain,monitor,artex-low-confidence,,2026-11-10,,,,,Partner threat intel,confidence Low; updated 2026-11-10
 artex.kuluogames.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
@@ -4850,6 +4923,7 @@ artex.maared-eg.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner th
 artex.mahdi.im,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
 artex.maichong.sbs,domain,block,artex-infrastructure,,2026-12-08,,,,,Partner threat intel,confidence Medium; updated 2026-12-08
 artex.maneki.duckdns.org,domain,block,artex-infrastructure,,2026-12-07,,,,,Partner threat intel,confidence Medium; updated 2026-12-07
+artex.mantou.page,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.maogesuibi.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.marcalyx.com,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
 artex.matadepera.eu,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
@@ -4865,12 +4939,14 @@ artex.minipcsite.dpdns.org,domain,monitor,artex-low-confidence,,2026-12-17,,,,,P
 artex.mirdate.com,domain,monitor,artex-low-confidence,,2026-12-08,,,,,Partner threat intel,confidence Low; updated 2026-12-08
 artex.misakamikoto.xyz,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.modole.date,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
+artex.moira-e.com,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.mtandaolabs.com,domain,block,artex-infrastructure,,2026-12-07,,,,,Partner threat intel,confidence Medium; updated 2026-12-07
 artex.muhammadali.space,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.murtazau.xyz,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
 artex.mxnook.com,domain,monitor,artex-low-confidence,,2026-12-12,,,,,Partner threat intel,confidence Low; updated 2026-12-12
 artex.myddls.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.n4t9oe6u55cd.lol,domain,block,artex-infrastructure,,2026-12-04,,,,,Partner threat intel,confidence Medium; updated 2026-12-04
+artex.name666.com,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.namuori.net,domain,monitor,artex-low-confidence,,2026-12-10,,,,,Partner threat intel,confidence Low; updated 2026-12-10
 artex.navexor.top,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.nblord.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
@@ -4916,7 +4992,7 @@ artex.pzcmtech.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner t
 artex.qms-eu.com,domain,block,artex-infrastructure,,2026-12-06,,,,,Partner threat intel,confidence Medium; updated 2026-12-06
 artex.rainsfly.xyz,domain,monitor,artex-low-confidence,,2026-11-18,,,,,Partner threat intel,confidence Low; updated 2026-11-18
 artex.razure.ink,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
-artex.redeem-ai.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
+artex.redeem-ai.com,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.redshield24.com,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
 artex.retexbh.com,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
 artex.rqdqwe.bond,domain,monitor,artex-low-confidence,,2026-12-11,,,,,Partner threat intel,confidence Low; updated 2026-12-11
@@ -4945,6 +5021,7 @@ artex.srv1102669.hstgr.cloud,domain,block,artex-infrastructure,,2026-12-03,,,,,P
 artex.srv1744403.hstgr.cloud,domain,block,artex-infrastructure,,2026-12-06,,,,,Partner threat intel,confidence Medium; updated 2026-12-06
 artex.sso952.xyz,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.st2l.tech,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
+artex.starbazi.com,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.stark-its.de,domain,block,artex-console,,,,,,,Internet scan 2026-11-28,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only
 artex.startai.cv,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
 artex.startailive.com,domain,block,artex-infrastructure,,2026-12-07,,,,,Partner threat intel,confidence Medium; updated 2026-12-07
@@ -4976,7 +5053,7 @@ artex.tribunny.top,domain,monitor,artex-low-confidence,,2026-12-12,,,,,Partner t
 artex.truel1.com,domain,monitor,artex-low-confidence,,2026-12-10,,,,,Partner threat intel,confidence Low; updated 2026-12-10
 artex.ts.ro,domain,block,artex-infrastructure,,2026-12-15,,,,,Partner threat intel,confidence Medium; updated 2026-12-15
 artex.tsunami.gt-corp.fr,domain,block,artex-infrastructure,,2026-12-06,,,,,Partner threat intel,confidence Medium; updated 2026-12-06
-artex.tuobaoai.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
+artex.tuobaoai.com,domain,monitor,artex-low-confidence,,2026-12-19,,,,,Partner threat intel,confidence Low; updated 2026-12-19
 artex.tusker.net.au,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
 artex.tutua16888.uk,domain,block,artex-infrastructure,,2026-12-06,,,,,Partner threat intel,confidence Medium; updated 2026-12-06
 artex.tututu.win,domain,block,artex-infrastructure,,2026-12-05,,,,,Partner threat intel,confidence Medium; updated 2026-12-05
@@ -4992,8 +5069,10 @@ artex.ventus.de5.net,domain,block,artex-infrastructure,,2026-11-23,,,,,Partner t
 artex.veyrix-ai.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.vico.hk,domain,monitor,artex-low-confidence,,2026-12-11,,,,,Partner threat intel,confidence Low; updated 2026-12-11
 artex.vietnoirie.fr,domain,monitor,artex-low-confidence,,2026-12-08,,,,,Partner threat intel,confidence Low; updated 2026-12-08
+artex.vmnexa.com,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.voicesocket.com,domain,block,artex-infrastructure,,2026-12-17,,,,,Partner threat intel,confidence Medium; updated 2026-12-17
 artex.volklandgate.duckdns.org,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
+artex.vwid.am,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.w0x7ce.eu,domain,block,artex-console,,,,,,,Internet scan 2026-11-16,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header)
 artex.wang12580.shop,domain,block,artex-infrastructure,,2026-12-04,,,,,Partner threat intel,confidence Medium; updated 2026-12-04
 artex.wdtngzs.top,domain,monitor,artex-low-confidence,,2026-12-10,,,,,Partner threat intel,confidence Low; updated 2026-12-10
@@ -5001,6 +5080,7 @@ artex.web.aircode.eu.org,domain,block,artex-infrastructure,,2026-12-10,,,,,Partn
 artex.webshell.top,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
 artex.websiteole.duckdns.org,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 artex.wenjiang.dpdns.org,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
+artex.whnhost.com,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.wwwmint.com,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner threat intel,confidence Medium; updated 2026-12-10
 artex.wwwsolwww.ccwu.cc,domain,block,artex-infrastructure,,2026-12-05,,,,,Partner threat intel,confidence Medium; updated 2026-12-05
 artex.xgzn88888.top,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
@@ -5025,6 +5105,8 @@ artex.yeqiu.cc,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threa
 artex.yunls.lol,domain,block,artex-infrastructure,,2026-11-24,,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 artex.yygkd.com,domain,monitor,artex-low-confidence,,2026-12-02,,,,,Partner threat intel,confidence Low; updated 2026-12-02
 artex.zeabur.app,domain,monitor,artex-low-confidence,,2026-11-10,,,,,Partner threat intel,confidence Low; updated 2026-11-10
+artex.zeblinx-software.com,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
+artex.zerploy.co,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 artex.zhangxuemin.work,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.zhib998.com,domain,monitor,artex-low-confidence,,2026-12-16,,,,,Partner threat intel,confidence Low; updated 2026-12-16
 artex.zhizhuxia.online,domain,block,artex-infrastructure,,2026-12-07,,,,,Partner threat intel,confidence Medium; updated 2026-12-07
@@ -5054,6 +5136,7 @@ artexpublicidad.com.ar,domain,block,artex-infrastructure,,2026-12-10,,,,,Partner
 artexsecurity.ai,domain,block,artex-infrastructure,,2026-12-16,,,,,Partner threat intel,confidence Medium; updated 2026-12-16
 artexshop.com.tr,domain,block,artex-infrastructure,,2026-12-14,,,,,Partner threat intel,confidence Medium; updated 2026-12-14
 artextex1.com,domain,block,artex-infrastructure,,2026-12-08,,,,,Partner threat intel,confidence Medium; updated 2026-12-08
+artexwatch.ai,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 articles.pejera.com,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 articles.ziruqen.com,domain,block,artex-infrastructure,,2026-11-17,,,,,Partner threat intel,confidence Medium; updated 2026-11-17
 artixfunded.com,domain,block,artex-infrastructure,,2026-11-30,,,,,Partner threat intel,confidence Medium; updated 2026-11-30
@@ -5246,6 +5329,7 @@ http://39.96.205.8:9001/artex-ymh-probe/server/reverse_e2e_test.go,url,block,art
 http://45.251.240.174:8080/ARTEX-Friend/ARTEX/artex.exe,url,block,artex-payload-url,,2026-11-19,,,,,Partner threat intel,confidence n/a; updated 2026-11-19
 http://45.251.240.174:8080/ARTEX-Friend/ARTEX/skills/shell-handler.md,url,block,artex-payload-url,,2026-11-21,,,,,Partner threat intel,confidence n/a; updated 2026-11-21
 http://45.251.240.174:8080/ARTEX-SPIN/ARTEX/artex.exe,url,block,artex-payload-url,,2026-11-21,,,,,Partner threat intel,confidence n/a; updated 2026-11-21
+http://5.42.127.21:8000/artex-v071-code.diff,url,block,artex-payload-url,,2026-12-19,,,,,Partner threat intel,confidence n/a; updated 2026-12-19
 http://8.219.82.21/yuze-Windows-X64.exe,url,block,payload,,,,,,,HackForLab,Payload / C2
 https://api.gamsterb.ink/guard-install-log,url,block,payload,,,,,,,HackForLab,Payload / C2 beacon
 https://api.gamsterb.ink/guard-launcher-result,url,block,payload,,,,,,,HackForLab,Payload / C2 beacon
@@ -5262,12 +5346,14 @@ img.artex.games,domain,block,artex-infrastructure,,2026-12-07,,,,,Partner threat
 imk.louislu.tech,domain,block,artex-infrastructure,,2026-11-26,,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 inv2bullish.xyz,domain,block,lure,,,,,,,HackForLab,Recruitment-lure domain
 ip.truel1.com,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat intel,confidence Medium; updated 2026-11-25
+ir-artex-a.devbyte.ir,domain,monitor,artex-low-confidence,,2026-12-20,,,,,Partner threat intel,confidence Low; updated 2026-12-20
 it-pom-truenas-02.cloud.c1vhosting.it,domain,block,artex-infrastructure,,2026-11-24,,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 it.huize.asia,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 ivorydale.org,domain,block,artex-infrastructure,,2026-11-24,,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 j.161886.xyz,domain,block,artex-infrastructure,,2026-11-17,,,,,Partner threat intel,confidence Medium; updated 2026-11-17
 jaeger-wx.cn,domain,block,artex-infrastructure,,2026-11-19,,,,,Partner threat intel,confidence Medium; updated 2026-11-19
 jdbd04026.dwallterd2.work,domain,block,artex-infrastructure,,2026-11-26,,,,,Partner threat intel,confidence Medium; updated 2026-11-26
+jellyfish-download.artex-studios.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 jiaheyipinzhou.cn,domain,block,artex-infrastructure,,2026-11-26,,,,,Partner threat intel,confidence Medium; updated 2026-11-26
 jienn.com,domain,block,artex-infrastructure,,2026-11-24,,,,,Partner threat intel,confidence Medium; updated 2026-11-24
 jimini.zeabur.app,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat intel,confidence Medium; updated 2026-11-25
@@ -5567,6 +5653,7 @@ www.aidog.lol,domain,block,artex-console,,,,,,,Internet scan 2026-12-01,Dedicate
 www.alyticsseo.fit,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 www.artesanias1.vip,domain,block,artex-infrastructure,,2026-11-25,,,,,Partner threat intel,confidence Medium; updated 2026-11-25
 www.artex-bhdev.is-a.si,domain,block,artex-infrastructure,,2026-12-07,,,,,Partner threat intel,confidence Medium; updated 2026-12-07
+www.artex-clin.com,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 www.artex-preview.carpetbazar.org,domain,block,artex-infrastructure,,2026-12-04,,,,,Partner threat intel,confidence Medium; updated 2026-12-04
 www.artex.chat,domain,block,artex-infrastructure,,2026-12-18,,,,,Partner threat intel,confidence Medium; updated 2026-12-18
 www.artex.id,domain,monitor,artex-low-confidence,,2026-12-10,,,,,Partner threat intel,confidence Low; updated 2026-12-10

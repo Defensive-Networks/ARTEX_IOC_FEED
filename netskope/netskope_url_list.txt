@@ -186,6 +186,8 @@ artesanias1.vip
 *.artesanias1.vip
 artex-048.8-160-161-25.sslip.io
 *.artex-048.8-160-161-25.sslip.io
+artex-1.com
+*.artex-1.com
 artex-103-121-92-101.nip.io
 *.artex-103-121-92-101.nip.io
 artex-13-140-250-179.sslip.io
@@ -230,6 +232,8 @@ artex-panel.taildb79ba.ts.net
 *.artex-panel.taildb79ba.ts.net
 artex-preview.carpetbazar.org
 *.artex-preview.carpetbazar.org
+artex-qy.bjfxwl.cn
+*.artex-qy.bjfxwl.cn
 artex-target.bobdemo.top
 *.artex-target.bobdemo.top
 artex-test-panel.duckdns.org
@@ -270,6 +274,8 @@ artex.16.178.75.42.sslip.io
 *.artex.16.178.75.42.sslip.io
 artex.162-35-49-250.sslip.io
 *.artex.162-35-49-250.sslip.io
+artex.163.61.75.14.sslip.io
+*.artex.163.61.75.14.sslip.io
 artex.168-110-206-41.sslip.io
 *.artex.168-110-206-41.sslip.io
 artex.168.138.183.178.sslip.io
@@ -414,10 +420,10 @@ artex.ary.my.id
 *.artex.ary.my.id
 artex.astraheberg.fr
 *.artex.astraheberg.fr
-artex.atpsec.io
-*.artex.atpsec.io
 artex.audit.evmlib.com
 *.artex.audit.evmlib.com
+artex.azkoro.com
+*.artex.azkoro.com
 artex.backend.top1frost.pl
 *.artex.backend.top1frost.pl
 artex.baiyuanyun.cn
@@ -454,6 +460,8 @@ artex.budgetpick.online
 *.artex.budgetpick.online
 artex.bupang.site
 *.artex.bupang.site
+artex.byllbyll.com
+*.artex.byllbyll.com
 artex.bymn.cn
 *.artex.bymn.cn
 artex.byteloop.tech
@@ -480,6 +488,8 @@ artex.connectei.com.br
 *.artex.connectei.com.br
 artex.cwbackoffice.xyz
 *.artex.cwbackoffice.xyz
+artex.dabuguoni.me
+*.artex.dabuguoni.me
 artex.daelene.top
 *.artex.daelene.top
 artex.daqg.top
@@ -552,10 +562,6 @@ artex.iivo.net
 *.artex.iivo.net
 artex.kaikaixinxinhahaha.xyz
 *.artex.kaikaixinxinhahaha.xyz
-artex.karbz.com
-*.artex.karbz.com
-artex.korevix.net
-*.artex.korevix.net
 artex.krishanharwani.com
 *.artex.krishanharwani.com
 artex.kupaia.com
@@ -676,8 +682,6 @@ artex.qms-eu.com
 *.artex.qms-eu.com
 artex.razure.ink
 *.artex.razure.ink
-artex.redeem-ai.com
-*.artex.redeem-ai.com
 artex.redshield24.com
 *.artex.redshield24.com
 artex.retexbh.com
@@ -756,8 +760,6 @@ artex.ts.ro
 *.artex.ts.ro
 artex.tsunami.gt-corp.fr
 *.artex.tsunami.gt-corp.fr
-artex.tuobaoai.com
-*.artex.tuobaoai.com
 artex.tusker.net.au
 *.artex.tusker.net.au
 artex.tutua16888.uk
@@ -850,6 +852,8 @@ artexshop.com.tr
 *.artexshop.com.tr
 artextex1.com
 *.artextex1.com
+artexwatch.ai
+*.artexwatch.ai
 articles.pejera.com
 *.articles.pejera.com
 articles.ziruqen.com
@@ -1208,6 +1212,8 @@ jaeger-wx.cn
 *.jaeger-wx.cn
 jdbd04026.dwallterd2.work
 *.jdbd04026.dwallterd2.work
+jellyfish-download.artex-studios.com
+*.jellyfish-download.artex-studios.com
 jiaheyipinzhou.cn
 *.jiaheyipinzhou.cn
 jienn.com
@@ -1780,6 +1786,8 @@ www.artesanias1.vip
 *.www.artesanias1.vip
 www.artex-bhdev.is-a.si
 *.www.artex-bhdev.is-a.si
+www.artex-clin.com
+*.www.artex-clin.com
 www.artex-preview.carpetbazar.org
 *.www.artex-preview.carpetbazar.org
 www.artex.chat
@@ -1996,6 +2004,7 @@ zk4.daqg.top
 45.251.240.174:8080/ARTEX-Friend/ARTEX/artex.exe
 45.251.240.174:8080/ARTEX-Friend/ARTEX/skills/shell-handler.md
 45.251.240.174:8080/ARTEX-SPIN/ARTEX/artex.exe
+5.42.127.21:8000/artex-v071-code.diff
 8.219.82.21/yuze-Windows-X64.exe
 api.gamsterb.ink/guard-install-log
 api.gamsterb.ink/guard-launcher-result
@@ -2112,6 +2121,7 @@ api.gamsterb.ink/guard-launcher-result
 23.27.0.174
 23.27.0.181
 23.27.0.249
+23.27.97.85
 23.27.201.85
 23.80.83.194
 23.83.44.22
@@ -2127,10 +2137,12 @@ api.gamsterb.ink/guard-launcher-result
 23.148.212.154
 23.153.36.0/24
 23.153.36.24
+23.153.36.62
 23.153.36.65
 23.153.36.168
 23.153.36.169
 23.153.36.188
+23.166.220.136
 23.224.79.106
 23.224.79.107
 23.224.79.108
@@ -2165,6 +2177,7 @@ api.gamsterb.ink/guard-launcher-result
 27.50.63.70
 27.50.63.82
 27.102.132.69
+27.124.7.109
 27.124.19.117
 27.124.19.118
 27.124.19.123
@@ -2177,6 +2190,7 @@ api.gamsterb.ink/guard-launcher-result
 31.57.65.16
 31.58.216.211
 31.58.226.99
+31.59.220.46
 31.70.151.166
 31.76.10.80
 31.76.87.155
@@ -2196,6 +2210,7 @@ api.gamsterb.ink/guard-launcher-result
 34.97.163.9
 34.128.122.8
 34.150.25.92
+34.150.87.233
 34.160.200.132
 34.171.40.53
 35.198.236.64
@@ -2955,6 +2970,7 @@ api.gamsterb.ink/guard-launcher-result
 38.55.252.64
 38.55.252.108
 38.55.252.181
+38.55.254.140
 38.58.58.247
 38.60.157.55
 38.60.157.200
@@ -3040,6 +3056,7 @@ api.gamsterb.ink/guard-launcher-result
 39.107.106.59
 39.107.243.187
 39.108.48.11
+39.108.106.149
 39.109.63.48
 39.109.63.233
 39.109.101.65
@@ -3153,6 +3170,7 @@ api.gamsterb.ink/guard-launcher-result
 43.242.130.130
 43.247.132.175
 43.248.9.37
+43.250.54.169
 43.251.224.148
 43.251.227.251
 43.254.164.56
@@ -3194,6 +3212,7 @@ api.gamsterb.ink/guard-launcher-result
 45.77.15.189
 45.77.24.71
 45.77.40.17
+45.77.234.20
 45.77.252.168
 45.78.65.30
 45.79.139.120
@@ -3201,6 +3220,7 @@ api.gamsterb.ink/guard-launcher-result
 45.83.85.0
 45.83.85.66
 45.83.85.72
+45.83.87.236
 45.86.61.228
 45.86.68.104
 45.92.29.83
@@ -3275,6 +3295,7 @@ api.gamsterb.ink/guard-launcher-result
 45.207.231.22
 45.221.118.36
 46.4.113.253
+46.16.34.218
 46.19.136.212
 46.101.19.179
 46.183.27.170
@@ -3337,6 +3358,8 @@ api.gamsterb.ink/guard-launcher-result
 47.243.105.170
 47.245.105.91
 47.252.102.108
+47.253.33.120
+47.253.45.222
 47.253.46.171
 47.253.69.182
 47.253.190.74
@@ -3370,6 +3393,7 @@ api.gamsterb.ink/guard-launcher-result
 51.81.211.97
 51.89.40.120
 51.194.112.15
+51.194.112.160
 51.195.44.88
 52.15.39.66
 52.74.22.194
@@ -3465,6 +3489,7 @@ api.gamsterb.ink/guard-launcher-result
 64.177.42.200
 64.177.59.135
 64.188.17.213
+64.204.80.124
 64.224.17.47
 64.224.17.63
 64.224.17.80
@@ -3517,6 +3542,7 @@ api.gamsterb.ink/guard-launcher-result
 72.249.202.185
 74.1.207.17
 74.81.48.172
+74.222.12.19
 76.13.169.197
 77.42.15.133
 77.42.39.177
@@ -3526,6 +3552,8 @@ api.gamsterb.ink/guard-launcher-result
 78.111.102.115
 78.157.214.70
 78.232.58.49
+79.108.216.247
+79.109.35.49
 79.143.186.94
 80.78.24.102
 80.90.189.238
@@ -3551,6 +3579,7 @@ api.gamsterb.ink/guard-launcher-result
 82.29.131.60
 82.40.56.97
 82.41.66.5
+82.41.66.31
 82.41.66.110
 82.41.66.150
 82.47.0.117
@@ -3634,6 +3663,7 @@ api.gamsterb.ink/guard-launcher-result
 85.189.41.16
 85.189.41.175
 85.189.59.108
+85.189.67.207
 85.189.122.112
 85.193.69.250
 85.215.52.212
@@ -3906,6 +3936,7 @@ api.gamsterb.ink/guard-launcher-result
 92.255.57.253
 92.255.57.254
 93.127.160.246
+93.152.212.244
 93.152.214.96
 93.152.214.134
 93.152.214.168
@@ -3945,6 +3976,7 @@ api.gamsterb.ink/guard-launcher-result
 101.33.233.9
 101.33.244.27
 101.34.61.25
+101.34.204.49
 101.34.205.108
 101.34.219.251
 101.35.21.242
@@ -3990,6 +4022,7 @@ api.gamsterb.ink/guard-launcher-result
 103.45.68.143
 103.45.68.225
 103.45.68.234
+103.46.184.53
 103.46.184.54
 103.46.184.57
 103.47.192.68
@@ -4065,6 +4098,7 @@ api.gamsterb.ink/guard-launcher-result
 103.194.104.236
 103.194.104.237
 103.194.185.19
+103.194.185.20
 103.194.185.22
 103.205.58.66
 103.212.187.190
@@ -4078,6 +4112,7 @@ api.gamsterb.ink/guard-launcher-result
 103.231.59.83
 103.232.93.45
 103.236.63.9
+103.236.63.120
 103.236.72.126
 103.236.72.168
 103.236.80.53
@@ -4104,6 +4139,7 @@ api.gamsterb.ink/guard-launcher-result
 104.223.50.72
 104.223.55.96
 104.233.148.208
+104.233.192.21
 104.233.193.229
 104.233.207.18
 104.248.55.136
@@ -4179,6 +4215,7 @@ api.gamsterb.ink/guard-launcher-result
 107.175.137.83
 107.175.206.100
 107.182.130.46
+108.61.252.206
 108.62.161.51
 108.62.161.202
 108.165.20.205
@@ -4199,6 +4236,7 @@ api.gamsterb.ink/guard-launcher-result
 109.66.243.154
 109.73.173.185
 109.120.178.219
+109.121.61.86
 109.123.250.22
 109.206.245.20
 109.238.87.4
@@ -4209,6 +4247,10 @@ api.gamsterb.ink/guard-launcher-result
 110.42.238.147
 110.42.242.39
 111.68.4.13
+111.68.8.82
+111.68.8.84
+111.68.8.85
+111.68.8.86
 111.68.15.53
 111.92.240.123
 111.92.242.133
@@ -4280,6 +4322,7 @@ api.gamsterb.ink/guard-launcher-result
 117.72.218.179
 117.72.220.70
 117.72.220.212
+117.72.221.124
 117.78.2.10
 118.24.71.113
 118.25.45.66
@@ -4345,6 +4388,7 @@ api.gamsterb.ink/guard-launcher-result
 122.51.155.167
 122.51.159.219
 122.51.168.18
+122.51.179.90
 122.51.183.32
 122.51.223.168
 122.51.248.170
@@ -4390,6 +4434,7 @@ api.gamsterb.ink/guard-launcher-result
 124.221.180.29
 124.221.210.109
 124.221.243.157
+124.222.8.47
 124.222.22.238
 124.222.69.132
 124.222.77.133
@@ -4503,6 +4548,7 @@ api.gamsterb.ink/guard-launcher-result
 136.0.213.45
 136.65.10.92
 136.80.143.213
+136.85.83.90
 136.86.179.31
 136.87.175.89
 136.90.0.174
@@ -4527,6 +4573,7 @@ api.gamsterb.ink/guard-launcher-result
 138.2.76.63
 138.2.94.199
 138.68.47.236
+138.226.247.200
 139.5.202.178
 139.5.202.179
 139.5.202.180
@@ -4610,6 +4657,7 @@ api.gamsterb.ink/guard-launcher-result
 146.19.216.134
 146.56.198.215
 146.103.50.217
+146.190.98.251
 147.90.13.135
 147.90.205.30
 147.90.205.97
@@ -4805,6 +4853,7 @@ api.gamsterb.ink/guard-launcher-result
 154.36.168.246
 154.36.172.236
 154.36.174.32
+154.36.177.11
 154.36.182.115
 154.36.188.133
 154.36.188.208
@@ -4825,6 +4874,7 @@ api.gamsterb.ink/guard-launcher-result
 154.88.65.192
 154.89.148.84
 154.89.183.140
+154.91.4.38
 154.94.226.26
 154.94.237.118
 154.94.237.203
@@ -5109,10 +5159,12 @@ api.gamsterb.ink/guard-launcher-result
 156.239.40.216
 156.239.47.73
 156.239.51.144
+156.239.51.213
 156.239.225.49
 156.239.225.137
 156.239.236.42
 156.239.236.202
+156.240.51.34
 156.240.52.250
 156.240.52.251
 156.240.54.217
@@ -5151,6 +5203,7 @@ api.gamsterb.ink/guard-launcher-result
 159.195.78.233
 159.195.104.248
 159.198.36.181
+159.223.45.216
 159.253.120.87
 160.22.79.159
 160.22.79.254
@@ -5182,6 +5235,7 @@ api.gamsterb.ink/guard-launcher-result
 162.35.41.220
 162.35.49.250
 162.35.55.112
+162.35.97.79
 162.35.99.94
 162.35.242.184
 162.55.55.194
@@ -5196,6 +5250,7 @@ api.gamsterb.ink/guard-launcher-result
 163.47.135.85
 163.52.128.74
 163.52.135.48
+163.61.75.14
 163.128.141.86
 164.92.126.56
 164.152.166.75
@@ -5214,9 +5269,11 @@ api.gamsterb.ink/guard-launcher-result
 165.232.167.117
 166.0.22.233
 166.0.23.89
+166.0.25.5
 166.0.25.106
 166.0.25.143
 166.0.25.193
+166.0.26.225
 166.0.27.228
 166.1.61.46
 166.88.7.215
@@ -5366,8 +5423,10 @@ api.gamsterb.ink/guard-launcher-result
 182.16.61.92
 182.16.61.93
 182.16.61.94
+182.16.68.154
 182.16.68.155
 182.16.68.156
+182.16.68.158
 182.16.69.130
 182.16.69.131
 182.16.69.132
@@ -5472,6 +5531,7 @@ api.gamsterb.ink/guard-launcher-result
 185.227.108.10
 185.227.152.37
 185.227.152.69
+185.242.3.24
 185.242.235.141
 185.242.235.224
 185.243.115.192
@@ -5511,6 +5571,7 @@ api.gamsterb.ink/guard-launcher-result
 186.244.247.97
 186.244.247.100
 186.244.247.134
+186.244.247.190
 187.52.42.124
 187.53.82.16
 187.53.107.150
@@ -5546,6 +5607,8 @@ api.gamsterb.ink/guard-launcher-result
 191.40.46.50
 191.96.39.33
 191.124.5.20
+191.124.172.41
+191.124.172.42
 191.217.210.1
 191.218.224.71
 191.223.217.212
@@ -5607,6 +5670,7 @@ api.gamsterb.ink/guard-launcher-result
 192.252.189.78
 192.253.229.28
 192.253.229.113
+192.253.235.35
 192.255.172.161
 192.255.175.51
 192.255.175.231
@@ -5644,6 +5708,7 @@ api.gamsterb.ink/guard-launcher-result
 195.72.191.242
 195.123.217.196
 195.128.248.38
+195.177.94.22
 195.177.94.59
 195.178.110.193
 195.178.110.200
@@ -5688,6 +5753,7 @@ api.gamsterb.ink/guard-launcher-result
 200.222.234.88
 202.60.232.22
 202.61.84.142
+202.61.135.164
 202.61.157.160
 202.61.160.144
 202.61.160.178
@@ -5726,6 +5792,7 @@ api.gamsterb.ink/guard-launcher-result
 204.44.67.148
 204.44.74.44
 204.57.33.104
+204.57.33.105
 204.57.36.65
 204.77.130.34
 204.115.200.60
@@ -5741,6 +5808,7 @@ api.gamsterb.ink/guard-launcher-result
 204.194.51.187
 204.194.52.49
 204.194.54.78
+205.172.160.72
 205.234.170.95
 205.234.170.172
 206.119.160.138
@@ -5784,6 +5852,7 @@ api.gamsterb.ink/guard-launcher-result
 207.148.119.241
 207.180.29.208
 207.244.246.189
+207.246.125.147
 208.87.201.95
 208.92.93.68
 208.92.93.69
@@ -5798,6 +5867,7 @@ api.gamsterb.ink/guard-launcher-result
 209.90.225.36
 209.90.225.37
 209.90.225.38
+209.99.185.9
 209.99.188.105
 209.99.189.122
 209.99.191.42

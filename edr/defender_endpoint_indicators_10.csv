@@ -1,4 +1,68 @@
 IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+DomainName,img.artex.games,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [Partner threat intel],,,,,True
+DomainName,imk.louislu.tech,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,inv2bullish.xyz,,Block,High,ARTEX lure,ARTEX lure - Recruitment-lure domain [HackForLab],,,,,True
+DomainName,ip.truel1.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,it-pom-truenas-02.cloud.c1vhosting.it,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,it.huize.asia,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,ivorydale.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,j.161886.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [Partner threat intel],,,,,True
+DomainName,jaeger-wx.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-19 [Partner threat intel],,,,,True
+DomainName,jdbd04026.dwallterd2.work,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,jellyfish-download.artex-studios.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel],,,,,True
+DomainName,jiaheyipinzhou.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,jienn.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,jimini.zeabur.app,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,jiqinet.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-12 [Partner threat intel],,,,,True
+DomainName,jk.dollars.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [Partner threat intel],,,,,True
+DomainName,joinaztec.xyz,,Block,High,ARTEX lure,ARTEX lure - Recruitment-lure domain [HackForLab],,,,,True
+DomainName,joineigencloud.xyz,,Block,High,ARTEX lure,ARTEX lure - Recruitment-lure domain [HackForLab],,,,,True
+DomainName,journal.resezido.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,jpyc.xyz,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [Partner threat intel],,,,,True
+DomainName,jsoncenter.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,jump.seo-baidu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-22 [Partner threat intel],,,,,True
+DomainName,juniperholm.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-23 [Partner threat intel],,,,,True
+DomainName,jxx.zeabur.app,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,jz1.byab.cnmbgov.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [Partner threat intel],,,,,True
+DomainName,ka.nyyl.uk,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,kaifa.hundun.ink,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,kaleworth.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,kefu.bguicxgh.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,kill.catovo.online,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,km.hebaodan.me,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,knowledge.resezido.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,kong.byabfh.zhaisir.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-19 [Partner threat intel],,,,,True
+DomainName,ks.byab.cnmbgov.cn,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [Partner threat intel],,,,,True
+DomainName,ks.cibfaic.quest,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [Partner threat intel],,,,,True
+DomainName,l.kills.ccwu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [Partner threat intel],,,,,True
+DomainName,lab.maligo.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,lanmao666.com,,Block,High,ARTEX c2,ARTEX c2 - C&C / malware activity [HackForLab],,,,,True
+DomainName,lanmao666.xyz,,Block,High,ARTEX c2,ARTEX c2 - C&C / malware activity [HackForLab],,,,,True
+DomainName,larksprucelean.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,lib.hundun.ink,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,lilia.pdnx.fr,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,linkapi.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,ll1.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll1.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll2.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,ll2.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
+DomainName,ll3.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll3.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll4.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll4.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll5.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll5.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,ll6.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+DomainName,ll6.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll7.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll7.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll8.91129.eu.cc,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll8.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,ll9.kast032115.icu,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+DomainName,lobe.hundun.ink,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [Partner threat intel],,,,,True
+DomainName,log.xmxcode.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-27 [Partner threat intel],,,,,True
+DomainName,luck.dpmz.top,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-16 [Partner threat intel],,,,,True
+DomainName,luckyadmin.rx989.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 DomainName,lv-app.trademark.et,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 DomainName,mail.stm001.site,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 DomainName,mall.mingchishiye.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
@@ -232,6 +296,7 @@ DomainName,www.aidog.lol,,Block,High,ARTEX console,ARTEX console - Dedicated dom
 DomainName,www.alyticsseo.fit,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 DomainName,www.artesanias1.vip,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 DomainName,www.artex-bhdev.is-a.si,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-07 [Partner threat intel],,,,,True
+DomainName,www.artex-clin.com,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel],,,,,True
 DomainName,www.artex-preview.carpetbazar.org,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-04 [Partner threat intel],,,,,True
 DomainName,www.artex.chat,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-18 [Partner threat intel],,,,,True
 DomainName,www.artex.lima-os.de,,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-10 [Partner threat intel],,,,,True
@@ -347,6 +412,7 @@ Url,http://39.96.205.8:9001/artex-ymh-probe/server/reverse_e2e_test.go,,Block,Hi
 Url,http://45.251.240.174:8080/ARTEX-Friend/ARTEX/artex.exe,,Block,High,ARTEX payload-url,ARTEX payload-url - confidence n/a; updated 2026-11-19 [Partner threat intel],,,,,True
 Url,http://45.251.240.174:8080/ARTEX-Friend/ARTEX/skills/shell-handler.md,,Block,High,ARTEX payload-url,ARTEX payload-url - confidence n/a; updated 2026-11-21 [Partner threat intel],,,,,True
 Url,http://45.251.240.174:8080/ARTEX-SPIN/ARTEX/artex.exe,,Block,High,ARTEX payload-url,ARTEX payload-url - confidence n/a; updated 2026-11-21 [Partner threat intel],,,,,True
+Url,http://5.42.127.21:8000/artex-v071-code.diff,,Block,High,ARTEX payload-url,ARTEX payload-url - confidence n/a; updated 2026-12-19 [Partner threat intel],,,,,True
 Url,http://8.219.82.21/yuze-Windows-X64.exe,,Block,High,ARTEX payload,ARTEX payload - Payload / C2 [HackForLab],,,,,True
 Url,https://api.gamsterb.ink/guard-install-log,,Block,High,ARTEX payload,ARTEX payload - Payload / C2 beacon [HackForLab],,,,,True
 Url,https://api.gamsterb.ink/guard-launcher-result,,Block,High,ARTEX payload,ARTEX payload - Payload / C2 beacon [HackForLab],,,,,True
@@ -417,6 +483,7 @@ IpAddress,220.255.32.4,2027-03-01T00:00:00.0Z,Audit,Low,ARTEX monitor console,AR
 IpAddress,221.146.68.107,2027-03-01T00:00:00.0Z,Audit,Low,ARTEX monitor historical,ARTEX historical - Historical - verify against current telemetry (likely Korean ISP) [Barracuda via dev.to],,,,,False
 IpAddress,2a09:bac1:7680:3d0::26b:5b,2027-03-01T00:00:00.0Z,Audit,Low,ARTEX monitor shared-egress,ARTEX shared-egress - Cloudflare WARP IPv6 egress (2a09:bac0::/29) - NEVER hard block [Barracuda via dev.to],,,,,False
 DomainName,art-tis.stark-its.de,,Audit,Low,ARTEX monitor console,ARTEX console - Cert CN on ARTEX console 2.29.208.245 - possibly an authorized tester - monitor only [Internet scan 2026-12-01],,,,,False
+DomainName,artex-b.magehand.net,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-20 [Partner threat intel],,,,,False
 DomainName,artex-cn.zhangxuemin.work,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
 DomainName,artex-crypto.shiplyx.net,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-12 [Partner threat intel],,,,,False
 DomainName,artex-demo.mhtsec.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-25 [Partner threat intel],,,,,False
@@ -432,70 +499,3 @@ DomainName,artex.315600.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-co
 DomainName,artex.4oi.site,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-18 [Partner threat intel],,,,,False
 DomainName,artex.5117888.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
 DomainName,artex.534321.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.567779.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.660202.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-17 [Partner threat intel],,,,,False
-DomainName,artex.6orim.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.766544.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.779776.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.989995.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.actions.cc.cd,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.ad-unifiedhost.org,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-15 [Partner threat intel],,,,,False
-DomainName,artex.aebot.top,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.aeofarm.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.ahssjmhmc.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.aichibanana.tech,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.aihots.cc.cd,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.akongjoget888.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.almy.ccwu.cc,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-10 [Partner threat intel],,,,,False
-DomainName,artex.amenofisch.dev,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.aokihotaru.gay,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.aoyinai.tv,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.apps.testsprep.online,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.aula.nordvela-lab.online,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.aurynova.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-18 [Partner threat intel],,,,,False
-DomainName,artex.back404.us.ci,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.btorn.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.bug.team,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-17 [Partner threat intel],,,,,False
-DomainName,artex.bygame.online,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.bytcloud.org,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.bytegrep.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.chipha.de,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.citruslink.cn,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-21 [Partner threat intel],,,,,False
-DomainName,artex.cloud.kubernetes.qiuqiutoken.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.cloud.kubernetes.qiuqiutoken.net,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.codecok.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.coderaai.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.connet-z.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.coreshift.dev,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.cyberialab.cloud,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.dabuguoni.me,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.daydream.click,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.de5.net,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-18 [Partner threat intel],,,,,False
-DomainName,artex.dev.scinops.ae,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.dfhkfdhfhk.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-09 [Partner threat intel],,,,,False
-DomainName,artex.djkang.dev,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.dku.digital,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.dollars.icu,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.donc.top,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.doufuhua.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.duke-kr.win,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.dynastia.work,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-12 [Partner threat intel],,,,,False
-DomainName,artex.edu082313fmk.site,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-18 [Partner threat intel],,,,,False
-DomainName,artex.ethereum-rpc.org,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-02 [Partner threat intel],,,,,False
-DomainName,artex.feith.online,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.floorltd.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-02 [Partner threat intel],,,,,False
-DomainName,artex.fukoai.xyz,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.fulldevlabs.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.gouge.dpdns.org,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.gsn-security.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-18 [Partner threat intel],,,,,False
-DomainName,artex.hash-agent.cn,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-15 [Partner threat intel],,,,,False
-DomainName,artex.hfgjjkrewjk.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-11 [Partner threat intel],,,,,False
-DomainName,artex.hongpengai.cloud,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.hubzzs.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.id,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-08 [Partner threat intel],,,,,False
-DomainName,artex.ilustro.co,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-09 [Partner threat intel],,,,,False
-DomainName,artex.intentware.cn,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.iozz.cc,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-16 [Partner threat intel],,,,,False
-DomainName,artex.juncus.org.cn,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.jymiku.com,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-12-10 [Partner threat intel],,,,,False
-DomainName,artex.kuaikuai.de,,Audit,Low,ARTEX monitor low-confidence,ARTEX low-confidence - confidence Low; updated 2026-11-10 [Partner threat intel],,,,,False

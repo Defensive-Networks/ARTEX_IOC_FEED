@@ -1,4 +1,4 @@
-# ARTEX IOC - hosts-file format (992 domains). Source: README.md
+# ARTEX IOC - hosts-file format (996 domains). Source: README.md
 0.0.0.0 1.aao8.eu.cc
 0.0.0.0 1211.wyl1.cc.cd
 0.0.0.0 123.wyl1.cc.cd
@@ -93,6 +93,7 @@
 0.0.0.0 art4x.988866.xyz
 0.0.0.0 artesanias1.vip
 0.0.0.0 artex-048.8-160-161-25.sslip.io
+0.0.0.0 artex-1.com
 0.0.0.0 artex-103-121-92-101.nip.io
 0.0.0.0 artex-13-140-250-179.sslip.io
 0.0.0.0 artex-64-177-59-135.sslip.io
@@ -115,6 +116,7 @@
 0.0.0.0 artex-official-website.pages.dev
 0.0.0.0 artex-panel.taildb79ba.ts.net
 0.0.0.0 artex-preview.carpetbazar.org
+0.0.0.0 artex-qy.bjfxwl.cn
 0.0.0.0 artex-target.bobdemo.top
 0.0.0.0 artex-test-panel.duckdns.org
 0.0.0.0 artex-upstream.cloudnetinfo.com
@@ -135,6 +137,7 @@
 0.0.0.0 artex.149.245.192.109.sslip.io
 0.0.0.0 artex.16.178.75.42.sslip.io
 0.0.0.0 artex.162-35-49-250.sslip.io
+0.0.0.0 artex.163.61.75.14.sslip.io
 0.0.0.0 artex.168-110-206-41.sslip.io
 0.0.0.0 artex.168.138.183.178.sslip.io
 0.0.0.0 artex.169.58.238.15.nip.io
@@ -207,8 +210,8 @@
 0.0.0.0 artex.aqwl.top
 0.0.0.0 artex.ary.my.id
 0.0.0.0 artex.astraheberg.fr
-0.0.0.0 artex.atpsec.io
 0.0.0.0 artex.audit.evmlib.com
+0.0.0.0 artex.azkoro.com
 0.0.0.0 artex.backend.top1frost.pl
 0.0.0.0 artex.baiyuanyun.cn
 0.0.0.0 artex.baldrailers.com
@@ -227,6 +230,7 @@
 0.0.0.0 artex.btx.net.br
 0.0.0.0 artex.budgetpick.online
 0.0.0.0 artex.bupang.site
+0.0.0.0 artex.byllbyll.com
 0.0.0.0 artex.bymn.cn
 0.0.0.0 artex.byteloop.tech
 0.0.0.0 artex.casa.pedrombb.me
@@ -240,6 +244,7 @@
 0.0.0.0 artex.clouddomain.dpdns.org
 0.0.0.0 artex.connectei.com.br
 0.0.0.0 artex.cwbackoffice.xyz
+0.0.0.0 artex.dabuguoni.me
 0.0.0.0 artex.daelene.top
 0.0.0.0 artex.daqg.top
 0.0.0.0 artex.darklens.report
@@ -276,8 +281,6 @@
 0.0.0.0 artex.ics.de5.net
 0.0.0.0 artex.iivo.net
 0.0.0.0 artex.kaikaixinxinhahaha.xyz
-0.0.0.0 artex.karbz.com
-0.0.0.0 artex.korevix.net
 0.0.0.0 artex.krishanharwani.com
 0.0.0.0 artex.kupaia.com
 0.0.0.0 artex.labs.ts.ai.shipgl.in
@@ -338,7 +341,6 @@
 0.0.0.0 artex.proximity.sh
 0.0.0.0 artex.qms-eu.com
 0.0.0.0 artex.razure.ink
-0.0.0.0 artex.redeem-ai.com
 0.0.0.0 artex.redshield24.com
 0.0.0.0 artex.retexbh.com
 0.0.0.0 artex.sale
@@ -378,7 +380,6 @@
 0.0.0.0 artex.trendoviz.com
 0.0.0.0 artex.ts.ro
 0.0.0.0 artex.tsunami.gt-corp.fr
-0.0.0.0 artex.tuobaoai.com
 0.0.0.0 artex.tusker.net.au
 0.0.0.0 artex.tutua16888.uk
 0.0.0.0 artex.tututu.win
@@ -425,6 +426,7 @@
 0.0.0.0 artexsecurity.ai
 0.0.0.0 artexshop.com.tr
 0.0.0.0 artextex1.com
+0.0.0.0 artexwatch.ai
 0.0.0.0 articles.pejera.com
 0.0.0.0 articles.ziruqen.com
 0.0.0.0 artixfunded.com
@@ -604,6 +606,7 @@
 0.0.0.0 j.161886.xyz
 0.0.0.0 jaeger-wx.cn
 0.0.0.0 jdbd04026.dwallterd2.work
+0.0.0.0 jellyfish-download.artex-studios.com
 0.0.0.0 jiaheyipinzhou.cn
 0.0.0.0 jienn.com
 0.0.0.0 jimini.zeabur.app
@@ -890,6 +893,7 @@
 0.0.0.0 www.alyticsseo.fit
 0.0.0.0 www.artesanias1.vip
 0.0.0.0 www.artex-bhdev.is-a.si
+0.0.0.0 www.artex-clin.com
 0.0.0.0 www.artex-preview.carpetbazar.org
 0.0.0.0 www.artex.chat
 0.0.0.0 www.artex.lima-os.de
