@@ -1,4 +1,13 @@
 IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+IpAddress,103.30.78.179,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,103.30.79.49,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Authentication' (VH Global Limited; Hong Kong) [Internet scan 2026-11-03],,,,,True
+IpAddress,103.30.194.32,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host penunjang-artex-ih0gho-44c355-103-30-194-32.sslip.io [Partner threat intel (derived)],,,,,True
+IpAddress,103.36.223.166,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+IpAddress,103.45.68.143,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
+IpAddress,103.45.68.225,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
+IpAddress,103.45.68.234,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
+IpAddress,103.46.184.53,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Internet scan 2026-12-21],,,,,True
+IpAddress,103.46.184.54,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Internet scan 2026-12-16],,,,,True
 IpAddress,103.46.184.57,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Internet scan 2026-12-16],,,,,True
 IpAddress,103.47.192.68,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [Partner threat intel],,,,,True
 IpAddress,103.48.132.2,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
@@ -75,6 +84,7 @@ IpAddress,103.194.185.19,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX c
 IpAddress,103.194.185.20,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21],,,,,True
 IpAddress,103.194.185.22,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-15],,,,,True
 IpAddress,103.205.58.66,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (TELEGLOBAL COMMUNICATION SERVICE; Singapore) [Internet scan 2026-12-15],,,,,True
+IpAddress,103.212.186.87,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.103-212-186-87.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,103.212.187.190,2027-03-01T00:00:00.0Z,Block,High,ARTEX c2,ARTEX c2 - confidence Medium; also VShell; Bottles; kill chain C2; updated 2026-11-28 [Partner threat intel],,,,,True
 IpAddress,103.212.187.220,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.103.212.187.220.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,103.213.248.181,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Gateway' (host page) (QY (JAPAN) LTD; Japan) [Internet scan 2026-11-30],,,,,True
@@ -219,6 +229,7 @@ IpAddress,110.42.215.163,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,
 IpAddress,110.42.229.253,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Tencent cloud computing (Beijing)) [Internet scan 2026-12-01],,,,,True
 IpAddress,110.42.238.147,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-19 [Partner threat intel],,,,,True
 IpAddress,110.42.242.39,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-29 [Partner threat intel],,,,,True
+IpAddress,111.68.0.130,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.111-68-0-130.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,111.68.4.13,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,111.68.8.82,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21],,,,,True
 IpAddress,111.68.8.84,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Netsec; Hong Kong) [Internet scan 2026-12-21],,,,,True
@@ -488,14 +499,3 @@ IpAddress,134.122.153.241,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX 
 IpAddress,134.122.154.59,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,134.122.154.82,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,134.122.154.156,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-17 [Partner threat intel],,,,,True
-IpAddress,134.122.154.166,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,134.122.155.170,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (CTG Server Ltd.; Hong Kong) [Internet scan 2026-12-07],,,,,True
-IpAddress,134.122.163.240,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Used with stolen cloud credentials (CTG Server) [Wiz],,,,,True
-IpAddress,134.122.169.14,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - Server artex-oob/1.0 Python/3.6.8 (CTG Server Ltd.; Hong Kong) [Internet scan 2026-12-01],,,,,True
-IpAddress,134.122.169.32,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [Partner threat intel],,,,,True
-IpAddress,134.122.173.40,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Used with stolen cloud credentials (CTG Server) [Wiz],,,,,True
-IpAddress,134.122.173.60,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Stolen credentials + wide probing/spraying (CTG Server) [Wiz],,,,,True
-IpAddress,134.122.187.26,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,134.122.189.38,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [Partner threat intel],,,,,True
-IpAddress,134.122.189.154,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
-IpAddress,134.122.189.170,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True

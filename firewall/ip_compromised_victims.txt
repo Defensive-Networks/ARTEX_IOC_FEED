@@ -1,5 +1,5 @@
 # ARTEX IOC feed - COMPROMISED VICTIM HOSTS - servers ARTEX broke into or backdoored; may be attacker-controlled. Treat as high risk: alert, and block if you have no business need to reach them
-# data as of 2026-12-21 - 532 entries
+# data as of 2026-12-22 - 532 entries
 # Source attribution and tier meanings: see README.md
 5.189.134.200
 14.225.198.174

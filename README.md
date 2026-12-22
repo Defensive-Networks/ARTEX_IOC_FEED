@@ -2,7 +2,7 @@
 
 Block and detect **ARTEX**, the open-source AI "autonomous pentest" framework that criminal and state-aligned groups now use to break into companies (FBI FLASH-20261113-001). This repo turns ARTEX indicators from our commercial threat-intelligence partner, every public ARTEX indicator, and our own triage of internet scan data into files you can load straight into the security tools you already have.
 
-Maintained by **Defensive Networks**. Last update: **2026-12-21**.
+Maintained by **Defensive Networks**. Last update: **2026-12-22**.
 
 ## Start here: pick your tool
 
@@ -27,9 +27,9 @@ Each folder has a README with click-by-click steps.
 
 | Tier | Meaning | What to do | Count |
 |---|---|---|---|
-| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan triage, our threat-intelligence partner, or public reporting from the FBI, Microsoft, Wiz, and others | Block | 3,903 IPs, 996 domains, 18 URLs, 14 file hashes |
+| **block** | ARTEX attack consoles, command-and-control, malware hosts, and attacker servers, confirmed by our scan triage, our threat-intelligence partner, or public reporting from the FBI, Microsoft, Wiz, and others | Block | 3,922 IPs, 1,226 domains, 18 URLs, 14 file hashes |
 | **block_ranges** | /24 network ranges packed with ARTEX consoles | Block on WAF; review before blocking outbound | 25 ranges |
-| **monitor** | Shared addresses (VPN exits, proxies, big-cloud IPs, Cloudflare WARP) and low-confidence ARTEX hostnames | Log or alert only. **Never block** | 56 IPs/ranges, 218 domains |
+| **monitor** | Shared addresses (VPN exits, proxies, big-cloud IPs, Cloudflare WARP) and low-confidence ARTEX hostnames | Log or alert only. **Never block** | 56 IPs/ranges, 134 domains |
 | **compromised** | **Victim hosts, high risk.** Third-party servers ARTEX broke into or backdoored (we found ARTEX-pushed images, accounts, or write-probes on them). They may now be attacker-controlled | Alert on any traffic to or from them. Block if you have no business need to reach them | 532 IPs |
 
 Beyond IPs, domains, and hashes, the repo also covers ARTEX tool user-agents, webshell headers, probe URLs, TLS (JA4) fingerprints, backdoored Docker images, and the files and accounts ARTEX leaves behind. Those are in the WAF rules, SIEM queries, Sigma rules, and [`hunting/`](hunting/README.md).

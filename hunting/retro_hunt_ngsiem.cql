@@ -1,7 +1,7 @@
 // ARTEX retro-hunt - CrowdStrike Falcon Next-Gen SIEM / LogScale. Set the time picker to 90 days.
 // First upload hunting/hunt_all_indicators.csv as a lookup file named artex_hunt_all_indicators.csv
 // (Next-Gen SIEM > Lookup files). Re-upload it after each feed update. Run one numbered query at a time.
-// data as of 2026-12-21
+// data as of 2026-12-22
 
 // 1. Network connections to or from any listed IP, every tier
 #event_simpleName=/^(NetworkConnectIP4|NetworkReceiveAcceptIP4)$/

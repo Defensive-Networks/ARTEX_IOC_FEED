@@ -32,6 +32,7 @@ indicator,tier,category,description
 3.36.106.91/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 3.38.115.215/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 3.136.234.44/32,block,artex-console,X-Artex-UI-Revision; redirect to artex.w0x7ce.eu (host page) (Amazon Technologies Inc.; United States)
+3.137.164.74/32,block,artex-console,IP behind partner-listed ARTEX host artex.3-137-164-74.sslip.io
 5.39.13.16/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 5.39.13.17/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 5.39.13.18/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
@@ -93,6 +94,7 @@ indicator,tier,category,description
 13.48.85.88/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 13.70.6.65/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 13.140.39.150/32,block,artex-console,X-Artex-Auth (Contabo GmbH; United States)
+13.140.71.41/32,block,artex-console,IP behind partner-listed ARTEX host artex.13.140.71.41.sslip.io
 13.140.85.230/32,block,artex-console,X-Artex-Auth header (Cloud Software - FZCO; United States)
 13.140.211.216/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 13.140.218.42/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -196,6 +198,7 @@ indicator,tier,category,description
 31.76.10.80/32,block,artex-console,IP behind partner-listed ARTEX host artex.31-76-10-80.sslip.io
 31.76.87.155/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 31.77.229.35/32,block,artex-host,ARTEX server (Storm-3358)
+31.192.106.21/32,block,artex-console,IP behind partner-listed ARTEX host artex.31-192-106-21.sslip.io
 31.207.4.75/32,block,artex-console,realm 'ARTEX' (Trunk Networks LTD; United States)
 31.222.250.35/32,block,artex-console,realm 'ARTEX DB panel'; Server artex-dbpanel/1.0 Python/3.13.5 (Xyber Wave Trade Marketing - F; Russian Federation)
 34.21.136.140/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1136,6 +1139,7 @@ indicator,tier,category,description
 43.160.227.109/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 43.163.80.162/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 43.163.85.127/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+43.163.92.32/32,block,artex-console,IP behind partner-listed ARTEX host artex.43.163.92.32.sslip.io
 43.163.115.225/32,block,artex-console,realm 'ARTEX' (port 80) (Tencent Building; Kejizhongyi Av; Singapore)
 43.163.198.212/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 43.163.206.17/32,block,artex-infrastructure,confidence Medium; updated 2026-11-17
@@ -1238,6 +1242,7 @@ indicator,tier,category,description
 45.134.9.248/32,block,artex-console,X-Artex-Auth header (Latitude (former Maxihost); Mexico)
 45.135.148.31/32,block,artex-console,realm 'artex restricted' (Shared Assignment; Canada)
 45.135.237.52/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
+45.137.222.52/32,block,artex-console,IP behind partner-listed ARTEX host artex.45-137-222-52.sslip.io
 45.145.228.25/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 45.150.33.185/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 45.152.64.127/32,block,artex-c2,confidence Medium; also CobaltStrike; kill chain C2; updated 2026-12-01
@@ -1296,6 +1301,7 @@ indicator,tier,category,description
 45.207.231.19/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 45.207.231.22/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 45.221.118.36/32,block,artex-console,Server: artex header (port 8443) (Cloudie Limited; Hong Kong)
+46.4.38.224/32,block,artex-console,IP behind partner-listed ARTEX host artex.46-4-38-224.sslip.io
 46.4.113.253/32,block,artex-console,realm 'ARTEX' (Hetzner Online GmbH; Germany)
 46.16.34.218/32,block,artex-console,X-Artex-Auth header (ALEXHOST SRL; Russian Federation)
 46.19.136.212/32,block,artex-console,realm 'ARTEX Operator Reports'; Server ArtexDash/1.0 Python/3.12.3 (Private Layer INC; Switzerland)
@@ -1390,6 +1396,7 @@ indicator,tier,category,description
 49.235.137.92/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 49.247.40.106/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 50.17.15.138/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+51.21.169.175/32,block,artex-console,IP behind partner-listed ARTEX host artex.51.21.169.175.sslip.io
 51.68.100.122/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 51.77.57.19/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 51.79.89.20/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -1434,6 +1441,7 @@ indicator,tier,category,description
 62.60.226.185/32,block,artex-console,realm 'ARTEX' (port 80) (FEMO IT SOLUTIONS LIMITED; Germany)
 62.83.68.223/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 62.83.72.151/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+62.84.178.192/32,block,artex-console,IP behind partner-listed ARTEX host artex.62.84.178.192.sslip.io
 62.164.130.103/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 62.164.130.104/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 62.164.130.105/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
@@ -2027,6 +2035,7 @@ indicator,tier,category,description
 103.7.136.122/32,block,artex-console,X-Artex-Auth header (UberGlobal UBRSYD-PA; Australia)
 103.11.77.59/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 103.12.149.48/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+103.24.218.192/32,block,artex-console,IP behind partner-listed ARTEX host artex.103-24-218-192.sslip.io
 103.27.80.145/32,monitor,cloud-shared,Stolen credentials (NTT)
 103.30.78.179/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 103.30.79.49/32,block,artex-console,realm 'ARTEX Authentication' (VH Global Limited; Hong Kong)
@@ -2115,6 +2124,7 @@ indicator,tier,category,description
 103.194.185.20/32,block,artex-console,X-Artex-Auth header (Netsec; Hong Kong)
 103.194.185.22/32,block,artex-console,X-Artex-Auth header (Netsec; Hong Kong)
 103.205.58.66/32,block,artex-console,X-Artex-Auth header (TELEGLOBAL COMMUNICATION SERVICE; Singapore)
+103.212.186.87/32,block,artex-console,IP behind partner-listed ARTEX host artex.103-212-186-87.sslip.io
 103.212.187.190/32,block,artex-c2,confidence Medium; also VShell; Bottles; kill chain C2; updated 2026-11-28
 103.212.187.220/32,block,artex-console,IP behind partner-listed ARTEX host artex.103.212.187.220.sslip.io
 103.213.248.181/32,block,artex-console,realm 'ARTEX Gateway' (host page) (QY (JAPAN) LTD; Japan)
@@ -2265,6 +2275,7 @@ indicator,tier,category,description
 110.42.229.253/32,block,artex-console,realm 'ARTEX' (Tencent cloud computing (Beijing))
 110.42.238.147/32,block,artex-infrastructure,confidence Medium; updated 2026-11-19
 110.42.242.39/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
+111.68.0.130/32,block,artex-console,IP behind partner-listed ARTEX host artex.111-68-0-130.sslip.io
 111.68.4.13/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 111.68.8.82/32,block,artex-console,X-Artex-Auth header (Netsec; Hong Kong)
 111.68.8.84/32,block,artex-console,X-Artex-Auth header (Netsec; Hong Kong)
@@ -2599,6 +2610,7 @@ indicator,tier,category,description
 138.2.76.63/32,block,artex-infrastructure,confidence Medium; updated 2026-11-29
 138.2.94.199/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 138.68.47.236/32,block,artex-console,realm 'ARTEX' (DigitalOcean; LLC)
+138.226.237.113/32,block,artex-console,IP behind partner-listed ARTEX host artex.138.226.237.113.sslip.io
 138.226.247.200/32,block,artex-console,realm 'ARTEX' (Sollutium-NL SOLLUTIUM EU Sp z.o; Switzerland)
 139.5.202.178/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 139.5.202.179/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
@@ -2875,6 +2887,7 @@ indicator,tier,category,description
 154.23.174.133/32,block,artex-console,realm 'ARTEX' (port 15632) (KURUN CLOUD INC; United States)
 154.26.214.22/32,block,artex-console,realm 'ARTEX' (KURUN CLOUD INC; United States)
 154.26.214.75/32,block,artex-console,realm 'ARTEX' (Cogent Communications; LLC)
+154.31.223.206/32,block,artex-console,IP behind partner-listed ARTEX host artex.154.31.223.206.sslip.io
 154.36.158.34/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27 | realm 'ARTEX Browser' (NetLab Global; United States)
 154.36.159.18/32,block,artex-console,X-Artex-Auth header (NetLab Global; United States)
 154.36.166.238/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3392,11 +3405,13 @@ indicator,tier,category,description
 173.214.161.109/32,block,artex-console,realm 'ARTEX' (Interserver; Inc; United States)
 173.231.196.34/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 173.249.7.82/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+173.249.25.166/32,block,artex-console,IP behind partner-listed ARTEX host artex.173.249.25.166.sslip.io
 173.249.200.192/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 173.249.205.105/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 173.249.205.139/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 173.249.220.107/32,block,artex-console,realm 'ARTEX' (tzulo; inc.)
 173.254.232.9/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
+174.138.72.4/32,block,artex-console,IP behind partner-listed ARTEX host artex-174-138-72-4.sslip.io
 174.138.181.250/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 175.41.25.250/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 175.178.126.17/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
@@ -3423,6 +3438,7 @@ indicator,tier,category,description
 179.43.138.204/32,block,artex-infrastructure,confidence Medium; updated 2026-11-28
 179.43.183.154/32,block,artex-console,IP behind partner-listed ARTEX host artex.179.43.183.154.sslip.io
 179.199.199.61/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
+179.236.78.125/32,block,artex-console,IP behind partner-listed ARTEX host artex.179.236.78.125.sslip.io
 180.178.33.162/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 180.178.33.163/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
 180.178.33.164/32,block,artex-infrastructure,confidence Medium; updated 2026-11-27
@@ -3644,6 +3660,7 @@ indicator,tier,category,description
 191.40.41.236/32,block,artex-console,redirect to an artex.* host (port 80) (Eons Data Communications Limited; Brazil)
 191.40.46.50/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 191.96.39.33/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01 | Server ARTEX-Gateway/2.0 Python/3.10.12 (Company 64d34521K7wWDTwy; United States)
+191.96.79.244/32,block,artex-console,IP behind partner-listed ARTEX host artex.191-96-79-244.sslip.io
 191.124.5.20/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 191.124.172.41/32,block,artex-console,X-Artex-Auth header (FASTMOS CO.; LIMITED; Chile)
 191.124.172.42/32,block,artex-console,X-Artex-Auth header (FASTMOS CO.; LIMITED; Chile)
@@ -3657,6 +3674,7 @@ indicator,tier,category,description
 192.3.180.150/32,block,artex-infrastructure,confidence Medium; updated 2026-11-26
 192.3.250.135/32,block,artex-infrastructure,confidence Medium; updated 2026-11-25
 192.6.83.253/32,block,artex-console,realm 'ARTEX' (Internet Utilities NA LLC; United States)
+192.25.102.209/32,block,artex-console,IP behind partner-listed ARTEX host artex.192-25-102-209.sslip.io
 192.25.102.243/32,block,artex-console,realm 'ARTEX' (Internet Utilities NA LLC; United States)
 192.25.102.244/32,block,artex-console,realm 'ARTEX' (Internet Utilities NA; United States)
 192.74.254.37/32,block,artex-operator-service,ARTEX-C2 listener up (PEG TECH INC; United States)
@@ -3724,6 +3742,7 @@ indicator,tier,category,description
 193.134.208.92/32,block,artex-infrastructure,confidence Medium; updated 2026-11-30
 193.134.209.179/32,block,artex-infrastructure,confidence Medium; updated 2026-11-24
 193.134.210.207/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
+193.148.56.103/32,block,artex-console,IP behind partner-listed ARTEX host artex.193.148.56.103.sslip.io
 193.148.57.99/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 193.149.129.43/32,block,artex-infrastructure,confidence Medium; updated 2026-12-01
 193.160.32.138/32,block,artex-c2,confidence Medium; also CobaltStrike; VShell; Bottles; kill chain C2; updated 2026-11-28

@@ -1,4 +1,12 @@
 IndicatorType,IndicatorValue,ExpirationTime,Action,Severity,Title,Description,RecommendedActions,RbacGroups,Category,MitreTechniques,GenerateAlert
+IpAddress,68.64.177.188,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
+IpAddress,68.64.179.48,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 | redirect to artex.68.64.179.48.nip.io (PacketExchange; Inc) [Partner threat intel; Internet scan 2026-12-01],,,,,True
+IpAddress,68.64.179.180,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
+IpAddress,68.68.250.114,2027-03-01T00:00:00.0Z,Block,High,ARTEX host,ARTEX host - ARTEX operator host [Wiz],,,,,True
+IpAddress,68.164.4.152,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
+IpAddress,68.164.5.89,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Internet Utilities NA; United States) [Internet scan 2026-12-11],,,,,True
+IpAddress,68.164.5.119,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Internet Utilities NA; United States) [Internet scan 2026-12-11],,,,,True
+IpAddress,68.166.169.20,2027-03-01T00:00:00.0Z,Block,High,ARTEX attacker-vps,ARTEX attacker-vps - Used with stolen cloud credentials (FDCservers) [Wiz],,,,,True
 IpAddress,68.183.117.152,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.68.183.117.152.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,69.8.140.143,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (ByteVirt LLC; United States) [Internet scan 2026-12-07],,,,,True
 IpAddress,69.12.78.58,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
@@ -490,12 +498,4 @@ IpAddress,102.220.163.200,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure
 IpAddress,103.7.136.122,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (UberGlobal UBRSYD-PA; Australia) [Internet scan 2026-12-18],,,,,True
 IpAddress,103.11.77.59,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,103.12.149.48,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
-IpAddress,103.30.78.179,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,103.30.79.49,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX Authentication' (VH Global Limited; Hong Kong) [Internet scan 2026-11-03],,,,,True
-IpAddress,103.30.194.32,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host penunjang-artex-ih0gho-44c355-103-30-194-32.sslip.io [Partner threat intel (derived)],,,,,True
-IpAddress,103.36.223.166,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
-IpAddress,103.45.68.143,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
-IpAddress,103.45.68.225,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
-IpAddress,103.45.68.234,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
-IpAddress,103.46.184.53,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Internet scan 2026-12-21],,,,,True
-IpAddress,103.46.184.54,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (LANDUPS LIMITED; Hong Kong) [Internet scan 2026-12-16],,,,,True
+IpAddress,103.24.218.192,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.103-24-218-192.sslip.io [Partner threat intel (derived)],,,,,True

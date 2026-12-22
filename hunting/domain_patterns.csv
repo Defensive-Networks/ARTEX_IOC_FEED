@@ -1,34 +1,36 @@
 kind,pattern,regex,domains_in_feed,example,hunt_note
-naming,first label is artex,^artex\.,468,artex.0ldschool.nl,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-naming,starts with artex-,^artex-,38,artex-048.8-160-161-25.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-naming,artex label deeper in the name,[.-]artex[a-z0-9]*[.-],28,anti-judol-artex.huzstudio.site,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-naming,IP embedded via sslip.io / nip.io,"(\d{1,3}[.-]){3}\d{1,3}\.(sslip|nip)\.io$",69,130-94-20-138.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
-parent zone,sslip.io,(^|\.)artex[a-z0-9-]*\..*sslip\.io$,58,130-94-20-138.sslip.io,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
-parent zone,pdnx.fr,pdnx\.fr$,15,call.pdnx.fr,Operator-registered zone: check other subdomains in passive DNS
+naming,first label is artex,^artex\.,597,artex.0-30-24.com,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+naming,starts with artex-,^artex-,44,artex-048.8-160-161-25.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+naming,artex label deeper in the name,[.-]artex[a-z0-9]*[.-],33,anti-judol-artex.huzstudio.site,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+naming,IP embedded via sslip.io / nip.io,"(\d{1,3}[.-]){3}\d{1,3}\.(sslip|nip)\.io$",88,130-94-20-138.sslip.io,Hunt DNS and proxy logs with this regex to catch ARTEX hosts not yet in the feed
+parent zone,sslip.io,(^|\.)artex[a-z0-9-]*\..*sslip\.io$,77,130-94-20-138.sslip.io,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
+parent zone,pdnx.fr,pdnx\.fr$,15,artex.pdnx.fr,Operator-registered zone: check other subdomains in passive DNS
+parent zone,ts.net,(^|\.)artex[a-z0-9-]*\..*ts\.net$,15,artex-fejuca7.tail89be3d.ts.net,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,eu.cc,(^|\.)artex[a-z0-9-]*\..*eu\.cc$,14,1.aao8.eu.cc,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,truel1.com,truel1\.com$,13,ip.truel1.com,Operator-registered zone: check other subdomains in passive DNS
-parent zone,ts.net,(^|\.)artex[a-z0-9-]*\..*ts\.net$,13,artex-panel.taildb79ba.ts.net,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
+parent zone,cc.cd,(^|\.)artex[a-z0-9-]*\..*cc\.cd$,11,1211.wyl1.cc.cd,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,nip.io,(^|\.)artex[a-z0-9-]*\..*nip\.io$,11,artex-103-121-92-101.nip.io,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,64kg.com,64kg\.com$,10,64kg.com,Operator-registered zone: check other subdomains in passive DNS
 parent zone,bustk882.cc,bustk882\.cc$,10,shopwx1.bustk882.cc,Operator-registered zone: check other subdomains in passive DNS
-parent zone,cc.cd,(^|\.)artex[a-z0-9-]*\..*cc\.cd$,10,1211.wyl1.cc.cd,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
+parent zone,dpdns.org,(^|\.)artex[a-z0-9-]*\..*dpdns\.org$,9,api.lilmouse.dpdns.org,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,jiqinet.cn,jiqinet\.cn$,9,a.jiqinet.cn,Operator-registered zone: check other subdomains in passive DNS
 parent zone,kast032115.icu,kast032115\.icu$,9,ll1.kast032115.icu,Operator-registered zone: check other subdomains in passive DNS
 parent zone,pejera.com,pejera\.com$,9,articles.pejera.com,Operator-registered zone: check other subdomains in passive DNS
 parent zone,resezido.com,resezido\.com$,9,community.resezido.com,Operator-registered zone: check other subdomains in passive DNS
-parent zone,dpdns.org,(^|\.)artex[a-z0-9-]*\..*dpdns\.org$,8,api.lilmouse.dpdns.org,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,hebaodan.me,hebaodan\.me$,8,admin.hebaodan.me,Operator-registered zone: check other subdomains in passive DNS
 parent zone,ccwu.cc,(^|\.)artex[a-z0-9-]*\..*ccwu\.cc$,7,ai.webai.ccwu.cc,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
+parent zone,duckdns.org,(^|\.)artex[a-z0-9-]*\..*duckdns\.org$,7,artex-test-panel.duckdns.org,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,rx989.com,rx989\.com$,7,api.rx989.com,Operator-registered zone: check other subdomains in passive DNS
 parent zone,zeabur.app,(^|\.)artex[a-z0-9-]*\..*zeabur\.app$,7,clil.zeabur.app,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,de5.net,(^|\.)artex[a-z0-9-]*\..*de5\.net$,6,aaccap.ririko.de5.net,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,eu.org,(^|\.)artex[a-z0-9-]*\..*eu\.org$,6,a.aw766.eu.org,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,hundun.ink,hundun\.ink$,6,ax.hundun.ink,Operator-registered zone: check other subdomains in passive DNS
 parent zone,nanbanchat.com,nanbanchat\.com$,6,clickfilt.nanbanchat.com,Operator-registered zone: check other subdomains in passive DNS
+parent zone,pages.dev,(^|\.)artex[a-z0-9-]*\..*pages\.dev$,6,artex-b9v.pages.dev,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,artesanias1.vip,artesanias1\.vip$,5,admin.artesanias1.vip,Operator-registered zone: check other subdomains in passive DNS
 parent zone,clickepro.com,clickepro\.com$,5,adminc2.clickepro.com,Operator-registered zone: check other subdomains in passive DNS
-parent zone,duckdns.org,(^|\.)artex[a-z0-9-]*\..*duckdns\.org$,5,artex-test-panel.duckdns.org,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,easywayjournal.com,easywayjournal\.com$,5,about.easywayjournal.com,Operator-registered zone: check other subdomains in passive DNS
+parent zone,hstgr.cloud,(^|\.)artex[a-z0-9-]*\..*hstgr\.cloud$,5,artex.srv1102669.hstgr.cloud,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,motionnow.top,motionnow\.top$,5,api.motionnow.top,Operator-registered zone: check other subdomains in passive DNS
 parent zone,zhaisir.cn,zhaisir\.cn$,5,ab.byabfh.zhaisir.cn,Operator-registered zone: check other subdomains in passive DNS
 parent zone,ziruqen.com,ziruqen\.com$,5,articles.ziruqen.com,Operator-registered zone: check other subdomains in passive DNS
@@ -36,10 +38,8 @@ parent zone,airoe.cn,airoe\.cn$,4,artex.airoe.cn,Operator-registered zone: check
 parent zone,ddjsn.top,ddjsn\.top$,4,auth.ddjsn.top,Operator-registered zone: check other subdomains in passive DNS
 parent zone,larksprucelean.com,larksprucelean\.com$,4,fit.larksprucelean.com,Operator-registered zone: check other subdomains in passive DNS
 parent zone,nyyl.uk,nyyl\.uk$,4,admin.nyyl.uk,Operator-registered zone: check other subdomains in passive DNS
-parent zone,pages.dev,(^|\.)artex[a-z0-9-]*\..*pages\.dev$,4,artex-b9v.pages.dev,"Free/shared hosting platform: hunt for artex* names under it, don't block the platform"
 parent zone,pepe-dance.com,pepe\-dance\.com$,4,alist.pepe-dance.com,Operator-registered zone: check other subdomains in passive DNS
 parent zone,161886.xyz,161886\.xyz$,3,j.161886.xyz,Operator-registered zone: check other subdomains in passive DNS
 parent zone,cnmbgov.cn,cnmbgov\.cn$,3,jz1.byab.cnmbgov.cn,Operator-registered zone: check other subdomains in passive DNS
 parent zone,ehizmarket.com,ehizmarket\.com$,3,ehizmarket.com,Operator-registered zone: check other subdomains in passive DNS
 parent zone,hooniu.com,hooniu\.com$,3,artex.hooniu.com,Operator-registered zone: check other subdomains in passive DNS
-parent zone,imakeit.cn,imakeit\.cn$,3,imakeit.cn,Operator-registered zone: check other subdomains in passive DNS

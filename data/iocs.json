@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "stats": {
   "block": {
-   "ipv4": 3896,
+   "ipv4": 3915,
    "ipv6": 7,
-   "domain": 996,
+   "domain": 1226,
    "sha256": 12,
    "md5": 2,
    "url": 18
@@ -16,7 +16,7 @@
    "ipv4": 53,
    "cidr": 2,
    "ipv6": 1,
-   "domain": 218
+   "domain": 134
   },
   "block_ranges": {
    "cidr": 25
@@ -484,6 +484,20 @@
    "as_name": "AMAZON-02 - Amazon.com, Inc.",
    "source": "Internet scan 2026-11-16",
    "notes": "X-Artex-UI-Revision; redirect to artex.w0x7ce.eu (host page) (Amazon Technologies Inc.; United States)"
+  },
+  {
+   "indicator": "3.137.164.74",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "3.137.164.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.3-137-164-74.sslip.io"
   },
   {
    "indicator": "5.39.13.16",
@@ -1352,6 +1366,20 @@
    "as_name": "CONTABO-40021 - Contabo Inc.",
    "source": "Internet scan 2026-12-01",
    "notes": "X-Artex-Auth (Contabo GmbH; United States)"
+  },
+  {
+   "indicator": "13.140.71.41",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "13.140.71.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.13.140.71.41.sslip.io"
   },
   {
    "indicator": "13.140.85.230",
@@ -9752,6 +9780,20 @@
    "as_name": "GUARD Samuel Dierich",
    "source": "FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar",
    "notes": "ARTEX server (Storm-3358)"
+  },
+  {
+   "indicator": "31.192.106.21",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "31.192.106.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.31-192-106-21.sslip.io"
   },
   {
    "indicator": "31.207.4.75",
@@ -22942,6 +22984,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "43.163.92.32",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "43.163.92.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.43.163.92.32.sslip.io"
+  },
+  {
    "indicator": "43.163.115.225",
    "type": "ipv4",
    "tier": "block",
@@ -24384,6 +24440,20 @@
    "notes": "confidence Medium; updated 2026-11-24"
   },
   {
+   "indicator": "45.137.222.52",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "45.137.222.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.45-137-222-52.sslip.io"
+  },
+  {
    "indicator": "45.145.228.25",
    "type": "ipv4",
    "tier": "block",
@@ -25194,6 +25264,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-15",
    "notes": "Server: artex header (port 8443) (Cloudie Limited; Hong Kong)"
+  },
+  {
+   "indicator": "46.4.38.224",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "46.4.38.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.46-4-38-224.sslip.io"
   },
   {
    "indicator": "46.4.113.253",
@@ -26582,6 +26666,20 @@
    "notes": "confidence Medium; updated 2026-11-26"
   },
   {
+   "indicator": "51.21.169.175",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "51.21.169.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.51.21.169.175.sslip.io"
+  },
+  {
    "indicator": "51.68.100.122",
    "type": "ipv4",
    "tier": "block",
@@ -27196,6 +27294,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "62.84.178.192",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "62.84.178.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.62.84.178.192.sslip.io"
   },
   {
    "indicator": "62.164.130.103",
@@ -35570,6 +35682,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "103.24.218.192",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "103.24.218.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.103-24-218-192.sslip.io"
+  },
+  {
    "indicator": "103.27.80.145",
    "type": "ipv4",
    "tier": "monitor",
@@ -36814,6 +36940,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-15",
    "notes": "X-Artex-Auth header (TELEGLOBAL COMMUNICATION SERVICE; Singapore)"
+  },
+  {
+   "indicator": "103.212.186.87",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "103.212.186.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.103-212-186-87.sslip.io"
   },
   {
    "indicator": "103.212.187.190",
@@ -38942,6 +39082,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-29"
+  },
+  {
+   "indicator": "111.68.0.130",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "111.68.0.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.111-68-0-130.sslip.io"
   },
   {
    "indicator": "111.68.4.13",
@@ -43662,6 +43816,20 @@
    "notes": "realm \"ARTEX\" (DigitalOcean, LLC)"
   },
   {
+   "indicator": "138.226.237.113",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "138.226.237.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.138.226.237.113.sslip.io"
+  },
+  {
    "indicator": "138.226.247.200",
    "type": "ipv4",
    "tier": "block",
@@ -47552,6 +47720,20 @@
    "as_name": "",
    "source": "Internet scan 2026-11-20",
    "notes": "realm \"ARTEX\" (Cogent Communications, LLC)"
+  },
+  {
+   "indicator": "154.31.223.206",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "154.31.223.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.154.31.223.206.sslip.io"
   },
   {
    "indicator": "154.36.158.34",
@@ -54918,6 +55100,20 @@
    "notes": "confidence Medium; updated 2026-12-01"
   },
   {
+   "indicator": "173.249.25.166",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "173.249.25.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.173.249.25.166.sslip.io"
+  },
+  {
    "indicator": "173.249.200.192",
    "type": "ipv4",
    "tier": "block",
@@ -54986,6 +55182,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "174.138.72.4",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "174.138.72.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex-174-138-72-4.sslip.io"
   },
   {
    "indicator": "174.138.181.250",
@@ -55350,6 +55560,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "179.236.78.125",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "179.236.78.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.179.236.78.125.sslip.io"
   },
   {
    "indicator": "180.178.33.162",
@@ -58460,6 +58684,20 @@
    "notes": "confidence Medium; updated 2026-12-01 | Server ARTEX-Gateway/2.0 Python/3.10.12 (Company 64d34521K7wWDTwy; United States)"
   },
   {
+   "indicator": "191.96.79.244",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "191.96.79.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.191-96-79-244.sslip.io"
+  },
+  {
    "indicator": "191.124.5.20",
    "type": "ipv4",
    "tier": "block",
@@ -58640,6 +58878,20 @@
    "as_name": "",
    "source": "Internet scan 2026-12-15",
    "notes": "realm 'ARTEX' (Internet Utilities NA LLC; United States)"
+  },
+  {
+   "indicator": "192.25.102.209",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "192.25.102.0/24",
+   "announced_prefix": "192.25.102.0/24",
+   "asn": "8796",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.192-25-102-209.sslip.io"
   },
   {
    "indicator": "192.25.102.243",
@@ -59578,6 +59830,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-01"
+  },
+  {
+   "indicator": "193.148.56.103",
+   "type": "ipv4",
+   "tier": "block",
+   "category": "artex-console",
+   "ports": "",
+   "last_seen": "",
+   "slash24": "193.148.56.0/24",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel (derived)",
+   "notes": "IP behind partner-listed ARTEX host artex.193.148.56.103.sslip.io"
   },
   {
    "indicator": "193.148.57.99",
@@ -63780,6 +64046,20 @@
    "notes": "confidence Medium; updated 2026-11-19"
   },
   {
+   "indicator": "aboutartex.ai",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "abshangcheng.byabfh.eoty.cn",
    "type": "domain",
    "tier": "block",
@@ -64170,6 +64450,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "apex-artex.ws",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "api.artesanias1.vip",
@@ -64634,6 +64928,20 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
+   "indicator": "artex-174-138-72-4.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex-64-177-59-135.sslip.io",
    "type": "domain",
    "tier": "block",
@@ -64692,16 +65000,16 @@
   {
    "indicator": "artex-b.magehand.net",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex-b9v.pages.dev",
@@ -64748,16 +65056,16 @@
   {
    "indicator": "artex-cn.zhangxuemin.work",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex-crypto.shiplyx.net",
@@ -64816,6 +65124,20 @@
    "notes": "ARTEX console FQDN (80.90.189.238 redirects here)"
   },
   {
+   "indicator": "artex-fejuca7.tail89be3d.ts.net",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex-global.audit.evmlib.com",
    "type": "domain",
    "tier": "block",
@@ -64828,6 +65150,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-10"
+  },
+  {
+   "indicator": "artex-global.rojo.tessalora.uk",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex-gw.taile426d2.ts.net",
@@ -64870,6 +65206,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-11"
+  },
+  {
+   "indicator": "artex-is.pages.dev",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex-lab.itsmillan.com",
@@ -65054,6 +65404,20 @@
    "notes": "confidence Medium; updated 2026-12-10"
   },
   {
+   "indicator": "artex-ultra.rojo.tessalora.uk",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex-upstream.cloudnetinfo.com",
    "type": "domain",
    "tier": "block",
@@ -65084,16 +65448,16 @@
   {
    "indicator": "artex-vps.tail1cdec2.ts.net",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex-vps.tail818b92.ts.net",
@@ -65108,6 +65472,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-18"
+  },
+  {
+   "indicator": "artex-x.aiyacaps.dev",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.0-30-24.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.001577.xyz",
@@ -65138,6 +65530,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.070320.xyz",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.0ldschool.nl",
    "type": "domain",
    "tier": "block",
@@ -65150,6 +65556,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-15"
+  },
+  {
+   "indicator": "artex.103-212-186-87.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.103-24-218-192.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.103.212.187.220.sslip.io",
@@ -65208,6 +65642,20 @@
    "notes": "confidence Low; updated 2026-12-11"
   },
   {
+   "indicator": "artex.111-68-0-130.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.124.198.131.80.sslip.io",
    "type": "domain",
    "tier": "block",
@@ -65220,6 +65668,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-14"
+  },
+  {
+   "indicator": "artex.13.140.71.41.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.130.210.49.111.sslip.io",
@@ -65276,6 +65738,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-08"
+  },
+  {
+   "indicator": "artex.138.226.237.113.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.143-246-202-185.sslip.io",
@@ -65346,6 +65822,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-11"
+  },
+  {
+   "indicator": "artex.154.31.223.206.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.16.178.75.42.sslip.io",
@@ -65460,6 +65950,20 @@
    "notes": "confidence Medium; updated 2026-12-10"
   },
   {
+   "indicator": "artex.173.249.25.166.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.178-236-255-214.nip.io",
    "type": "domain",
    "tier": "block",
@@ -65472,6 +65976,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-10"
+  },
+  {
+   "indicator": "artex.179.236.78.125.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.179.43.183.154.sslip.io",
@@ -65558,6 +66076,20 @@
    "notes": "confidence Medium; updated 2026-12-07"
   },
   {
+   "indicator": "artex.191-96-79-244.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.192-238-245-122.nip.io",
    "type": "domain",
    "tier": "block",
@@ -65584,6 +66116,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-08"
+  },
+  {
+   "indicator": "artex.192-25-102-209.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.193.148.56.103.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.1yidc.com",
@@ -65684,6 +66244,20 @@
    "notes": "confidence Medium; updated 2026-12-14"
   },
   {
+   "indicator": "artex.3-137-164-74.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.308011.xyz",
    "type": "domain",
    "tier": "block",
@@ -65696,6 +66270,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-06"
+  },
+  {
+   "indicator": "artex.31-192-106-21.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.31-76-10-80.sslip.io",
@@ -65810,6 +66398,20 @@
    "notes": "confidence Medium; updated 2026-12-07"
   },
   {
+   "indicator": "artex.43.163.92.32.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.44-212-229-197.sslip.io",
    "type": "domain",
    "tier": "block",
@@ -65822,6 +66424,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-10"
+  },
+  {
+   "indicator": "artex.45-137-222-52.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.45-179-88-240.sslip.io",
@@ -65866,6 +66482,20 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
+   "indicator": "artex.46-4-38-224.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.4oi.site",
    "type": "domain",
    "tier": "monitor",
@@ -65880,18 +66510,32 @@
    "notes": "confidence Low; updated 2026-11-18"
   },
   {
-   "indicator": "artex.5117888.xyz",
+   "indicator": "artex.51.21.169.175.sslip.io",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.5117888.xyz",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.534321.xyz",
@@ -65978,6 +66622,20 @@
    "notes": "ARTEX console wildcard-DNS name for 62.171.141.206"
   },
   {
+   "indicator": "artex.62.84.178.192.sslip.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.64-23-160-10.sslip.io",
    "type": "domain",
    "tier": "block",
@@ -66050,30 +66708,30 @@
   {
    "indicator": "artex.6orim.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-10"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.766544.xyz",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.77.216.136.134.nip.io",
@@ -66302,16 +66960,16 @@
   {
    "indicator": "artex.ad-unifiedhost.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-15"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.aebot.top",
@@ -66330,16 +66988,30 @@
   {
    "indicator": "artex.aeofarm.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.afsols.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.agentic-ir.com",
@@ -66414,16 +67086,16 @@
   {
    "indicator": "artex.aichibanana.tech",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.aihots.cc.cd",
@@ -66438,6 +67110,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.aihub.adaptivegroups.asia",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.airoe.cn",
@@ -66496,6 +67182,34 @@
    "notes": "confidence Low; updated 2026-12-10"
   },
   {
+   "indicator": "artex.alamakjang.my.id",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.allmas-it.be",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.almy.ccwu.cc",
    "type": "domain",
    "tier": "monitor",
@@ -66526,16 +67240,16 @@
   {
    "indicator": "artex.amenofisch.dev",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.ami.exchange",
@@ -66636,6 +67350,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.apistation.top",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.apiworks.rog.kr",
    "type": "domain",
    "tier": "block",
@@ -66666,16 +67394,16 @@
   {
    "indicator": "artex.apps.testsprep.online",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.aqwl.top",
@@ -66690,6 +67418,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-18"
+  },
+  {
+   "indicator": "artex.ariember.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.ary.my.id",
@@ -66720,18 +67462,32 @@
    "notes": "confidence Medium; updated 2026-12-11"
   },
   {
-   "indicator": "artex.atpsec.io",
+   "indicator": "artex.atlas.hn",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-19"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.atpsec.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.audit.evmlib.com",
@@ -66776,6 +67532,20 @@
    "notes": "confidence Low; updated 2026-11-18"
   },
   {
+   "indicator": "artex.avnet.wtf",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.azkoro.com",
    "type": "domain",
    "tier": "block",
@@ -66790,18 +67560,32 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
-   "indicator": "artex.back404.us.ci",
+   "indicator": "artex.babioffice.asia",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.back404.us.ci",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.backend.top1frost.pl",
@@ -66888,6 +67672,34 @@
    "notes": "confidence Medium; updated 2026-12-17"
   },
   {
+   "indicator": "artex.bilginikoru.com.tr",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.bingo-ai.run",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.bingoworks.cloud",
    "type": "domain",
    "tier": "block",
@@ -66958,6 +67770,20 @@
    "notes": "confidence Medium; updated 2026-12-15"
   },
   {
+   "indicator": "artex.boostili.online",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.brainfc.uk",
    "type": "domain",
    "tier": "block",
@@ -66986,6 +67812,20 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
+   "indicator": "artex.briancgx.me",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.brickeve.com",
    "type": "domain",
    "tier": "block",
@@ -67000,18 +67840,46 @@
    "notes": "confidence Medium; updated 2026-12-10"
   },
   {
-   "indicator": "artex.bsnet.pw",
+   "indicator": "artex.broxus.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.brunosteam.duckdns.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.bsnet.pw",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.bsqzyy.com",
@@ -67100,16 +67968,16 @@
   {
    "indicator": "artex.bygame.online",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.byllbyll.com",
@@ -67142,16 +68010,16 @@
   {
    "indicator": "artex.bytcloud.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.bytegrep.com",
@@ -67180,6 +68048,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.campfyr.dev",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.cancelei.online",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.casa.pedrombb.me",
@@ -67254,16 +68150,16 @@
   {
    "indicator": "artex.chipha.de",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.ciellolabs.com",
@@ -67292,6 +68188,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-11-21"
+  },
+  {
+   "indicator": "artex.cl.storo.cloud",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.clim-servicehub.site",
@@ -67364,32 +68274,60 @@
    "notes": "confidence Medium; updated 2026-12-11"
   },
   {
-   "indicator": "artex.codecok.com",
+   "indicator": "artex.co.pl",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-10"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.codeaftercoffee.site",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.codecok.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.coderaai.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-10"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.connectei.com.br",
@@ -67432,6 +68370,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-11"
+  },
+  {
+   "indicator": "artex.crl.to",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.cwbackoffice.xyz",
@@ -67492,16 +68444,16 @@
   {
    "indicator": "artex.danae.com.pl",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.daqg.top",
@@ -67534,16 +68486,16 @@
   {
    "indicator": "artex.daydream.click",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.dddbg.com",
@@ -67588,18 +68540,32 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
-   "indicator": "artex.dev.scinops.ae",
+   "indicator": "artex.deloskiyt.pl",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.dev.scinops.ae",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.devopsec.online",
@@ -67642,6 +68608,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-09"
+  },
+  {
+   "indicator": "artex.dickapi.cc",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.dideban.click",
@@ -67716,30 +68696,44 @@
   {
    "indicator": "artex.dku.digital",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-10"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.dlogok.my.id",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.dollars.icu",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-11"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.donc.top",
@@ -67756,6 +68750,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.doudouio.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.doufuhua.xyz",
    "type": "domain",
    "tier": "monitor",
@@ -67768,6 +68776,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.dramanova.cc",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.droneport.store",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.duke-kr.win",
@@ -67824,6 +68860,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-12"
+  },
+  {
+   "indicator": "artex.e-biz.co.ke",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.eaya.top",
@@ -67910,6 +68960,20 @@
    "notes": "confidence Low; updated 2026-12-02"
   },
   {
+   "indicator": "artex.eviltwinkitz.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.exora-group.com",
    "type": "domain",
    "tier": "block",
@@ -67982,30 +69046,30 @@
   {
    "indicator": "artex.fukoai.xyz",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-11"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.fulldevlabs.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.fuxinggz.xyz",
@@ -68022,6 +69086,34 @@
    "notes": "confidence Medium; updated 2026-12-05"
   },
   {
+   "indicator": "artex.genflow.id",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.gitrover.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.glcheng.fun",
    "type": "domain",
    "tier": "block",
@@ -68034,6 +69126,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-05"
+  },
+  {
+   "indicator": "artex.gmiqbal.my.id",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.gossamergrae.shop",
@@ -68108,16 +69214,16 @@
   {
    "indicator": "artex.gt-corp.fr",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.gunzi.me",
@@ -68134,18 +69240,60 @@
    "notes": "confidence Medium; updated 2026-12-06"
   },
   {
-   "indicator": "artex.hash-agent.cn",
+   "indicator": "artex.hack.fish",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-15"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.hacksito.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.hash-agent.cn",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.heikeji.me",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.henryonai.com",
@@ -68176,6 +69324,20 @@
    "notes": "confidence Medium; updated 2026-12-08"
   },
   {
+   "indicator": "artex.hermes.itsatrap.click",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.hfgjjkrewjk.com",
    "type": "domain",
    "tier": "monitor",
@@ -68204,6 +69366,20 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
+   "indicator": "artex.hlapi.uk",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.hongpengai.cloud",
    "type": "domain",
    "tier": "monitor",
@@ -68230,6 +69406,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-04"
+  },
+  {
+   "indicator": "artex.hosang-2.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.hrydarie.com",
@@ -68276,16 +69466,16 @@
   {
    "indicator": "artex.huntr.web.id",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.hvequestrian.com",
@@ -68318,16 +69508,16 @@
   {
    "indicator": "artex.id",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.iivo.net",
@@ -68346,16 +69536,58 @@
   {
    "indicator": "artex.ilustro.co",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-09"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.infc.indevs.in",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.infinet.com.to",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.infosecptit.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.intentware.cn",
@@ -68386,18 +69618,144 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
-   "indicator": "artex.juncus.org.cn",
+   "indicator": "artex.is",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-10"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.iszy.cloud",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.it-sefako.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.iw3c.com.cn",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.january.dpdns.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.jesk.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.jixinggaozhao.co",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.jtdev.my.id",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.jube.cc",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.juncus.org.cn",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.jymiku.com",
@@ -68430,30 +69788,44 @@
   {
    "indicator": "artex.karbz.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-19"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.kavilxsec.online",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.korevix.net",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-19"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.krishanharwani.com",
@@ -68498,6 +69870,20 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
+   "indicator": "artex.kuningmeng.xyz",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.kupaia.com",
    "type": "domain",
    "tier": "block",
@@ -68510,6 +69896,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-06"
+  },
+  {
+   "indicator": "artex.kwdlab.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.labs.ts.ai.shipgl.in",
@@ -68528,16 +69928,16 @@
   {
    "indicator": "artex.labxiii.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.lalitpandit.online",
@@ -68568,18 +69968,32 @@
    "notes": "confidence Medium; updated 2026-12-08"
   },
   {
-   "indicator": "artex.leapwiseai.com",
+   "indicator": "artex.le-yo.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.leapwiseai.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.ledge.best",
@@ -68594,6 +70008,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-02"
+  },
+  {
+   "indicator": "artex.legin.io",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.lehighiq.com",
@@ -68640,16 +70068,16 @@
   {
    "indicator": "artex.levifree.ggff.net",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.lexarcai.com",
@@ -68664,6 +70092,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-11-11"
+  },
+  {
+   "indicator": "artex.lhb542.asia",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.lich.one",
@@ -68710,16 +70152,16 @@
   {
    "indicator": "artex.linscraft.dpdns.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.llid.net",
@@ -68864,16 +70306,16 @@
   {
    "indicator": "artex.luminousthicket.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.luvz.top",
@@ -68962,16 +70404,16 @@
   {
    "indicator": "artex.mantou.page",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.maogesuibi.com",
@@ -69030,6 +70472,20 @@
    "notes": "confidence Medium; updated 2026-12-15"
   },
   {
+   "indicator": "artex.matterdaddy.cc",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.maycon.cloud",
    "type": "domain",
    "tier": "block",
@@ -69042,6 +70498,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.mayun.cyou",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.medsalah.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.meeswindhouwer.nl",
@@ -69114,6 +70598,20 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
+   "indicator": "artex.miaw.ai.id",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.midastg.net",
    "type": "domain",
    "tier": "block",
@@ -69170,32 +70668,46 @@
    "notes": "confidence Low; updated 2026-12-16"
   },
   {
-   "indicator": "artex.modole.date",
+   "indicator": "artex.mkm.fan",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.modole.date",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.moira-e.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.mtandaolabs.com",
@@ -69242,30 +70754,30 @@
   {
    "indicator": "artex.mxnook.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-12"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.myddls.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.n4t9oe6u55cd.lol",
@@ -69284,58 +70796,86 @@
   {
    "indicator": "artex.name666.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.namuori.net",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-10"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.navexor.top",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.nblord.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.neagaru.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.nerdino.ir",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.news123.cc",
@@ -69350,6 +70890,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-23"
+  },
+  {
+   "indicator": "artex.nniff.de",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.nobuandtelnyx.net",
@@ -69392,6 +70946,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-07"
+  },
+  {
+   "indicator": "artex.nomadlouie.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.noog2infra.site",
@@ -69450,6 +71018,20 @@
    "notes": "confidence Medium; updated 2026-12-05"
   },
   {
+   "indicator": "artex.novapowerhub.com.br",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.nstsec.de5.net",
    "type": "domain",
    "tier": "monitor",
@@ -69494,16 +71076,16 @@
   {
    "indicator": "artex.oaiopen.cn",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-11-27"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.objchen.cn",
@@ -69522,30 +71104,30 @@
   {
    "indicator": "artex.octopi.ai",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-15"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.oinkie.top",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.ok7777.eu.cc",
@@ -69564,16 +71146,16 @@
   {
    "indicator": "artex.okcode.ai",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.oldpig91.com",
@@ -69618,6 +71200,20 @@
    "notes": "confidence Low; updated 2026-12-11"
   },
   {
+   "indicator": "artex.opencode.tmsoft.com.br",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.otoken.pro",
    "type": "domain",
    "tier": "block",
@@ -69644,6 +71240,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-11-10"
+  },
+  {
+   "indicator": "artex.pake.ai.id",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.paklos.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.parsvpn.site",
@@ -69688,6 +71312,34 @@
    "notes": "confidence Low; updated 2026-12-08"
   },
   {
+   "indicator": "artex.paycentral.com.br",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.pcnaid.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.pcycoz.com",
    "type": "domain",
    "tier": "block",
@@ -69702,18 +71354,32 @@
    "notes": "confidence Medium; updated 2026-12-04"
   },
   {
-   "indicator": "artex.pdnx.fr",
+   "indicator": "artex.pdfviewer.cfd",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.pdnx.fr",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.pehlivancore.com",
@@ -69742,6 +71408,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-04"
+  },
+  {
+   "indicator": "artex.pickgit.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.pkxi.ai",
@@ -69828,6 +71508,34 @@
    "notes": "confidence Medium; updated 2026-12-11"
   },
   {
+   "indicator": "artex.production.backnix.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.proguardm.tech",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.propertyflow.co.ke",
    "type": "domain",
    "tier": "block",
@@ -69870,6 +71578,20 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
+   "indicator": "artex.pz1ks9gv6rqy2xc4m7.icu",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.pzcmtech.com",
    "type": "domain",
    "tier": "monitor",
@@ -69896,6 +71618,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-06"
+  },
+  {
+   "indicator": "artex.quantumkey.com.br",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.rainsfly.xyz",
@@ -69928,16 +71664,16 @@
   {
    "indicator": "artex.redeem-ai.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.redshield24.com",
@@ -69968,18 +71704,60 @@
    "notes": "confidence Medium; updated 2026-12-16"
   },
   {
-   "indicator": "artex.rqdqwe.bond",
+   "indicator": "artex.rob3rto.duckdns.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-11"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.rpc-link.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.rqdqwe.bond",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.sacomm.cc",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.sale",
@@ -70012,16 +71790,16 @@
   {
    "indicator": "artex.sanlilove.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.sbs",
@@ -70068,16 +71846,30 @@
   {
    "indicator": "artex.sectools.asia",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-09"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.secure.baseella.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.securi.web.id",
@@ -70096,16 +71888,30 @@
   {
    "indicator": "artex.security.kurtisasia.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.seer.kdns.fr",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.servo.center",
@@ -70178,6 +71984,20 @@
    "notes": "confidence Low; updated 2026-12-10"
   },
   {
+   "indicator": "artex.shtur.cc.cd",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.sigraman.com",
    "type": "domain",
    "tier": "block",
@@ -70192,18 +72012,32 @@
    "notes": "confidence Medium; updated 2026-12-07"
   },
   {
-   "indicator": "artex.simular.cloud",
+   "indicator": "artex.silviu.k3s.edw.ro",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-11"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.simular.cloud",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.sirclab.com",
@@ -70220,6 +72054,20 @@
    "notes": "confidence Low; updated 2026-12-08"
   },
   {
+   "indicator": "artex.sistemasqis.com.br",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.sitefox.eu.org",
    "type": "domain",
    "tier": "block",
@@ -70234,6 +72082,34 @@
    "notes": "confidence Medium; updated 2026-12-18"
   },
   {
+   "indicator": "artex.skaibase.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.smartlive.co.kr",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.softlabs-dev.cloud",
    "type": "domain",
    "tier": "block",
@@ -70246,6 +72122,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.softskills.ci",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.softwaresekolah.io",
@@ -70290,6 +72180,34 @@
    "notes": "confidence Medium; updated 2026-12-03"
   },
   {
+   "indicator": "artex.srv1362338.hstgr.cloud",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.srv1423630.hstgr.cloud",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.srv1744403.hstgr.cloud",
    "type": "domain",
    "tier": "block",
@@ -70302,6 +72220,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-06"
+  },
+  {
+   "indicator": "artex.srv2202319.hstgr.cloud",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.ssemarket.cn",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.sso952.xyz",
@@ -70334,16 +72280,16 @@
   {
    "indicator": "artex.starbazi.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.stark-its.de",
@@ -70386,6 +72332,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-07"
+  },
+  {
+   "indicator": "artex.stopatk.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.stt196.eu.cc",
@@ -70444,6 +72404,20 @@
    "notes": "confidence Low; updated 2026-12-02"
   },
   {
+   "indicator": "artex.sun3arc.org",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.supportportal.org",
    "type": "domain",
    "tier": "block",
@@ -70456,6 +72430,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-07"
+  },
+  {
+   "indicator": "artex.suprageir.no",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.surprisebox.vip",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.swissknifesecurity.nl",
@@ -70472,18 +72474,32 @@
    "notes": "confidence Low; updated 2026-12-08"
   },
   {
-   "indicator": "artex.synergypower.net.ec",
+   "indicator": "artex.symetri.tech",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.synergypower.net.ec",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.syniqsolutions.co.za",
@@ -70498,6 +72514,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.syscallco.de",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.tail78f4cc.ts.net",
@@ -70698,16 +72728,16 @@
   {
    "indicator": "artex.trainerscenter.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.trendoviz.com",
@@ -70978,44 +73008,58 @@
   {
    "indicator": "artex.vico.hk",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-11"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.viently.co.uk",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.vietnoirie.fr",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.vmnexa.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.voicesocket.com",
@@ -71048,16 +73092,16 @@
   {
    "indicator": "artex.vwid.am",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.w0x7ce.eu",
@@ -71088,6 +73132,20 @@
    "notes": "confidence Medium; updated 2026-12-04"
   },
   {
+   "indicator": "artex.watch",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "artex.wdtngzs.top",
    "type": "domain",
    "tier": "monitor",
@@ -71114,6 +73172,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-10"
+  },
+  {
+   "indicator": "artex.weblab-studio.de",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.webshell.top",
@@ -71146,30 +73218,58 @@
   {
    "indicator": "artex.wenjiang.dpdns.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.whnhost.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.wpshop.top",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.wuyaoxuexi.cn",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.wwwmint.com",
@@ -71200,6 +73300,20 @@
    "notes": "confidence Medium; updated 2026-12-05"
   },
   {
+   "indicator": "artex.xazz.top",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "artex.xgzn88888.top",
    "type": "domain",
    "tier": "block",
@@ -71212,6 +73326,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-18"
+  },
+  {
+   "indicator": "artex.xhhai.top",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.xiami.pw",
@@ -71244,30 +73372,30 @@
   {
    "indicator": "artex.xingshux.cn",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.xixi.best",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.xjteam.cn",
@@ -71314,30 +73442,30 @@
   {
    "indicator": "artex.xmxcode.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.xn--ug8h.eu.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.xstyle-2world.online",
@@ -71366,6 +73494,34 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-14"
+  },
+  {
+   "indicator": "artex.xunyou.tg",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
+   "indicator": "artex.xv7.one",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.xwx.today",
@@ -71398,16 +73554,16 @@
   {
    "indicator": "artex.xyt.lol",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.ydbfla.my",
@@ -71440,16 +73596,16 @@
   {
    "indicator": "artex.yeojs.dev",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-10"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.yeqiu.cc",
@@ -71464,6 +73620,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex.yifanmind.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "artex.yunls.lol",
@@ -71510,44 +73680,58 @@
   {
    "indicator": "artex.zeblinx-software.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artex.zeroa.dev",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.zerploy.co",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.zhangxuemin.work",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.zhib998.com",
@@ -71580,16 +73764,16 @@
   {
    "indicator": "artex.zhlh6.cn",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-11"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex.zhuzihan.com",
@@ -71688,6 +73872,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-12-16"
+  },
+  {
+   "indicator": "artex1.testee.vip",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artex2.bytecorestore.com",
@@ -71790,16 +73988,16 @@
   {
    "indicator": "artexartexartexartexartex.18porn.de5.net",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artexchecker.asia",
@@ -71830,18 +74028,32 @@
    "notes": "confidence Medium; updated 2026-12-08"
   },
   {
-   "indicator": "artexgo.com",
+   "indicator": "artexdev.apps.cyberhunter.fr",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
+   "indicator": "artexgo.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "artexintel.com",
@@ -72752,6 +74964,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-25"
+  },
+  {
+   "indicator": "chart.artex.team",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "chat.louislu.tech",
@@ -73846,6 +76072,20 @@
    "notes": "confidence Medium; updated 2026-11-25"
   },
   {
+   "indicator": "fargoartexai.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "fbrpk-gov.us.cc",
    "type": "domain",
    "tier": "block",
@@ -74084,6 +76324,20 @@
    "notes": "confidence Medium; updated 2026-11-26"
   },
   {
+   "indicator": "gartex.kavilxsec.online",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
+  },
+  {
    "indicator": "gaynb.dpdns.org",
    "type": "domain",
    "tier": "block",
@@ -74222,6 +76476,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-11-26"
+  },
+  {
+   "indicator": "grokbox-artex.tail0d87b4.ts.net",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "gzh.58yskj.com",
@@ -74884,16 +77152,16 @@
   {
    "indicator": "ir-artex-a.devbyte.ir",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-20"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "it-pom-truenas-02.cloud.c1vhosting.it",
@@ -75342,6 +77610,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Low; updated 2026-11-27"
+  },
+  {
+   "indicator": "kusiartex.xaisyndicate.com",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-22",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "l.kills.ccwu.cc",
@@ -76270,16 +78552,16 @@
   {
    "indicator": "og-artex.ogweb.org",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-16"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "okx.nsps.cc",
@@ -76644,6 +78926,20 @@
    "as_name": "",
    "source": "Partner threat intel",
    "notes": "confidence Medium; updated 2026-12-15"
+  },
+  {
+   "indicator": "pg-artex.pages.dev",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "plan.larksprucelean.com",
@@ -78438,6 +80734,20 @@
    "notes": "confidence Medium; updated 2026-11-22"
   },
   {
+   "indicator": "tr-artex-a.devbyte.ir",
+   "type": "domain",
+   "tier": "block",
+   "category": "artex-infrastructure",
+   "ports": "",
+   "last_seen": "2026-12-21",
+   "slash24": "",
+   "announced_prefix": "",
+   "asn": "",
+   "as_name": "",
+   "source": "Partner threat intel",
+   "notes": "confidence Medium; updated 2026-12-21"
+  },
+  {
    "indicator": "tre-artex.ru",
    "type": "domain",
    "tier": "monitor",
@@ -79308,30 +81618,30 @@
   {
    "indicator": "www.artexgo.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-11"
+   "notes": "confidence Medium; updated 2026-12-22"
   },
   {
    "indicator": "www.artextex1.com",
    "type": "domain",
-   "tier": "monitor",
-   "category": "artex-low-confidence",
+   "tier": "block",
+   "category": "artex-infrastructure",
    "ports": "",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-21",
    "slash24": "",
    "announced_prefix": "",
    "asn": "",
    "as_name": "",
    "source": "Partner threat intel",
-   "notes": "confidence Low; updated 2026-12-08"
+   "notes": "confidence Medium; updated 2026-12-21"
   },
   {
    "indicator": "www.artwork.soldec.xyz",

@@ -32,6 +32,7 @@ IpAddress,3.25.96.80,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX conso
 IpAddress,3.36.106.91,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,3.38.115.215,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-28 [Partner threat intel],,,,,True
 IpAddress,3.136.234.44,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-UI-Revision; redirect to artex.w0x7ce.eu (host page) (Amazon Technologies Inc.; United States) [Internet scan 2026-11-16],,,,,True
+IpAddress,3.137.164.74,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.3-137-164-74.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,5.39.13.16,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,5.39.13.17,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-12-01 [Partner threat intel],,,,,True
 IpAddress,5.39.13.18,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
@@ -91,6 +92,7 @@ IpAddress,13.43.80.17,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ART
 IpAddress,13.48.85.88,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,13.70.6.65,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,13.140.39.150,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth (Contabo GmbH; United States) [Internet scan 2026-12-01],,,,,True
+IpAddress,13.140.71.41,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.13.140.71.41.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,13.140.85.230,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - X-Artex-Auth header (Cloud Software - FZCO; United States) [Internet scan 2026-12-15],,,,,True
 IpAddress,13.140.211.216,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,13.140.218.42,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
@@ -183,6 +185,7 @@ IpAddress,31.70.151.166,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX co
 IpAddress,31.76.10.80,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.31-76-10-80.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,31.76.87.155,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-24 [Partner threat intel],,,,,True
 IpAddress,31.77.229.35,2027-03-01T00:00:00.0Z,Block,High,ARTEX host,ARTEX host - ARTEX server (Storm-3358) [FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar],,,,,True
+IpAddress,31.192.106.21,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - IP behind partner-listed ARTEX host artex.31-192-106-21.sslip.io [Partner threat intel (derived)],,,,,True
 IpAddress,31.207.4.75,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX' (Trunk Networks LTD; United States) [Internet scan 2026-11-08],,,,,True
 IpAddress,31.222.250.35,2027-03-01T00:00:00.0Z,Block,High,ARTEX console,ARTEX console - realm 'ARTEX DB panel'; Server artex-dbpanel/1.0 Python/3.13.5 (Xyber Wave Trade Marketing - F; Russian Federation) [Internet scan 2026-11-29],,,,,True
 IpAddress,34.21.136.140,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
@@ -496,6 +499,3 @@ IpAddress,38.11.173.6,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ART
 IpAddress,38.11.173.7,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-25 [Partner threat intel],,,,,True
 IpAddress,38.11.173.8,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
 IpAddress,38.11.173.9,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,38.11.173.10,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True
-IpAddress,38.11.173.11,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 | Server artex-export/1.0 Python/3.12.3 (Cogent Communications; LLC) [Partner threat intel; Internet scan 2026-11-27],,,,,True
-IpAddress,38.11.173.12,2027-03-01T00:00:00.0Z,Block,High,ARTEX infrastructure,ARTEX infrastructure - confidence Medium; updated 2026-11-26 [Partner threat intel],,,,,True

@@ -41,3 +41,4 @@ api.db-ip.com,domain,Legitimate IP-geolocation API used for victim lookup - hunt
 34.47.235.179,ipv4,"Web app (Google Cloud) showing a record ID containing 'artex' - keyword in app data, no ARTEX service"
 34.217.228.109,ipv4,AWS-owned dev host (artex.hobbesbeta1.devops.aws.dev) - keyword collision
 37.190.153.70,ipv4,Consumer TV (AirPlay name 'QLED Artex Device') - keyword collision
+simulateur.artex-assurances.com,domain,"Insurance quote simulator of an insurance broker named Artex - keyword collision, not ARTEX infrastructure"

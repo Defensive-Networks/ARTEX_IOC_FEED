@@ -2,7 +2,7 @@
     Setup: upload hunting/hunt_all_indicators.csv as a lookup table file, then create two lookup definitions on it:
       artex_hunt_all_indicators  (default exact match)
       artex_hunt_ranges          (Advanced options > Match type: CIDR(indicator))
-    Re-upload the file after each feed update. data as of 2026-12-21 ```
+    Re-upload the file after each feed update. data as of 2026-12-22 ```
 
 ``` 1. Traffic to or from any listed IP or ARTEX-dense range ```
 | tstats summariesonly=false count min(_time) as first_seen max(_time) as last_seen values(All_Traffic.dest_port) as ports

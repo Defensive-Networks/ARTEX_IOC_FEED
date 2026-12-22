@@ -32,6 +32,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 3.36.106.91,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 3.38.115.215,ipv4,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,Partner threat intel
 3.136.234.44,ipv4,block,artex-console,80,2026-11-16,16509,"AMAZON-02 - Amazon.com, Inc.",X-Artex-UI-Revision; redirect to artex.w0x7ce.eu (host page) (Amazon Technologies Inc.; United States),Internet scan 2026-11-16
+3.137.164.74,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.3-137-164-74.sslip.io,Partner threat intel (derived)
 5.39.13.16,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 5.39.13.17,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
 5.39.13.18,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
@@ -93,6 +94,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 13.48.85.88,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 13.70.6.65,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 13.140.39.150,ipv4,block,artex-console,80,2026-12-01,40021,CONTABO-40021 - Contabo Inc.,X-Artex-Auth (Contabo GmbH; United States),Internet scan 2026-12-01
+13.140.71.41,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.13.140.71.41.sslip.io,Partner threat intel (derived)
 13.140.85.230,ipv4,block,artex-console,80,2026-12-15,,,X-Artex-Auth header (Cloud Software - FZCO; United States),Internet scan 2026-12-15
 13.140.211.216,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 13.140.218.42,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
@@ -196,6 +198,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 31.76.10.80,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.31-76-10-80.sslip.io,Partner threat intel (derived)
 31.76.87.155,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 31.77.229.35,ipv4,block,artex-host,80,,218877,GUARD Samuel Dierich,ARTEX server (Storm-3358),FBI FLASH-20261113-001; Microsoft; SOCRadar IOC Radar
+31.192.106.21,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.31-192-106-21.sslip.io,Partner threat intel (derived)
 31.207.4.75,ipv4,block,artex-console,80,2026-11-08,43180,TRUNKNETWORKS-AS Trunk Networks LTD,realm 'ARTEX' (Trunk Networks LTD; United States),Internet scan 2026-11-08
 31.222.250.35,ipv4,block,artex-console,80,2026-11-29,217987,XYBERWAVE XYBER WAVE TRADE MARKETING - FZCO,realm 'ARTEX DB panel'; Server artex-dbpanel/1.0 Python/3.13.5 (Xyber Wave Trade Marketing - F; Russian Federation),Internet scan 2026-11-29
 34.21.136.140,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
@@ -1136,6 +1139,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 43.160.227.109,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 43.163.80.162,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 43.163.85.127,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
+43.163.92.32,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.43.163.92.32.sslip.io,Partner threat intel (derived)
 43.163.115.225,ipv4,block,artex-console,80,2026-12-15,,,realm 'ARTEX' (port 80) (Tencent Building; Kejizhongyi Av; Singapore),Internet scan 2026-12-15
 43.163.198.212,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 43.163.206.17,ipv4,block,artex-infrastructure,80,2026-11-17,,,confidence Medium; updated 2026-11-17,Partner threat intel
@@ -1238,6 +1242,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 45.134.9.248,ipv4,block,artex-console,80,2026-12-16,,,X-Artex-Auth header (Latitude (former Maxihost); Mexico),Internet scan 2026-12-16
 45.135.148.31,ipv4,block,artex-console,80,2026-12-01,30823,AUROLOGIC aurologic GmbH,realm 'artex restricted' (Shared Assignment; Canada),Internet scan 2026-12-01
 45.135.237.52,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
+45.137.222.52,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.45-137-222-52.sslip.io,Partner threat intel (derived)
 45.145.228.25,ipv4,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,Partner threat intel
 45.150.33.185,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 45.152.64.127,ipv4,block,artex-c2,80,2026-12-01,,,confidence Medium; also CobaltStrike; kill chain C2; updated 2026-12-01,Partner threat intel
@@ -1296,6 +1301,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 45.207.231.19,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 45.207.231.22,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 45.221.118.36,ipv4,block,artex-console,80,2026-12-15,,,Server: artex header (port 8443) (Cloudie Limited; Hong Kong),Internet scan 2026-12-15
+46.4.38.224,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.46-4-38-224.sslip.io,Partner threat intel (derived)
 46.4.113.253,ipv4,block,artex-console,80,2026-12-11,,,realm 'ARTEX' (Hetzner Online GmbH; Germany),Internet scan 2026-12-11
 46.16.34.218,ipv4,block,artex-console,80,2026-12-21,,,X-Artex-Auth header (ALEXHOST SRL; Russian Federation),Internet scan 2026-12-21
 46.19.136.212,ipv4,block,artex-console,80,2026-12-01,51852,PLI-AS Private Layer INC,realm 'ARTEX Operator Reports'; Server ArtexDash/1.0 Python/3.12.3 (Private Layer INC; Switzerland),Internet scan 2026-12-01
@@ -1390,6 +1396,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 49.235.137.92,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 49.247.40.106,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 50.17.15.138,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
+51.21.169.175,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.51.21.169.175.sslip.io,Partner threat intel (derived)
 51.68.100.122,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
 51.77.57.19,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
 51.79.89.20,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
@@ -1434,6 +1441,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 62.60.226.185,ipv4,block,artex-console,80,2026-12-18,,,realm 'ARTEX' (port 80) (FEMO IT SOLUTIONS LIMITED; Germany),Internet scan 2026-12-18
 62.83.68.223,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 62.83.72.151,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
+62.84.178.192,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.62.84.178.192.sslip.io,Partner threat intel (derived)
 62.164.130.103,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 62.164.130.104,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 62.164.130.105,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
@@ -2027,6 +2035,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 103.7.136.122,ipv4,block,artex-console,80,2026-12-18,,,X-Artex-Auth header (UberGlobal UBRSYD-PA; Australia),Internet scan 2026-12-18
 103.11.77.59,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 103.12.149.48,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
+103.24.218.192,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.103-24-218-192.sslip.io,Partner threat intel (derived)
 103.27.80.145,ipv4,monitor,cloud-shared,30,,2914,,Stolen credentials (NTT),Wiz
 103.30.78.179,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 103.30.79.49,ipv4,block,artex-console,80,2026-11-03,42960,VH-GLOBAL - VH Global Limited,realm 'ARTEX Authentication' (VH Global Limited; Hong Kong),Internet scan 2026-11-03
@@ -2115,6 +2124,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 103.194.185.20,ipv4,block,artex-console,80,2026-12-21,,,X-Artex-Auth header (Netsec; Hong Kong),Internet scan 2026-12-21
 103.194.185.22,ipv4,block,artex-console,80,2026-12-15,,,X-Artex-Auth header (Netsec; Hong Kong),Internet scan 2026-12-15
 103.205.58.66,ipv4,block,artex-console,80,2026-12-15,,,X-Artex-Auth header (TELEGLOBAL COMMUNICATION SERVICE; Singapore),Internet scan 2026-12-15
+103.212.186.87,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.103-212-186-87.sslip.io,Partner threat intel (derived)
 103.212.187.190,ipv4,block,artex-c2,80,2026-11-28,,,confidence Medium; also VShell; Bottles; kill chain C2; updated 2026-11-28,Partner threat intel
 103.212.187.220,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.103.212.187.220.sslip.io,Partner threat intel (derived)
 103.213.248.181,ipv4,block,artex-console,80,2026-11-30,138968,,realm 'ARTEX Gateway' (host page) (QY (JAPAN) LTD; Japan),Internet scan 2026-11-30
@@ -2265,6 +2275,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 110.42.229.253,ipv4,block,artex-console,80,2026-12-01,45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,realm 'ARTEX' (Tencent cloud computing (Beijing)),Internet scan 2026-12-01
 110.42.238.147,ipv4,block,artex-infrastructure,80,2026-11-19,,,confidence Medium; updated 2026-11-19,Partner threat intel
 110.42.242.39,ipv4,block,artex-infrastructure,80,2026-11-29,,,confidence Medium; updated 2026-11-29,Partner threat intel
+111.68.0.130,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.111-68-0-130.sslip.io,Partner threat intel (derived)
 111.68.4.13,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 111.68.8.82,ipv4,block,artex-console,80,2026-12-21,,,X-Artex-Auth header (Netsec; Hong Kong),Internet scan 2026-12-21
 111.68.8.84,ipv4,block,artex-console,80,2026-12-21,,,X-Artex-Auth header (Netsec; Hong Kong),Internet scan 2026-12-21
@@ -2599,6 +2610,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 138.2.76.63,ipv4,block,artex-infrastructure,80,2026-11-29,,,confidence Medium; updated 2026-11-29,Partner threat intel
 138.2.94.199,ipv4,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,Partner threat intel
 138.68.47.236,ipv4,block,artex-console,80,2026-12-01,14061,,realm 'ARTEX' (DigitalOcean; LLC),Internet scan 2026-12-01
+138.226.237.113,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.138.226.237.113.sslip.io,Partner threat intel (derived)
 138.226.247.200,ipv4,block,artex-console,80,2026-12-21,,,realm 'ARTEX' (Sollutium-NL SOLLUTIUM EU Sp z.o; Switzerland),Internet scan 2026-12-21
 139.5.202.178,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 139.5.202.179,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
@@ -2875,6 +2887,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 154.23.174.133,ipv4,block,artex-console,80,2026-12-17,,,realm 'ARTEX' (port 15632) (KURUN CLOUD INC; United States),Internet scan 2026-12-17
 154.26.214.22,ipv4,block,artex-console,80,2026-11-26,8796,,realm 'ARTEX' (KURUN CLOUD INC; United States),Internet scan 2026-11-26
 154.26.214.75,ipv4,block,artex-console,80,2026-11-20,8796,,realm 'ARTEX' (Cogent Communications; LLC),Internet scan 2026-11-20
+154.31.223.206,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.154.31.223.206.sslip.io,Partner threat intel (derived)
 154.36.158.34,ipv4,block,artex-infrastructure,80,2026-11-27,979,NETLAB-SDN - NetLab Global,confidence Medium; updated 2026-11-27 | realm 'ARTEX Browser' (NetLab Global; United States),Partner threat intel; Internet scan 2026-11-18
 154.36.159.18,ipv4,block,artex-console,80,2026-12-15,,,X-Artex-Auth header (NetLab Global; United States),Internet scan 2026-12-15
 154.36.166.238,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
@@ -3392,11 +3405,13 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 173.214.161.109,ipv4,block,artex-console,80,2026-12-11,,,realm 'ARTEX' (Interserver; Inc; United States),Internet scan 2026-12-11
 173.231.196.34,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 173.249.7.82,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
+173.249.25.166,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.173.249.25.166.sslip.io,Partner threat intel (derived)
 173.249.200.192,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 173.249.205.105,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 173.249.205.139,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 173.249.220.107,ipv4,block,artex-console,80,2026-12-01,11878,,realm 'ARTEX' (tzulo; inc.),Internet scan 2026-12-01
 173.254.232.9,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
+174.138.72.4,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex-174-138-72-4.sslip.io,Partner threat intel (derived)
 174.138.181.250,ipv4,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,Partner threat intel
 175.41.25.250,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 175.178.126.17,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
@@ -3423,6 +3438,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 179.43.138.204,ipv4,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,Partner threat intel
 179.43.183.154,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.179.43.183.154.sslip.io,Partner threat intel (derived)
 179.199.199.61,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
+179.236.78.125,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.179.236.78.125.sslip.io,Partner threat intel (derived)
 180.178.33.162,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 180.178.33.163,ipv4,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
 180.178.33.164,ipv4,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
@@ -3644,6 +3660,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 191.40.41.236,ipv4,block,artex-console,80,2026-12-18,,,redirect to an artex.* host (port 80) (Eons Data Communications Limited; Brazil),Internet scan 2026-12-18
 191.40.46.50,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 191.96.39.33,ipv4,block,artex-infrastructure,80,2026-12-01,394760,,confidence Medium; updated 2026-12-01 | Server ARTEX-Gateway/2.0 Python/3.10.12 (Company 64d34521K7wWDTwy; United States),Partner threat intel; Internet scan 2026-11-24
+191.96.79.244,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.191-96-79-244.sslip.io,Partner threat intel (derived)
 191.124.5.20,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 191.124.172.41,ipv4,block,artex-console,80,2026-12-21,,,X-Artex-Auth header (FASTMOS CO.; LIMITED; Chile),Internet scan 2026-12-21
 191.124.172.42,ipv4,block,artex-console,80,2026-12-21,,,X-Artex-Auth header (FASTMOS CO.; LIMITED; Chile),Internet scan 2026-12-21
@@ -3657,6 +3674,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 192.3.180.150,ipv4,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 192.3.250.135,ipv4,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 192.6.83.253,ipv4,block,artex-console,80,2026-12-15,,,realm 'ARTEX' (Internet Utilities NA LLC; United States),Internet scan 2026-12-15
+192.25.102.209,ipv4,block,artex-console,80,,8796,,IP behind partner-listed ARTEX host artex.192-25-102-209.sslip.io,Partner threat intel (derived)
 192.25.102.243,ipv4,block,artex-console,80,2026-11-24,8796,,realm 'ARTEX' (Internet Utilities NA LLC; United States),Internet scan 2026-11-24
 192.25.102.244,ipv4,block,artex-console,80,2026-12-11,8796,,realm 'ARTEX' (Internet Utilities NA; United States),Internet scan 2026-12-11
 192.74.254.37,ipv4,block,artex-operator-service,80,2026-11-28,54600,PEG-SV - PEG TECH INC,ARTEX-C2 listener up (PEG TECH INC; United States),Internet scan 2026-11-28
@@ -3724,6 +3742,7 @@ indicator,type,tier,category,confidence,last_seen,asn,as_name,description,source
 193.134.208.92,ipv4,block,artex-infrastructure,80,2026-11-30,,,confidence Medium; updated 2026-11-30,Partner threat intel
 193.134.209.179,ipv4,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 193.134.210.207,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
+193.148.56.103,ipv4,block,artex-console,80,,,,IP behind partner-listed ARTEX host artex.193.148.56.103.sslip.io,Partner threat intel (derived)
 193.148.57.99,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
 193.149.129.43,ipv4,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
 193.160.32.138,ipv4,block,artex-c2,80,2026-11-28,,,confidence Medium; also CobaltStrike; VShell; Bottles; kill chain C2; updated 2026-11-28,Partner threat intel
@@ -4021,6 +4040,7 @@ aaccap.ririko.de5.net,domain,block,artex-infrastructure,80,2026-11-25,,,confiden
 ab.byabfh.zhaisir.cn,domain,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,Partner threat intel
 abc.zhangzixuan2007.cn,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 about.easywayjournal.com,domain,block,artex-infrastructure,80,2026-11-19,,,confidence Medium; updated 2026-11-19,Partner threat intel
+aboutartex.ai,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 abshangcheng.byabfh.eoty.cn,domain,block,artex-infrastructure,80,2026-11-28,,,confidence Medium; updated 2026-11-28,Partner threat intel
 abshangcheng.byabfh.freesld.com,domain,block,artex-infrastructure,80,2026-11-29,,,confidence Medium; updated 2026-11-29,Partner threat intel
 abshangcheng.byabfh.zhaisir.cn,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
@@ -4049,6 +4069,7 @@ alpha.18257.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Med
 alyticsseo.fit,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 anti-judol-artex.huzstudio.site,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
 apagent.iuyo.top,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
+apex-artex.ws,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 api.artesanias1.vip,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 api.gamsterb.ink,domain,block,c2,80,,,,C&C / malware activity - guard-install-log / guard-launcher-result beacons,HackForLab
 api.hebaodan.me,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
@@ -4082,23 +4103,27 @@ artex-048.8-160-161-25.sslip.io,domain,block,artex-infrastructure,80,2026-12-05,
 artex-1.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex-103-121-92-101.nip.io,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex-13-140-250-179.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex-174-138-72-4.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex-64-177-59-135.sslip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 64.177.59.135,Internet scan 2026-11-30
 artex-8800.38.55.215.6.sslip.io,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex-8800.47.84.140.27.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex-audit.com,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
-artex-b.magehand.net,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex-b.magehand.net,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex-b9v.pages.dev,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex-bf4ibe-a0be56-134-65-233-29.sslip.io,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex-cn.otoken.pro,domain,block,artex-console,80,2026-11-24,,,ARTEX console FQDN (103.236.80.53 redirects here) | confidence Medium; updated 2026-11-24,Internet scan 2026-11-30; Partner threat intel
-artex-cn.zhangxuemin.work,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex-cn.zhangxuemin.work,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex-crypto.shiplyx.net,domain,monitor,artex-low-confidence,30,2026-12-12,,,confidence Low; updated 2026-12-12,Partner threat intel
 artex-demo.mhtsec.com,domain,monitor,artex-low-confidence,30,2026-11-25,,,confidence Low; updated 2026-11-25,Partner threat intel
 artex-demo.pages.dev,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex-ex.axiomica.io,domain,block,artex-console,80,,,,ARTEX console FQDN (80.90.189.238 redirects here),Internet scan 2026-11-28
+artex-fejuca7.tail89be3d.ts.net,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex-global.audit.evmlib.com,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
+artex-global.rojo.tessalora.uk,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex-gw.taile426d2.ts.net,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
 artex-hub.web.app,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex-iot.n1n3bird.top,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
+artex-is.pages.dev,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex-lab.itsmillan.com,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex-landing-2k7.pages.dev,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex-mac-47-84-140-27.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
@@ -4112,27 +4137,37 @@ artex-qy.bjfxwl.cn,domain,block,artex-infrastructure,80,2026-12-18,,,confidence 
 artex-sg.tail7718c.ts.net,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex-target.bobdemo.top,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex-test-panel.duckdns.org,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
+artex-ultra.rojo.tessalora.uk,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex-upstream.cloudnetinfo.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex-vechtstromen.swissknifesecurity.nl,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
-artex-vps.tail1cdec2.ts.net,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex-vps.tail1cdec2.ts.net,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex-vps.tail818b92.ts.net,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex-x.aiyacaps.dev,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.0-30-24.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.001577.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.0118521.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.070320.xyz,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.0ldschool.nl,domain,block,artex-infrastructure,80,2026-12-15,,,confidence Medium; updated 2026-12-15,Partner threat intel
+artex.103-212-186-87.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.103-24-218-192.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.103.212.187.220.sslip.io,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.103.85.227.151.sslip.io,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 artex.107-182-130-46.sslip.io,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.110866.xyz,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
+artex.111-68-0-130.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.124.198.131.80.sslip.io,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
+artex.13.140.71.41.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.130.210.49.111.sslip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.132-145-68-83.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.134817.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.135-148-225-249.sslip.io,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
+artex.138.226.237.113.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.143-246-202-185.sslip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.143.198.190.82.sslip.io,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.145.63.132.88.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.148-230-101-27.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.149.245.192.109.sslip.io,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
+artex.154.31.223.206.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.16.178.75.42.sslip.io,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.162-35-49-250.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.163.61.75.14.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
@@ -4141,15 +4176,20 @@ artex.168.138.183.178.sslip.io,domain,block,artex-infrastructure,80,2026-12-17,,
 artex.169.58.238.15.nip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.172-239-96-65.sslip.io,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
 artex.173.212.225.215.sslip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
+artex.173.249.25.166.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.178-236-255-214.nip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
+artex.179.236.78.125.sslip.io,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.179.43.183.154.sslip.io,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.185.183.159.176.sslip.io,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.185.214.134.11.nip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.187-53-107-150.sslip.io,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.187-77-114-229.sslip.io,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
 artex.190-102-41-233.nip.io,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
+artex.191-96-79-244.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.192-238-245-122.nip.io,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.192-238-245-122.sslip.io,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
+artex.192-25-102-209.sslip.io,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.193.148.56.103.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.1yidc.com,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
 artex.20191031.xyz,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.206.187.198.98.sslip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
@@ -4157,7 +4197,9 @@ artex.209422.xyz,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Me
 artex.23.106.44.190.sslip.io,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.283444.xyz,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.297408.xyz,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
+artex.3-137-164-74.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.308011.xyz,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
+artex.31-192-106-21.sslip.io,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.31-76-10-80.sslip.io,domain,block,artex-infrastructure,80,2026-12-05,,,confidence Medium; updated 2026-12-05,Partner threat intel
 artex.315600.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.34-23-235-24.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
@@ -4166,25 +4208,30 @@ artex.38.246.88.75.sslip.io,domain,block,artex-infrastructure,80,2026-12-17,,,co
 artex.39.107.71.238.sslip.io,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.3ig.space,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.43.153.139.49.nip.io,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
+artex.43.163.92.32.sslip.io,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.44-212-229-197.sslip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
+artex.45-137-222-52.sslip.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.45-179-88-240.sslip.io,domain,block,artex-infrastructure,80,2026-12-09,,,confidence Medium; updated 2026-12-09,Partner threat intel
 artex.45.199.130.96.sslip.io,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.45.32.236.108.sslip.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.46-4-38-224.sslip.io,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.4oi.site,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,Partner threat intel
-artex.5117888.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.51.21.169.175.sslip.io,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.5117888.xyz,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.534321.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.54.64.87.30.sslip.io,domain,block,artex-infrastructure,80,2026-12-09,,,confidence Medium; updated 2026-12-09,Partner threat intel
 artex.549969.xyz,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.567779.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.568131.xyz,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
 artex.62-171-141-206.sslip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 62.171.141.206,Internet scan 2026-12-01
+artex.62.84.178.192.sslip.io,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.64-23-160-10.sslip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 64.23.160.10,Internet scan 2026-11-24
 artex.660202.xyz,domain,monitor,artex-low-confidence,30,2026-12-17,,,confidence Low; updated 2026-12-17,Partner threat intel
 artex.68-164-4-152.sslip.io,domain,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
 artex.68.183.117.152.sslip.io,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.68.64.179.48.nip.io,domain,block,artex-console,80,,,,ARTEX console wildcard-DNS name for 68.64.179.48,Internet scan 2026-12-01
-artex.6orim.com,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
-artex.766544.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.6orim.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.766544.xyz,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.77.216.136.134.nip.io,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.779776.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.78.111.102.115.sslip.io,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
@@ -4201,23 +4248,27 @@ artex.95-85-238-46.sslip.io,domain,block,artex-infrastructure,80,2026-12-16,,,co
 artex.989995.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.actions.cc.cd,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
 artex.acumensoft.net,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
-artex.ad-unifiedhost.org,domain,monitor,artex-low-confidence,30,2026-12-15,,,confidence Low; updated 2026-12-15,Partner threat intel
+artex.ad-unifiedhost.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.aebot.top,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
-artex.aeofarm.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.aeofarm.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.afsols.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.agentic-ir.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.agenticir.si,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.agkfire.com,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.ahssjmhmc.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.ai369.tech,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
-artex.aichibanana.tech,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.aichibanana.tech,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.aihots.cc.cd,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.aihub.adaptivegroups.asia,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.airoe.cn,domain,block,artex-infrastructure,80,2026-11-17,,,confidence Medium; updated 2026-11-17,Partner threat intel
 artex.airora.cz,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.aiyacaps.dev,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.akongjoget888.com,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
+artex.alamakjang.my.id,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.allmas-it.be,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.almy.ccwu.cc,domain,monitor,artex-low-confidence,30,2026-11-10,,,confidence Low; updated 2026-11-10,Partner threat intel
 artex.altcyber.com.br,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.amenofisch.dev,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.amenofisch.dev,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.ami.exchange,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.anj.ccwu.cc,domain,block,artex-infrastructure,80,2026-12-15,,,confidence Medium; updated 2026-12-15,Partner threat intel
 artex.ansy-dev.my.id,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
@@ -4225,155 +4276,207 @@ artex.antifox.top,domain,block,artex-infrastructure,80,2026-12-06,,,confidence M
 artex.antoinelaborderie.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.aokihotaru.gay,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.aoyinai.tv,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.apistation.top,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.apiworks.rog.kr,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.apps.minivps.cloud,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
-artex.apps.testsprep.online,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.apps.testsprep.online,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.aqwl.top,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.ariember.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.ary.my.id,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.astraheberg.fr,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
-artex.atpsec.io,domain,monitor,artex-low-confidence,30,2026-12-19,,,confidence Low; updated 2026-12-19,Partner threat intel
+artex.atlas.hn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.atpsec.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.audit.evmlib.com,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.aula.nordvela-lab.online,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.aurynova.com,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,Partner threat intel
+artex.avnet.wtf,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.azkoro.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.back404.us.ci,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.babioffice.asia,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.back404.us.ci,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.backend.top1frost.pl,domain,block,artex-infrastructure,80,2026-12-18,,,confidence High; updated 2026-12-18,Partner threat intel
 artex.baiyuanyun.cn,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.baldrailers.com,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.bbhunter.ru,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.belajarlinux.id,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.best,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
+artex.bilginikoru.com.tr,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.bingo-ai.run,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.bingoworks.cloud,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.bitrix24.site,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.bkmg.com,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.blackreapers.com,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.bolaxax.cloud,domain,block,artex-infrastructure,80,2026-12-15,,,confidence Medium; updated 2026-12-15,Partner threat intel
+artex.boostili.online,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.brainfc.uk,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.break-room.ai,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.briancgx.me,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.brickeve.com,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
-artex.bsnet.pw,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.broxus.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.brunosteam.duckdns.org,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.bsnet.pw,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.bsqzyy.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.btorn.com,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
 artex.btx.net.br,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.budgetpick.online,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.bug.team,domain,monitor,artex-low-confidence,30,2026-12-17,,,confidence Low; updated 2026-12-17,Partner threat intel
 artex.bupang.site,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
-artex.bygame.online,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.bygame.online,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.byllbyll.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.bymn.cn,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
-artex.bytcloud.org,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.bytcloud.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.bytegrep.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.byteloop.tech,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
+artex.campfyr.dev,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.cancelei.online,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.casa.pedrombb.me,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.cesconi.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.cgfy.my.id,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.changqiqi.online,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
 artex.chichis.cc,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
-artex.chipha.de,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.chipha.de,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.ciellolabs.com,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.citruslink.cn,domain,monitor,artex-low-confidence,30,2026-11-21,,,confidence Low; updated 2026-11-21,Partner threat intel
+artex.cl.storo.cloud,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.clim-servicehub.site,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 artex.clipfloww.com,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.cloud.kubernetes.qiuqiutoken.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.cloud.kubernetes.qiuqiutoken.net,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.clouddomain.dpdns.org,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
-artex.codecok.com,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
-artex.coderaai.com,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
+artex.co.pl,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.codeaftercoffee.site,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.codecok.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.coderaai.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.connectei.com.br,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.connet-z.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.coreshift.dev,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
+artex.crl.to,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.cwbackoffice.xyz,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.cyberialab.cloud,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
 artex.dabuguoni.me,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.daelene.top,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
-artex.danae.com.pl,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.danae.com.pl,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.daqg.top,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 artex.darklens.report,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
-artex.daydream.click,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.daydream.click,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.dddbg.com,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
 artex.de5.net,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,Partner threat intel
 artex.decryptable.dev,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.dev.scinops.ae,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.deloskiyt.pl,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.dev.scinops.ae,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.devopsec.online,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.dewiner.ir,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.dfhkfdhfhk.com,domain,monitor,artex-low-confidence,30,2026-12-09,,,confidence Low; updated 2026-12-09,Partner threat intel
+artex.dickapi.cc,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.dideban.click,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.dimosky.online,domain,block,artex-infrastructure,80,2026-11-16,,,confidence Medium; updated 2026-11-16,Partner threat intel
 artex.direct.qzz.io,domain,block,artex-infrastructure,80,2026-11-20,,,confidence Medium; updated 2026-11-20,Partner threat intel
 artex.discord.ong,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
 artex.djkang.dev,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
-artex.dku.digital,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
-artex.dollars.icu,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
+artex.dku.digital,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.dlogok.my.id,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.dollars.icu,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.donc.top,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.doudouio.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.doufuhua.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.dramanova.cc,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.droneport.store,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.duke-kr.win,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
 artex.dvedev.ru,domain,block,artex-console,80,,,,ARTEX console FQDN on 185.190.53.243,Internet scan 2026-11-30
 artex.dwwork.live,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.dynastia.work,domain,monitor,artex-low-confidence,30,2026-12-12,,,confidence Low; updated 2026-12-12,Partner threat intel
+artex.e-biz.co.ke,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.eaya.top,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.edu082313fmk.site,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,Partner threat intel
 artex.egwsolucoes.com.br,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.elysiacloud.com,domain,block,artex-console,80,,,,ARTEX console FQDN on 23.134.124.241 (X-Artex-Config header),Internet scan 2026-11-29
 artex.empmi.ro,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.ethereum-rpc.org,domain,monitor,artex-low-confidence,30,2026-12-02,,,confidence Low; updated 2026-12-02,Partner threat intel
+artex.eviltwinkitz.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.exora-group.com,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.feith.online,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
 artex.ferferstore.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.flippi.co,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.floorltd.com,domain,monitor,artex-low-confidence,30,2026-12-02,,,confidence Low; updated 2026-12-02,Partner threat intel
-artex.fukoai.xyz,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
-artex.fulldevlabs.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.fukoai.xyz,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.fulldevlabs.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.fuxinggz.xyz,domain,block,artex-infrastructure,80,2026-12-05,,,confidence Medium; updated 2026-12-05,Partner threat intel
+artex.genflow.id,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.gitrover.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.glcheng.fun,domain,block,artex-infrastructure,80,2026-12-05,,,confidence Medium; updated 2026-12-05,Partner threat intel
+artex.gmiqbal.my.id,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.gossamergrae.shop,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.gouge.dpdns.org,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.gouv.tbc-ipge.ci,domain,block,artex-infrastructure,80,2026-12-15,,,confidence Medium; updated 2026-12-15,Partner threat intel
 artex.gregoriushastya.my.id,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.gsn-security.com,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,Partner threat intel
-artex.gt-corp.fr,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.gt-corp.fr,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.gunzi.me,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
-artex.hash-agent.cn,domain,monitor,artex-low-confidence,30,2026-12-15,,,confidence Low; updated 2026-12-15,Partner threat intel
+artex.hack.fish,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.hacksito.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.hash-agent.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.heikeji.me,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.henryonai.com,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.herecylab.com,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
+artex.hermes.itsatrap.click,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.hfgjjkrewjk.com,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
 artex.hk4w.lat,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.hlapi.uk,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.hongpengai.cloud,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.hooniu.com,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
+artex.hosang-2.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.hrydarie.com,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.huakk.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.hubzzs.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.huntr.web.id,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.huntr.web.id,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.hvequestrian.com,domain,block,artex-console,80,2026-12-04,,,ARTEX console FQDN on 81.169.220.176 (cert CN) - block FQDN only | confidence Medium; updated 2026-12-04,Internet scan 2026-11-29; Partner threat intel
 artex.ics.de5.net,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,Partner threat intel
-artex.id,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.id,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.iivo.net,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.ilustro.co,domain,monitor,artex-low-confidence,30,2026-12-09,,,confidence Low; updated 2026-12-09,Partner threat intel
+artex.ilustro.co,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.infc.indevs.in,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.infinet.com.to,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.infosecptit.org,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.intentware.cn,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.iozz.cc,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.juncus.org.cn,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
+artex.is,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.iszy.cloud,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.it-sefako.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.iw3c.com.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.january.dpdns.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.jesk.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.jixinggaozhao.co,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.jtdev.my.id,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.jube.cc,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.juncus.org.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.jymiku.com,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
 artex.kaikaixinxinhahaha.xyz,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
-artex.karbz.com,domain,monitor,artex-low-confidence,30,2026-12-19,,,confidence Low; updated 2026-12-19,Partner threat intel
-artex.korevix.net,domain,monitor,artex-low-confidence,30,2026-12-19,,,confidence Low; updated 2026-12-19,Partner threat intel
+artex.karbz.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.kavilxsec.online,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.korevix.net,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.krishanharwani.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.kuaikuai.de,domain,monitor,artex-low-confidence,30,2026-11-10,,,confidence Low; updated 2026-11-10,Partner threat intel
 artex.kuluogames.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.kuningmeng.xyz,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.kupaia.com,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
+artex.kwdlab.org,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.labs.ts.ai.shipgl.in,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
-artex.labxiii.org,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.labxiii.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.lalitpandit.online,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.lantabure.web.id,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
-artex.leapwiseai.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.le-yo.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.leapwiseai.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.ledge.best,domain,monitor,artex-low-confidence,30,2026-12-02,,,confidence Low; updated 2026-12-02,Partner threat intel
+artex.legin.io,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.lehighiq.com,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.leixin.de,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.leonc.asia,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
-artex.levifree.ggff.net,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.levifree.ggff.net,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.lexarcai.com,domain,monitor,artex-low-confidence,30,2026-11-11,,,confidence Low; updated 2026-11-11,Partner threat intel
+artex.lhb542.asia,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.lich.one,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
 artex.lima-os.de,domain,block,artex-infrastructure,80,2026-12-05,,,confidence Medium; updated 2026-12-05,Partner threat intel
 artex.linbei.de,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
-artex.linscraft.dpdns.org,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.linscraft.dpdns.org,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.llid.net,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.llove.cc,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.llsk.top,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
@@ -4384,123 +4487,165 @@ artex.longcuto.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence 
 artex.lostmemory.cn,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.lowseek.ai,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.luanjiahao.me,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
-artex.luminousthicket.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.luminousthicket.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.luvz.top,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.lzywl.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.maared-eg.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.mahdi.im,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.maichong.sbs,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.maneki.duckdns.org,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
-artex.mantou.page,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.mantou.page,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.maogesuibi.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.marcalyx.com,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.matadepera.eu,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.mathbook3948.dev,domain,block,artex-infrastructure,80,2026-12-15,,,confidence Medium; updated 2026-12-15,Partner threat intel
+artex.matterdaddy.cc,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.maycon.cloud,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
+artex.mayun.cyou,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.medsalah.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.meeswindhouwer.nl,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.mellowware.net,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.melodywavee.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.memew-project.store,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.metabusinessad.top,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.miaw.ai.id,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.midastg.net,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.minipcsite.dpdns.org,domain,monitor,artex-low-confidence,30,2026-12-17,,,confidence Low; updated 2026-12-17,Partner threat intel
 artex.mirdate.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.misakamikoto.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.modole.date,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.moira-e.com,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.mkm.fan,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.modole.date,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.moira-e.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.mtandaolabs.com,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
 artex.muhammadali.space,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.murtazau.xyz,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
-artex.mxnook.com,domain,monitor,artex-low-confidence,30,2026-12-12,,,confidence Low; updated 2026-12-12,Partner threat intel
-artex.myddls.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.mxnook.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.myddls.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.n4t9oe6u55cd.lol,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
-artex.name666.com,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
-artex.namuori.net,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
-artex.navexor.top,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.nblord.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.name666.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.namuori.net,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.navexor.top,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.nblord.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.neagaru.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.nerdino.ir,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.news123.cc,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,Partner threat intel
+artex.nniff.de,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.nobuandtelnyx.net,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.nocode-automatisation.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.nodirbek.online,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
+artex.nomadlouie.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.noog2infra.site,domain,block,artex-host,80,,,,Past-incident ARTEX operator domain (T3) - block FQDN only,MMD
 artex.noraneko.cc,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.nossobonde.com.br,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.notoriun.com.br,domain,block,artex-infrastructure,80,2026-12-05,,,confidence Medium; updated 2026-12-05,Partner threat intel
+artex.novapowerhub.com.br,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.nstsec.de5.net,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.nu11.me,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.oa1.trudax.tech,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
-artex.oaiopen.cn,domain,monitor,artex-low-confidence,30,2026-11-27,,,confidence Low; updated 2026-11-27,Partner threat intel
+artex.oaiopen.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.objchen.cn,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
-artex.octopi.ai,domain,monitor,artex-low-confidence,30,2026-12-15,,,confidence Low; updated 2026-12-15,Partner threat intel
-artex.oinkie.top,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.octopi.ai,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.oinkie.top,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.ok7777.eu.cc,domain,block,artex-host,80,2026-11-23,,,Past-incident ARTEX operator domain (T3) - block FQDN only (eu.cc is a shared suffix) | confidence Medium; updated 2026-11-23,MMD; Partner threat intel
-artex.okcode.ai,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.okcode.ai,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.oldpig91.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.omeg4mon.my.id,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.openbi.us,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
+artex.opencode.tmsoft.com.br,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.otoken.pro,domain,block,artex-infrastructure,80,2026-11-30,,,confidence Medium; updated 2026-11-30,Partner threat intel
 artex.pagefault.cc,domain,monitor,artex-low-confidence,30,2026-11-10,,,confidence Low; updated 2026-11-10,Partner threat intel
+artex.pake.ai.id,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.paklos.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.parsvpn.site,domain,monitor,artex-low-confidence,30,2026-12-09,,,confidence Low; updated 2026-12-09,Partner threat intel
 artex.patchtool.me,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
 artex.pay-in.it.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.paycentral.com.br,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.pcnaid.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.pcycoz.com,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
-artex.pdnx.fr,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.pdfviewer.cfd,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.pdnx.fr,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.pehlivancore.com,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.pemp.ir,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
+artex.pickgit.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.pkxi.ai,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.plentyy.top,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artex.plusuu.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.powerlaw.club,domain,monitor,artex-low-confidence,30,2026-12-03,,,confidence Low; updated 2026-12-03,Partner threat intel
 artex.pre.suosihulian.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.proadvert.store,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
+artex.production.backnix.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.proguardm.tech,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.propertyflow.co.ke,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.protonsec.com.br,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
 artex.proximity.sh,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.pz1ks9gv6rqy2xc4m7.icu,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.pzcmtech.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.qms-eu.com,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
+artex.quantumkey.com.br,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.rainsfly.xyz,domain,monitor,artex-low-confidence,30,2026-11-18,,,confidence Low; updated 2026-11-18,Partner threat intel
 artex.razure.ink,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.redeem-ai.com,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.redeem-ai.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.redshield24.com,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.retexbh.com,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
-artex.rqdqwe.bond,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
+artex.rob3rto.duckdns.org,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.rpc-link.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.rqdqwe.bond,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.sacomm.cc,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.sale,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.samurai.nu,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
-artex.sanlilove.org,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.sanlilove.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.sbs,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.sbs.me.uk,domain,block,artex-infrastructure,80,2026-12-15,,,confidence Medium; updated 2026-12-15,Partner threat intel
 artex.sdapi.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
-artex.sectools.asia,domain,monitor,artex-low-confidence,30,2026-12-09,,,confidence Low; updated 2026-12-09,Partner threat intel
+artex.sectools.asia,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.secure.baseella.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.securi.web.id,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
-artex.security.kurtisasia.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.security.kurtisasia.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.seer.kdns.fr,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.servo.center,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.sharifjon.uz,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.shenlin.black,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.shentcs.xyz,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.shiplyx.net,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
+artex.shtur.cc.cd,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.sigraman.com,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
-artex.simular.cloud,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
+artex.silviu.k3s.edw.ro,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.simular.cloud,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.sirclab.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.sistemasqis.com.br,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.sitefox.eu.org,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.skaibase.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.smartlive.co.kr,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.softlabs-dev.cloud,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
+artex.softskills.ci,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.softwaresekolah.io,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.soldoutafrica.com,domain,block,artex-infrastructure,80,2026-12-11,,,confidence Medium; updated 2026-12-11,Partner threat intel
 artex.srv1102669.hstgr.cloud,domain,block,artex-infrastructure,80,2026-12-03,,,confidence Medium; updated 2026-12-03,Partner threat intel
+artex.srv1362338.hstgr.cloud,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.srv1423630.hstgr.cloud,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.srv1744403.hstgr.cloud,domain,block,artex-infrastructure,80,2026-12-06,,,confidence Medium; updated 2026-12-06,Partner threat intel
+artex.srv2202319.hstgr.cloud,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.ssemarket.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.sso952.xyz,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.st2l.tech,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
-artex.starbazi.com,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.starbazi.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.stark-its.de,domain,block,artex-console,80,,,,ARTEX console FQDN on 77.42.15.133 (cert CN) - block FQDN only,Internet scan 2026-11-28
 artex.startai.cv,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.startailive.com,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
+artex.stopatk.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.stt196.eu.cc,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.stuhelper.org,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.subsystem.uk,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
 artex.subwandy.com,domain,monitor,artex-low-confidence,30,2026-12-02,,,confidence Low; updated 2026-12-02,Partner threat intel
+artex.sun3arc.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.supportportal.org,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
+artex.suprageir.no,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.surprisebox.vip,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.swissknifesecurity.nl,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
-artex.synergypower.net.ec,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.symetri.tech,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.synergypower.net.ec,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.syniqsolutions.co.za,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
+artex.syscallco.de,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.tail78f4cc.ts.net,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex.talkuza.pro,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.taxample.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
@@ -4515,7 +4660,7 @@ artex.tokena2b.top,domain,block,artex-host,80,2026-12-16,,,Past-incident ARTEX o
 artex.tokukago.jp,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.topwarden.com,domain,block,artex-infrastructure,80,2026-12-05,,,confidence Medium; updated 2026-12-05,Partner threat intel
 artex.tosks.top,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.trainerscenter.org,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.trainerscenter.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.trendoviz.com,domain,block,artex-infrastructure,80,2026-12-09,,,confidence Medium; updated 2026-12-09,Partner threat intel
 artex.tribunny.top,domain,monitor,artex-low-confidence,30,2026-12-12,,,confidence Low; updated 2026-12-12,Partner threat intel
 artex.truel1.com,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
@@ -4535,50 +4680,61 @@ artex.uwan.in,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Mediu
 artex.velkaro.app.br,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.ventus.de5.net,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,Partner threat intel
 artex.veyrix-ai.com,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.vico.hk,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
-artex.vietnoirie.fr,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
-artex.vmnexa.com,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.vico.hk,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.viently.co.uk,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.vietnoirie.fr,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.vmnexa.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.voicesocket.com,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.volklandgate.duckdns.org,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.vwid.am,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.vwid.am,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.w0x7ce.eu,domain,block,artex-console,80,,,,ARTEX console FQDN (3.136.234.44 redirects here; X-Artex-UI-Revision header),Internet scan 2026-11-16
 artex.wang12580.shop,domain,block,artex-infrastructure,80,2026-12-04,,,confidence Medium; updated 2026-12-04,Partner threat intel
+artex.watch,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.wdtngzs.top,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
 artex.web.aircode.eu.org,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
+artex.weblab-studio.de,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.webshell.top,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.websiteole.duckdns.org,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
-artex.wenjiang.dpdns.org,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.whnhost.com,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+artex.wenjiang.dpdns.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.whnhost.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.wpshop.top,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.wuyaoxuexi.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.wwwmint.com,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.wwwsolwww.ccwu.cc,domain,block,artex-infrastructure,80,2026-12-05,,,confidence Medium; updated 2026-12-05,Partner threat intel
+artex.xazz.top,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.xgzn88888.top,domain,block,artex-infrastructure,80,2026-12-18,,,confidence Medium; updated 2026-12-18,Partner threat intel
+artex.xhhai.top,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.xiami.pw,domain,block,artex-infrastructure,80,2026-12-01,,,confidence Medium; updated 2026-12-01,Partner threat intel
 artex.xiaoku.us.ci,domain,monitor,artex-low-confidence,30,2026-11-26,,,confidence Low; updated 2026-11-26,Partner threat intel
-artex.xingshux.cn,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.xixi.best,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artex.xingshux.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.xixi.best,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.xjteam.cn,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.xktool.top,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.xlith.net,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
-artex.xmxcode.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.xn--ug8h.eu.org,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.xmxcode.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.xn--ug8h.eu.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.xstyle-2world.online,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
 artex.xulai88.top,domain,block,artex-infrastructure,80,2026-12-14,,,confidence Medium; updated 2026-12-14,Partner threat intel
+artex.xunyou.tg,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
+artex.xv7.one,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.xwx.today,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.xyanstore.my.id,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
-artex.xyt.lol,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.xyt.lol,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.ydbfla.my,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
 artex.yduas.cc,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artex.yeojs.dev,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
+artex.yeojs.dev,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.yeqiu.cc,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.yifanmind.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 artex.yunls.lol,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 artex.yygkd.com,domain,monitor,artex-low-confidence,30,2026-12-02,,,confidence Low; updated 2026-12-02,Partner threat intel
 artex.zeabur.app,domain,monitor,artex-low-confidence,30,2026-11-10,,,confidence Low; updated 2026-11-10,Partner threat intel
-artex.zeblinx-software.com,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
-artex.zerploy.co,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
-artex.zhangxuemin.work,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex.zeblinx-software.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.zeroa.dev,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.zerploy.co,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artex.zhangxuemin.work,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.zhib998.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex.zhizhuxia.online,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Medium; updated 2026-12-07,Partner threat intel
-artex.zhlh6.cn,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
+artex.zhlh6.cn,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex.zhuzihan.com,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
 artex.zollo.net,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex.zoovasoup.dev,domain,block,artex-infrastructure,80,2026-12-16,,,confidence Medium; updated 2026-12-16,Partner threat intel
@@ -4586,6 +4742,7 @@ artex.zyl123.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Me
 artex.zzzrz.cc,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artex1.6oxx.com,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex1.aokihotaru.gay,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+artex1.testee.vip,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artex2.bytecorestore.com,domain,monitor,artex-low-confidence,30,2026-12-10,,,confidence Low; updated 2026-12-10,Partner threat intel
 artex2.tokena2b.top,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
 artex2.tokukago.jp,domain,block,artex-infrastructure,80,2026-12-10,,,confidence Medium; updated 2026-12-10,Partner threat intel
@@ -4593,10 +4750,11 @@ artex2.z321.de,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Lo
 artex8.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
 artex88.top,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,Partner threat intel
 artexartexartex.dida53.top,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
-artexartexartexartexartex.18porn.de5.net,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artexartexartexartexartex.18porn.de5.net,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artexchecker.asia,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 artexcore1.com,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
-artexgo.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+artexdev.apps.cyberhunter.fr,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+artexgo.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 artexintel.com,domain,block,artex-infrastructure,80,2026-11-17,,,confidence Medium; updated 2026-11-17,Partner threat intel
 artexko.com,domain,block,artex-infrastructure,80,2026-12-08,,,confidence Medium; updated 2026-12-08,Partner threat intel
 artexplus.zeabur.app,domain,monitor,artex-low-confidence,30,2026-11-21,,,confidence Low; updated 2026-11-21,Partner threat intel
@@ -4662,6 +4820,7 @@ cd20f43f985f7df7ba3ad9b08e5bdbecc20aaa4d8f60dc09e8468bdd1b249fe6,sha256,block,ma
 centoos.com,domain,block,artex-console,80,,,,CentOS typosquat resolving to three ARTEX consoles (134.122.134.69/.70/.78),Internet scan 2026-11-30
 cenu-telegram.com.cn,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 ces1.byabfh.zhaisir.cn,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
+chart.artex.team,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 chat.louislu.tech,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 chinauncom.help,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 chronikatoday.com,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
@@ -4740,6 +4899,7 @@ f8b67854d119da08c704b78f7c9fae0501417f5e63ffece86d2e811f1c7dea68,sha256,block,ma
 facai.ycjiajie.net,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 fad5dc8987df3206fdc50d0f4889bee06721d54a373bdc2f5545ba560562647e,sha256,block,malware,80,,,,C&C / malware sample,HackForLab
 fafa.cjclw.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
+fargoartexai.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 fbrpk-gov.us.cc,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 firefox.163519.xyz,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 fisheye-webdesign.co.uk,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
@@ -4757,6 +4917,7 @@ gallery.9990055.xyz,domain,block,artex-infrastructure,80,2026-11-26,,,confidence
 gamedefusecenter.com,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
 gamsterb.ink,domain,block,c2,80,,,,C&C / malware activity,HackForLab
 garnetgrove.org,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
+gartex.kavilxsec.online,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 gaynb.dpdns.org,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 gdfgd.zeabur.app,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 get-chem.com,domain,block,artex-infrastructure,80,2026-11-19,,,confidence Medium; updated 2026-11-19,Partner threat intel
@@ -4767,6 +4928,7 @@ git.64kg.com,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium
 gitlab.pepe-dance.com,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,Partner threat intel
 gj.majiangyuanlao.top,domain,block,artex-infrastructure,80,2026-11-23,,,confidence Medium; updated 2026-11-23,Partner threat intel
 gold.hfgjjkrewjk.com,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
+grokbox-artex.tail0d87b4.ts.net,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 gzh.58yskj.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 h.hbc.cc.cd,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 hack.owo.today,domain,block,artex-infrastructure,80,2026-11-18,,,confidence Medium; updated 2026-11-18,Partner threat intel
@@ -4814,7 +4976,7 @@ img.artex.games,domain,block,artex-infrastructure,80,2026-12-07,,,confidence Med
 imk.louislu.tech,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 inv2bullish.xyz,domain,block,lure,80,,,,Recruitment-lure domain,HackForLab
 ip.truel1.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
-ir-artex-a.devbyte.ir,domain,monitor,artex-low-confidence,30,2026-12-20,,,confidence Low; updated 2026-12-20,Partner threat intel
+ir-artex-a.devbyte.ir,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 it-pom-truenas-02.cloud.c1vhosting.it,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 it.huize.asia,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 ivorydale.org,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
@@ -4847,6 +5009,7 @@ kong.byabfh.zhaisir.cn,domain,block,artex-infrastructure,80,2026-11-19,,,confide
 ks.byab.cnmbgov.cn,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
 ks.cibfaic.quest,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
 ks2artex.z321.de,domain,monitor,artex-low-confidence,30,2026-11-27,,,confidence Low; updated 2026-11-27,Partner threat intel
+kusiartex.xaisyndicate.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 l.kills.ccwu.cc,domain,block,artex-infrastructure,80,2026-11-27,,,confidence Medium; updated 2026-11-27,Partner threat intel
 lab.maligo.top,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 lanmao666.com,domain,block,c2,80,,,,C&C / malware activity,HackForLab
@@ -4913,7 +5076,7 @@ nx.egou.fun,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium;
 nyyl.uk,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 oast.me,domain,monitor,callback-service,30,,,,Interactsh OOB callback - legit testing service - block from servers only,MMD
 obmenal-exchange.com,domain,block,artex-infrastructure,80,2026-11-18,,,confidence Medium; updated 2026-11-18,Partner threat intel
-og-artex.ogweb.org,domain,monitor,artex-low-confidence,30,2026-12-16,,,confidence Low; updated 2026-12-16,Partner threat intel
+og-artex.ogweb.org,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
 okx.nsps.cc,domain,block,artex-infrastructure,80,2026-11-16,,,confidence Medium; updated 2026-11-16,Partner threat intel
 omg.go4vibe.xyz,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 onesourcemichigan.com,domain,block,artex-infrastructure,80,2026-11-22,,,confidence Medium; updated 2026-11-22,Partner threat intel
@@ -4940,6 +5103,7 @@ pentest.firestok.com.br,domain,block,artex-infrastructure,80,2026-11-26,,,confid
 pentest.hostlyke.co.ke,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 pentest.synetal.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 penunjang-artex-ih0gho-44c355-103-30-194-32.sslip.io,domain,block,artex-infrastructure,80,2026-12-15,,,confidence Medium; updated 2026-12-15,Partner threat intel
+pg-artex.pages.dev,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 plan.larksprucelean.com,domain,block,artex-infrastructure,80,2026-11-18,,,confidence Medium; updated 2026-11-18,Partner threat intel
 platform.imakeit.cn,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium; updated 2026-11-26,Partner threat intel
 pojie.anbeiwl.cn,domain,block,artex-infrastructure,80,2026-11-16,,,confidence Medium; updated 2026-11-16,Partner threat intel
@@ -5068,6 +5232,7 @@ tool.yiya.me,domain,block,artex-infrastructure,80,2026-11-26,,,confidence Medium
 topics.pejera.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 topukwager.co.uk,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 tp.xn--10vq6p.top,domain,block,artex-infrastructure,80,2026-11-22,,,confidence Medium; updated 2026-11-22,Partner threat intel
+tr-artex-a.devbyte.ir,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 tre-artex.ru,domain,monitor,artex-console,30,,,,Apex domain on an ARTEX test console (82.148.239.221) - may be a legitimate business - monitor only,Internet scan 2026-12-01
 troia.raulbank.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
 u888-khuyenmai888k.com,domain,block,artex-infrastructure,80,2026-11-24,,,confidence Medium; updated 2026-11-24,Partner threat intel
@@ -5130,8 +5295,8 @@ www.artex.oracle-arm.ballenkk.com,domain,block,artex-infrastructure,80,2026-11-1
 www.artex.truel1.com,domain,monitor,artex-low-confidence,30,2026-12-12,,,confidence Low; updated 2026-12-12,Partner threat intel
 www.artex.wcmprojects.nl,domain,block,artex-infrastructure,80,2026-12-17,,,confidence Medium; updated 2026-12-17,Partner threat intel
 www.artex88.top,domain,block,artex-infrastructure,80,2026-12-02,,,confidence Medium; updated 2026-12-02,Partner threat intel
-www.artexgo.com,domain,monitor,artex-low-confidence,30,2026-12-11,,,confidence Low; updated 2026-12-11,Partner threat intel
-www.artextex1.com,domain,monitor,artex-low-confidence,30,2026-12-08,,,confidence Low; updated 2026-12-08,Partner threat intel
+www.artexgo.com,domain,block,artex-infrastructure,80,2026-12-22,,,confidence Medium; updated 2026-12-22,Partner threat intel
+www.artextex1.com,domain,block,artex-infrastructure,80,2026-12-21,,,confidence Medium; updated 2026-12-21,Partner threat intel
 www.artwork.soldec.xyz,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 www.ayet.aucfans.com,domain,block,artex-infrastructure,80,2026-11-25,,,confidence Medium; updated 2026-11-25,Partner threat intel
 www.babyyouknow.cc,domain,block,artex-infrastructure,80,2026-11-21,,,confidence Medium; updated 2026-11-21,Partner threat intel

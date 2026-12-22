@@ -289,3 +289,22 @@ qiniu.joy.henanhuanyu.xin,domain,monitor,possible-trojanized-build,Harper Johns 
 186.244.247.0/24,cidr,block_ranges,artex-console-range,Internet scan 2026-12-01 to 2026-12-18 (density),5 live ARTEX consoles in one /24 across re-checks (Uscloud Inc)
 163.61.75.14,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.163.61.75.14.sslip.io
 146.190.98.251,ipv4,block,artex-console,Partner threat intel (derived),Host serving ARTEX task data on port 8899 (partner-listed URL under /artex/data/tasks/)
+174.138.72.4,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex-174-138-72-4.sslip.io
+103.212.186.87,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.103-212-186-87.sslip.io
+103.24.218.192,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.103-24-218-192.sslip.io
+111.68.0.130,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.111-68-0-130.sslip.io
+13.140.71.41,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.13.140.71.41.sslip.io
+138.226.237.113,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.138.226.237.113.sslip.io
+154.31.223.206,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.154.31.223.206.sslip.io
+173.249.25.166,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.173.249.25.166.sslip.io
+179.236.78.125,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.179.236.78.125.sslip.io
+191.96.79.244,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.191-96-79-244.sslip.io
+192.25.102.209,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.192-25-102-209.sslip.io
+193.148.56.103,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.193.148.56.103.sslip.io
+3.137.164.74,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.3-137-164-74.sslip.io
+31.192.106.21,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.31-192-106-21.sslip.io
+43.163.92.32,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.43.163.92.32.sslip.io
+45.137.222.52,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.45-137-222-52.sslip.io
+46.4.38.224,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.46-4-38-224.sslip.io
+51.21.169.175,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.51.21.169.175.sslip.io
+62.84.178.192,ipv4,block,artex-console,Partner threat intel (derived),IP behind partner-listed ARTEX host artex.62.84.178.192.sslip.io
